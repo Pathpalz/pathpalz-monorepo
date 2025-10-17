@@ -1,0 +1,15 @@
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/Pathpalz/palzync_frontend.git
+[submodule "backend"]
+	path = backend
+	url = https://github.com/Pathpalz/palzync__backend.git
+[submodule "landing_page"]
+	path = landing_page
+	url = https://github.com/Pathpalz/pathpalz_landing_page.git
+[submodule "onboarding-KYC"]
+	path = onboarding-KYC
+	url = https://github.com/Pathpalz/Pathpalz-Onboarding-KYC.git
+[submodule "keymetrics-monitoring"]
+	path = keymetrics-monitoring
+	url = https://github.com/Pathpalz/keymetrics-monitoring.git
