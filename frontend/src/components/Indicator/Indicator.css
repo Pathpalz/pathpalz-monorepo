@@ -1,0 +1,30 @@
+.indicator__user-content {
+	display: flex;
+	gap: 10px;
+	flex-direction: column;
+	font-weight: 700;
+	font-size: 10px;
+}
+.indicator__unverified-user,
+.indicator__verified-user {
+	display: flex;
+	font-weight: 700;
+}
+.indicator__unverified-user {
+	color: red;
+}
+.indicator__verified-user {
+	color: green;
+}
+.indicator__user-indicator-block {
+	width: 18px;
+	height: 10px;
+	border-radius: 4px;
+	margin-right: 10px;
+}
+.indicator__user-indicator-block--red {
+	background-color: red;
+}
+.indicator__user-indicator-block--green {
+	background-color: green;
+}

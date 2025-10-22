@@ -1,0 +1,6 @@
+.main-store__container{
+  /* background-color: var(--dark-grayish); */
+}
+.main-store__container__subcontainer{
+  background-color: var(--dark-grayish);
+}

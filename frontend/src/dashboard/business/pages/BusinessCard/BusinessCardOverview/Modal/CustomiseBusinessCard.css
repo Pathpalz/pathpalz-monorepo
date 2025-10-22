@@ -1,0 +1,270 @@
+.customisestore__customisecard__modal__subcontainer {
+  /* border: 2px solid red; */
+  display: flex;
+  justify-content: space-between;
+  background-color: rgba(217, 217, 217, 1);
+  font-family: Inter;
+  gap: 15px;
+}
+
+.customisecard__left {
+  /* border: 2px solid red; */
+  width: 40%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.customisecard__right {
+  /* border: 2px solid red; */
+  width: 57%;
+}
+
+.customisecard__left-select-dropdown {
+  background-color: inherit;
+  outline: none;
+}
+
+.customisecard__left-select-dropdown option {
+  background-color: rgba(217, 217, 217, 1);
+}
+
+.customisecard__businesscard-left-url {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.customisecard__businesscard1 {
+  width: 450px;
+  /* height: 300px; */
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+  color: #000;
+}
+
+.customisecard__businesscard-wrap {
+  /* padding: 20px; */
+  display: flex;
+  justify-content: space-between;
+}
+
+.customisecard__businesscard-qrc {
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--white);
+}
+
+.customisecard__businesscard-left-content {
+  /* border: 2px solid red; */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.customise-businesscard-right-content {
+  width: 90px;
+  /* border: 2px solid red; */
+}
+
+.customisecard__businesscard-left-ownername {
+  font-size: 32px;
+  font-family: Monserrat;
+  font-weight: 700;
+  font-style: italic;
+  font-size: 25px;
+}
+
+.customisecard__businesscard-left-owner {
+  font-size: 18px;
+}
+
+.customisecard__businesscard-left-content-middle {
+  /* border: 2px solid red; */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  /* gap: 10px; */
+}
+
+.customisecard__businesscard-left-storename {
+  /* border: 2px solid yellow; */
+  font-size: 24px;
+  font-family: Monserrat;
+  font-weight: 500;
+}
+
+.customisecard__businesscard-left-content-bottom {
+  /* border: 2px solid red; */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 6px;
+  margin-top: 20px;
+}
+
+.customisecard__businesscard-left-content-bottom {
+  /* border: 2px solid red; */
+  /* margin-left: 10px;w */
+}
+
+.customisecard__businesscard-left-singletext {
+  /* border: 2px solid blue; */
+  display: inline-block;
+  width: 25px;
+  font-style: italic;
+  font-weight: 700;
+  /* padding:  0 20px; */
+}
+
+.customisecard__businesscard-left-singletext-innertext {
+  font-weight: 600;
+}
+
+.customisecard__businesscard-left-singletext-innertext a {
+  text-decoration: none;
+  color: inherit;
+  font-size: 14px;
+}
+
+.customisecard__businesscard-left-website {
+  /* color: rgba(36, 149, 196, 1) */
+  /* border: 2px solid red; */
+  /* display: inline-flex; */
+  display: flex;
+}
+
+.customisecard__businesscard-left-singletext {
+  /* border: 2px solid blue; */
+
+  width: 25px;
+  /* padding:  0 20px; */
+}
+
+.customisecard__businesscard-left-address {
+  font-size: 17px;
+}
+
+.customisecard__businesscard-left-website span:nth-of-type(2) {
+  /* color: rgba(36, 149, 196, 1) */
+  /* border: 2px solid red; */
+  /* display: inline-flex; */
+  margin-left: 10px;
+}
+
+.customise__businesscard-generate_card {
+  /* border: 2px solid red; */
+  display: flex;
+  justify-content: center;
+}
+
+.customise__businesscard-generate_card > span {
+  /* border: 2px solid yellow; */
+  padding: 10px;
+  background-color: rgba(79, 166, 71, 1);
+  color: rgba(255, 255, 255, 1);
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Base styles for the component */
+.logo-upload {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 150px;
+  padding: 10px;
+  border: 2px solid #e0e0e0;
+  border-radius: 15px;
+  background-color: #fff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  margin: 30px auto;
+  margin-top: 0;
+  font-family: "Arial", sans-serif;
+}
+
+.logo-upload__label {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  padding: 10px;
+  border-radius: 10px;
+  background-color: #f0f0f0;
+  border: 2px dashed #888;
+  width: 100%;
+  text-align: center;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.logo-upload__label:hover {
+  background-color: #e0e0e0;
+  border-color: #007bff;
+}
+
+.logo-upload__icon {
+  font-size: 20px;
+  color: #007bff;
+  margin-bottom: 10px;
+}
+
+.logo-upload__input {
+  display: none;
+  /* Hide the default file input */
+}
+
+.logo-upload__text {
+  font-size: 16px;
+  color: #555;
+  font-weight: 500;
+}
+
+.logo-upload__preview {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.logo-upload__preview-text {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 10px;
+}
+
+.logo-upload__image {
+  width: 80px;
+  height: auto;
+
+  object-fit: cover;
+}
+
+.logo-upload__change {
+  margin-bottom: 20px;
+}
+
+.customisecard__left-change-close-btn {
+  margin-top: 20px;
+}
+
+@media (max-width: 600px) {
+  .customisestore__customisecard__modal__subcontainer {
+    flex-direction: column;
+    overflow: auto;
+    height: 100%;
+  }
+  .customisecard__left {
+    width: 100%;
+  }
+  .customisecard__right {
+    width: 100%;
+  }
+  .customisecard__businesscard1 {
+    width: 100%;
+  }
+}

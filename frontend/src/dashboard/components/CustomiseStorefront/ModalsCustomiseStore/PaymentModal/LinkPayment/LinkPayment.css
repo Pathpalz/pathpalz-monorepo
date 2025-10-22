@@ -1,0 +1,29 @@
+.link-payment{
+  /* border: 2px solid red; */
+}
+
+.link-payment-input-group{
+  margin-top: 20px;
+}
+
+.link-payment-input-group > input{
+  margin-top: 10px;
+  /* border: 2px solid black; */
+  border: none;
+  width: 100%;
+
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+
+  padding: 12px;
+   /* background-color: #f9f9f9; */
+   /* background-color: rgba(255, 255, 255, 1); */
+
+}
+
+.link-payment > button{
+
+  /* border: 2px solid red; */
+  width: 100%;
+  margin-top: 50px;
+
+}

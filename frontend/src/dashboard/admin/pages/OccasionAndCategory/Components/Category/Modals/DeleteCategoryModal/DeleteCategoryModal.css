@@ -1,0 +1,47 @@
+.admin-delete-vat-modal {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+  background-color: var(--white);
+  border-radius: 8px;
+  font-size: 17px;
+  max-width: 400px;
+  border: none;
+  font-family: Inter;
+  padding: 20px;
+}
+.admin-delete-vat-modal__subcontainer {
+	display: flex;
+	text-align: center;
+	flex-direction: column;
+	/* border: 2px solid red; */
+	justify-content: center;
+	gap: 10px;
+}
+.admin-delete-vat-modal__yes__button {
+	border-radius: 16px;
+	padding: 8px 20px;
+	background-color: rgba(41, 199, 99, 1);
+	font-size: 20px;
+	border: none;
+	outline: none;
+}
+
+.admin-delete-vat-modal__no__button {
+	padding: 8px 20px;
+	font-size: 20px;
+	border-radius: 16px;
+	border: none;
+	outline: none;
+	background-color: rgba(242, 30, 30, 1);
+}
+
+
+.admin-delete-vat-modal__buttons {
+	display: flex;
+	justify-content: center;
+	font-size: 17px;
+  gap: 20px;
+	margin-top: 10px;
+}

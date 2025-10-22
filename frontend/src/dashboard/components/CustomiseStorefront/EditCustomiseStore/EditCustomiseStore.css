@@ -1,0 +1,123 @@
+.store-container {
+  /* display: flex;
+  justify-content: center; */
+  background: #f7f9fc;
+  padding-top: 1rem;
+}
+.store-container-store-back {
+  text-decoration: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  gap: 8px;
+  margin-bottom: 1rem;
+  margin-left: 1rem;
+}
+
+.store-card {
+  background: #fff;
+  width: 100%;
+  overflow: hidden;
+}
+
+.store-header {
+  display: flex;
+  align-items: center;
+  padding: 1.5rem;
+  border-bottom: 1px solid #eee;
+  background: linear-gradient(135deg, var(--navyblue), var(--light--navyblue));
+  color: white;
+}
+
+.store-image {
+  width: 100px;
+  height: 100px;
+  border-radius: 12px;
+  object-fit: cover;
+  margin-right: 1.5rem;
+  border: 3px solid white;
+}
+
+.store-title h1 {
+  font-size: 1.8rem;
+  margin: 0;
+}
+
+.store-title .owner {
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+.store-body {
+  padding: 1.5rem;
+}
+
+.description {
+  font-size: 1rem;
+  margin-bottom: 1.2rem;
+  color: #333;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.2rem;
+  margin-bottom: 1.5rem;
+}
+
+.info-grid-label {
+  font-weight: 600;
+  font-size: 0.85rem;
+  color: #6b7280;
+  display: block;
+  margin-bottom: 0.3rem;
+}
+
+.design-store-link-container {
+  display: flex;
+  gap: 20px;
+}
+.design-store-link {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  background: linear-gradient(135deg, #4f46e5, #6d28d9);
+  color: white;
+  text-decoration: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+.store-link {
+  display: inline-block;
+  background: var(--light--navyblue);
+  color: white;
+  text-decoration: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+.store-link:hover {
+  background: var(--navyblue);
+}
+
+.store-footer {
+  padding: 1rem 1.5rem;
+  border-top: 1px solid #eee;
+  font-size: 0.8rem;
+  color: #6b7280;
+  display: flex;
+  justify-content: space-between;
+}
+
+@media (max-width: 600px) {
+  .info-grid {
+    grid-template-columns: 1fr;
+  }
+}

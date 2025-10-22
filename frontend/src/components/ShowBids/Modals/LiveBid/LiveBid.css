@@ -1,0 +1,24 @@
+.live-bid-modal__title{
+text-align: center;
+font-family: "Montserrat";
+font-weight: 700;
+font-size: 27px;
+margin-bottom: 20px;
+}
+.live-bid-modal__description{
+  font-family: "Inter";
+  font-size: 18px;
+}
+.live-bid-modal__btn-section{
+  margin-top: 30px;
+  display: flex;
+  align-items: center;
+  justify-content:center;
+  
+}
+.live-bid-modal__btn{
+padding: 15px 20px;
+width: 100%;
+color: var(--white);
+background-color: var(--light--navyblue);
+}

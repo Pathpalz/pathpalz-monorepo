@@ -1,0 +1,105 @@
+/* Block: redeem-gift-card */
+.redeem-gift-card {
+	font-family: Inter;
+	background-color: #f9f9f9;
+
+	/* max-width: 800px; */
+	margin: 0 20px;
+	margin-top: 20px;
+}
+.redeem-gift-card a {
+	color: inherit;
+	text-decoration: none;
+}
+.redeem-gift-card__container {
+	padding: 20px;
+	max-width: 1300px;
+	margin: auto;
+	padding-top: 50px;
+	padding-bottom: 100px;
+}
+
+.redeem-gift-card__wrapper {
+	display: flex;
+	justify-content: space-between;
+}
+.redeem-gift-card__balance-info {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-bottom: 10px;
+}
+
+.redeem-gift-card__label_text {
+	font-size: 40px;
+	color: var(--lightblack);
+	font-weight: 500;
+}
+
+.redeem-gift-card__top-banner {
+	background: url("../../../../assets/images/giftcard-banner.png");
+	height: 142px;
+	background-repeat: no-repeat;
+	padding: 0px;
+	background-position: center;
+	background-size: cover;
+}
+.redeem-gift-card__shopping {
+	margin-top: 20px;
+	font-size: 16px;
+	color: var(--light--navyblue);
+	font-size: 25px;
+	font-weight: 500;
+	cursor: pointer;
+	font-weight: bold;
+	text-align: center;
+}
+
+.redeem-gift-card__shopping-text:hover {
+	text-decoration: underline;
+}
+.redeem-gift-card__input-form {
+	width: 500px;
+}
+.redeem-gift-card__form-label {
+	font-size: 24px;
+	color: var(--mid_dark-gray);
+}
+.redeem-gift-card__form-field {
+	margin: 10px 0px;
+	border-radius: 8px;
+	text-indent: 10px;
+	outline: none;
+	border: 1px solid var(--transparent-black);
+	width: 100%;
+	height: 71px;
+	font-size: 24px;
+}
+.redeem-gift-card__submit-button {
+	width: 100%;
+	height: 71px;
+	font-size: 24px;
+	border: none;
+	margin-bottom: 10px;
+	border-radius: 24px;
+	background-color: var(--lightest-green);
+}
+.redeem-gift-card__disclaimer {
+	font-size: 17px;
+}
+.redeem-gift-card__terms-condition {
+	color: var(--light--navyblue);
+}
+.redeem-gift-card__current-balance {
+	margin-top: 20px;
+	font-size: 24px;
+	color: var(--mid_dark-gray);
+}
+.redeem-gift-card__view-history {
+	color: var(--light--navyblue);
+	font-weight: 24px;
+}
+.redeem-gift-card__amount {
+	color: var(--light--navyblue);
+	margin-left: 10px;
+}

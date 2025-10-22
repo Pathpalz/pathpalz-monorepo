@@ -1,0 +1,100 @@
+.business-product-csv-import {
+  position: absolute;
+
+  top: 50%;
+  left: 50%;
+  font-family: Inter;
+  transform: translate(-50%, -50%);
+  /* width: 50%; */
+}
+
+.business-product-csv-import__content__download__csv {
+  color: var(--navyblue);
+  cursor: pointer;
+}
+
+.business-product-csv-import__content__subcontainer {
+  /* border: 2px solid yellowgreen; */
+  /* width: 80%; */
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  /* min-height: 400px; */
+  /* justify-content: space-between; */
+}
+
+.business-product-csv-import__uploaded-content-container {
+  height: 50px;
+  border-radius: 8px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--verydark-grayish);
+}
+.business-product-csv-import__uploaded-content {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  justify-content: space-between;
+  height: 100%;
+}
+.business-product-csv-import__uploaded-item {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  /* background-color: aqua; */
+}
+.business-product-csv-import__uploaded-items {
+  padding: 0 20px;
+  height: inherit;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  /* background-color: brown; */
+}
+.business-product-csv-import__replace-existing {
+  display: flex;
+  gap: 10px;
+  margin-top: 40px;
+  font-size: 17px;
+}
+
+.business-product-csv-import__replace-existing-content {
+  color: var(--muted);
+  font-size: 17px;
+}
+.business-product-csv-import__uploaded--icon {
+  background-color: var(--dark-grayish);
+}
+.business-product-csv-import__content__top {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 700;
+}
+
+.business-product-csv-import__content__middle {
+  display: flex;
+  justify-content: center;
+}
+
+.business-product-csv-import__content__bottom {
+  display: flex;
+  justify-content: space-between;
+}
+
+.business-product-csv-import__content__buttons {
+  display: flex;
+  gap: 2vw;
+}
+
+.business-product-csv-import__content__buttons > button {
+  padding: 5px 8px;
+}
+
+.business-product-csv-import__content__uploadandpreview__button {
+  cursor: pointer;
+  background-color: var(--navyblue);
+  border-radius: 5px;
+  color: white;
+  padding: 8px;
+}

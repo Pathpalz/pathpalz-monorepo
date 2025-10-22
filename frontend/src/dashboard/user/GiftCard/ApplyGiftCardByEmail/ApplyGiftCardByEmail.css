@@ -1,0 +1,114 @@
+/* apply-gift-card-by-email.css */
+
+/* Block styles */
+.apply-gift-card-by-email {
+	display: flex;
+	flex-direction: column;
+  font-family: Inter;
+}
+
+.apply-gift-card-by-email__section {
+	display: flex;
+	justify-content: space-between;
+	margin: 20px;
+	gap: 20px;
+}
+.apply-gift-card-by-email__action-button__text{
+  font-size: 16px;
+}
+
+.apply-gift-card-by-email__main {
+	flex: 1;
+}
+
+.apply-gift-card-by-email__images {
+	width: 100%;
+}
+
+.apply-gift-card-by-email__big-image img {
+	width: 100%;
+	max-height: 500px;
+	object-fit: cover;
+}
+
+.apply-gift-card-by-email__description {
+	margin-top: 20px;
+}
+
+.apply-gift-card-by-email__description-title {
+	font-size: 24px;
+	font-weight: 500;
+	margin-bottom: 10px;
+}
+
+.apply-gift-card-by-email__description-content {
+	font-size: 20px;
+	color: rgba(0, 0, 0, 0.7);
+}
+.apply-gift-card-by-email__description-terms-condition {
+	font-size:20px;
+  margin-top: 20px;
+	color: rgba(0, 0, 0, 0.7);
+}
+.apply-gift-card-by-email__description-terms-condition--colored{
+  color: var(--light--navyblue);
+}
+.apply-gift-card-by-email__description-terms-condition >ul{
+  margin-left: 40px;
+}
+
+/* Action buttons */
+.apply-gift-card-by-email__actions {
+	display: flex;
+	gap: 20px;
+	flex-direction: column;
+	margin-top: 20px;
+}
+
+.apply-gift-card-by-email__action-button {
+	padding: 10px 20px;
+	font-size: 16px;
+	width: 100%;
+	display: block;
+	cursor: pointer;
+	border: none;
+	border-radius: 8px;
+	font-size: 24px;
+	color: var(--black);
+	font-weight: 500;
+}
+
+.apply-gift-card-by-email__action-button--buy {
+	background-color: var(--lightest-green);
+}
+
+.apply-gift-card-by-email__action-button--add-to-basket {
+	background-color: var(--verydark-grayish);
+}
+
+/* Features section */
+.apply-gift-card-by-email__features {
+	flex: 1;
+	border: 1px solid var(--light--navyblue);
+	padding: 20px;
+	background-color: var(--white);
+}
+
+.apply-gift-card-by-email__feature-item {
+	margin-bottom: 20px;
+	font-size: 24px;
+}
+.apply-gift-card-by-email__feature-item--title {
+	margin-bottom: 20px;
+	font-weight: 500;
+	font-size: 36px;
+}
+
+
+.apply-gift-card-by-email__gift-message {
+	margin-bottom: 20px;
+	display: flex;
+	font-size: 24px;
+	font-weight: 500;
+	/* gap: 10px; */
+}

@@ -1,0 +1,84 @@
+.notification-component {
+  max-width: 80%;
+  margin: auto;
+  font-family: Inter;
+  border-radius: 8px;
+  padding: 16px;
+  color: var(--black);
+}
+
+.notification-component__header {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  padding-bottom: 8px;
+}
+
+.notification-component__list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+
+
+
+/* Header row containing title and delete button */
+
+.notification-component__item {
+  background-color: #fff;
+  border-bottom: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 12px 16px;
+  padding-left: 0;
+  transition: box-shadow 0.3s ease;
+  position: relative;
+}
+
+.notification-component__header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.notification-component__title {
+  font-weight: 600;
+  font-size: 17px;
+  color: var(--black);
+}
+
+.notification-component__time {
+  font-size: 014px;
+  color:var(--mid_dark-gray);
+}
+
+/* Move delete button below message */
+.notification-component__message {
+  font-size: 14px;
+  line-height: 1.4;
+  color: var(--black);
+  font-style: italic;
+  margin-top: 8px;
+  margin-bottom: 8px;
+}
+.notification-component__delete{
+  display: flex;
+  align-items: end;
+  justify-content: end;
+  
+}
+.notification-component__delete-btn {
+  display: flex;
+  justify-content: end;
+  background: transparent;
+  border: none;
+  color: var(--black);
+  cursor: pointer;
+  font-size: 1rem;
+  transition: color 0.2s ease;
+  padding: 4px;
+}
+
+.notification-component__delete-btn:hover {
+  color: #e74c3c; /* red color on hover */
+}

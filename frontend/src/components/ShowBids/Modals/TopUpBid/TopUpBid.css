@@ -1,0 +1,70 @@
+.top-up-bid-modal__title{
+text-align: center;
+font-family: "Montserrat";
+font-weight: 700;
+font-size: 27px;
+margin-bottom: 20px;
+color: var(--light--navyblue);
+}
+.top-up-bid-modal__description{
+  font-family: "Inter";
+  font-size: 18px;
+}
+
+
+.top-up-bid-modal__bidding-info__input{
+  margin-bottom: 10px;
+}
+
+.top-up-bid-modal__bidding-info__input-field {
+	width: 100%;
+	height: 93px;
+	background-color: #f0f1f5;
+	border: none;
+	padding: 10px 20px;
+	outline: none;
+	margin-top: 20px;
+	font-weight: 500;
+	font-size: 24px;
+}
+.top-up-bid-modal__auto-bid-label {
+	margin-left: 5px;
+  margin-top: 10px;
+}
+.top-up-bid-modal__twin-input {
+	display: flex;
+	gap: 20px;
+	margin-top: 10px;
+	justify-content: space-between;
+}
+.top-up-bid-modal__twin-inputs {
+	width: 150px;
+}
+.top-up-bid-modal__twin-inputs-element {
+	width: 100%;
+	height: 35px;
+	outline: none;
+	margin-bottom: 4px;
+	padding: 10px;
+	border-radius: 16px;
+	border: 0.5px solid #0000003a;
+}
+
+.top-up-bid-modal__label{
+  font-size: 15px;
+}
+
+
+
+
+
+.top-up-bid-modal__bidding-info__button {
+	font-weight: 500;
+	font-size: 24px;
+	margin: 30px 0px;
+	width: 100%;
+	color: var(--black);
+	background-color: var(--lightest-green);
+	border: none;
+	padding: 20px 0;
+}

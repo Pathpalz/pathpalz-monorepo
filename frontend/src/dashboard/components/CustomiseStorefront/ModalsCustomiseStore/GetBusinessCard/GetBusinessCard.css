@@ -1,0 +1,57 @@
+.business-business-card-into__cover-image {
+	background-image: url("/images/image\ 105.png");
+	height: 149px;
+	background-size: cover;
+	background-position: center;
+	background-clip: border-box;
+	background-repeat: no-repeat;
+	width: 100%;
+  
+}
+.business-business-card-into {
+	padding-bottom: 20px;
+	width: 100%;
+	min-height: 100vh;
+  height: 100%;
+  overflow-y: scroll;
+	font-family: Inter;
+}
+.business-business-card-into__intro-section {
+	min-height: 66vh;
+  /* padding: 20px 0px; */
+	display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+	flex-direction: column;
+  /* background-color: aquamarine; */
+}
+.business-business-card-into__catchPhrase {
+  font-size: 20px;
+  font-weight: 500;
+  font-family: Inter;
+}
+
+.business-business-card-into__intro-image {
+	height: 250px;
+	width: auto;
+}
+.business-business-card-into__intro-image img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+.business-business-card-into__intro-button {
+	
+	height: 50px;
+  width: 180px;
+	border-radius: 8px;
+	outline: none;
+	color: var(--white);
+	border: none;
+  font-size: 17px;
+	font-weight: 500;
+	background-color: var(--navyblue);
+	display: block;
+	text-align: center;
+  cursor: pointer;
+}

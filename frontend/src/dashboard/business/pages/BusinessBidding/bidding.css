@@ -1,0 +1,217 @@
+.bidding__cover-image {
+	background-image: url("/images/image\ 105.png");
+	height: 149px;
+	background-size: cover;
+	background-position: center;
+	background-clip: border-box;
+	background-repeat: no-repeat;
+	width: 100%;
+}
+.bidding {
+	padding-bottom: 20px;
+	width: 100%;
+	min-height: 100vh;
+  height: 100%;
+  overflow-y: scroll;
+	font-family: Inter;
+}
+
+.update-businessProfile__img-input {
+	display: none;
+}
+
+.bidding__account-information {
+	/* background-color: aqua; */
+	height: 100%;
+	margin-top: -139px;
+	display: flex;
+	gap: 20px;
+	padding: 20px;
+}
+
+.bidding-profile {
+	background-color: var(--white);
+	width: 343px;
+	height: 80%;
+	display: flex;
+	border-radius: 8px;
+	flex-direction: column;
+	align-items: center;
+	/* justify-content: center; */
+	border: 1px solid rgba(5, 5, 5, 0.15);
+	/* box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2); */
+	padding: 40px 0px;
+}
+.bidding__profile-image__container {
+	height: 200px;
+	width: 200px;
+	border-radius: 50%;
+	position: relative;
+}
+
+.bidding__section {
+	background-color: var(--white);
+	width: 100%;
+	border-radius: 8px;
+min-height: 100vh;
+height: 100%;
+	display: flex;
+
+	flex-direction: column;
+	border: 1px solid rgba(5, 5, 5, 0.15);
+}
+.bidding__section--heading {
+	border-top-left-radius: 8px;
+	border-top-right-radius: 8px;
+	background-color: var(--light-grayish);
+	display: flex;
+	gap: 20px;
+	justify-content: space-between;
+	padding: 0px 40px;
+}
+.bidding__section--header {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	height: 64.5px;
+
+	font-family: Inter;
+	font-size: 20px;
+}
+.bidding__section-header--active {
+	border-bottom: 8px solid var(--navyblue);
+}
+.bidding__intro-section {
+	min-height: 66vh;
+  /* padding: 20px 0px; */
+	display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+	flex-direction: column;
+  /* background-color: aquamarine; */
+}
+.bidding__catchPhrase {
+  font-size: 24px;
+  font-weight: 500;
+}
+
+.bidding__intro-image {
+	height: 300px;
+	width: auto;
+}
+.bidding__intro-image img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+.bidding__intro-button {
+	
+	height: 50px;
+  width: 180px;
+	border-radius: 8px;
+	outline: none;
+	color: var(--white);
+	border: none;
+  font-size: 17px;
+	font-weight: 500;
+	background-color: var(--navyblue);
+	display: block;
+	text-align: center;
+  cursor: pointer;
+}
+
+/* Media Queries for Responsiveness */
+
+/* Mobile Devices (up to 600px) */
+@media screen and (max-width: 600px) {
+	.bidding__cover-image {
+		height: 100px; /* Reduced height for mobile */
+	}
+
+	.bidding__account-information {
+		flex-direction: column;
+		margin-top: -90px;
+		padding: 10px;
+		gap: 10px;
+	}
+
+	.bidding-profile {
+		width: 100%;
+		height: auto;
+		padding: 20px 0;
+	}
+
+	.bidding__section {
+		width: 100%;
+		margin-top: 20px;
+	}
+
+	.bidding__section--heading {
+		height: 60px;
+		padding: 0 15px;
+		gap: 10px;
+	}
+
+	.bidding__section--header {
+		font-size: 16px;
+		height: 50px;
+	}
+}
+
+/* Tablet Devices (601px to 1024px) */
+@media screen and (min-width: 601px) and (max-width: 1024px) {
+	.bidding__cover-image {
+		height: 120px;
+	}
+
+	.bidding__account-information {
+		flex-direction: column;
+		margin-top: -110px;
+		padding: 15px;
+		gap: 15px;
+	}
+
+	.bidding-profile {
+		width: 100%;
+		max-width: 500px;
+		margin: 0 auto;
+	}
+
+	.bidding__profile-name {
+		font-size: 26px;
+	}
+
+	.bidding__account-type {
+		font-size: 20px;
+	}
+
+	.bidding__section--heading {
+		padding: 0 30px;
+	}
+}
+
+/* Desktop Devices (1025px and above) */
+@media screen and (min-width: 1025px) {
+	.bidding__account-information {
+		flex-direction: row;
+		margin-top: -139px;
+		gap: 20px;
+	}
+
+	.bidding-profile {
+		width: 343px;
+		height: 80%;
+	}
+
+	.bidding__section {
+		flex: 1;
+	}
+}
+
+/* Responsive Adjustments for All Screens */
+/* @media screen and (max-width: 1024px) {
+	.update-businessUserProfile__section--header {
+		flex-grow: 1;
+		text-align: center;
+	}
+} */

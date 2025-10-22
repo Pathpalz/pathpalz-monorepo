@@ -1,0 +1,32 @@
+
+.menu_header_customise_store-container{
+  /* border: 2px solid yellow; */
+  height: 45px;
+  display: flex;
+  align-items: center;
+
+}
+
+.menu_header_customise_store-subcontainer{
+  display: flex;
+  /* justify-content: space-between; */
+  /* border: 2px solid red; */
+  align-items: center;
+  width: 90%;
+  margin: 0 auto;
+}
+
+.menu_header_customise_store-header-title{
+  margin-left: 17px;
+  font-weight: 600;
+  font-size: 1rem;
+
+}
+
+.menu_header_customise_store-back-button{
+  cursor: pointer;
+}
+
+
+
+

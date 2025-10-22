@@ -1,0 +1,57 @@
+.switch-usertype-modal-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.switch-usertype-modal__title {
+  color: var(--navyblue);
+  font-family: "Montserrat";
+  font-weight: 700;
+  font-size: 27px;
+  margin-bottom: 20px;
+}
+
+.switch-usertype-modal__description {
+  font-family: "Inter";
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.switch-usertype-modal__btn-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 20px;
+}
+
+.switch-usertype-modal__btn {
+  padding: 10px 20px;
+  width: 120px;
+  border-radius: 8px;
+  outline: none;
+  border: none;
+}
+
+.switch-usertype-modal__btn-proceed {
+  background-color: var(--lightest-green);
+  color: var(--white);
+}
+
+.switch-usertype-modal__btn-cancel {
+  background-color: var(--tomato);
+}
+
+@media screen and (max-width: 700px) {
+  .switch-usertype-modal__title {
+    font-size: 20px;
+    margin-bottom: 15px;
+  }
+
+  .switch-usertype-modal__description {
+    font-size: 16px;
+    margin-bottom: 15px;
+  }
+}

@@ -1,0 +1,93 @@
+.adminbusiness__storepreview__modal__container > h3{
+  /* border: 2px solid red; */
+  text-align: center;
+  font-size: 1.5rem;
+
+
+}
+
+
+
+.adminbusiness__storepreview__modal__content{
+  /* border: 2px solid red; */
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+
+}
+
+
+.adminbusiness__storepreview__modal__preview{
+  text-align: center;
+  margin-top: 40px;
+  /* bottom: 2px solid green; */
+  background-color : rgba(2, 62, 116, 1);
+  color: white;
+  padding: 10px;
+  border-radius: 6px;
+
+}
+
+
+.adminbusiness__storepreview__modal__close__button{
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: transparent;
+  /* border: 2px solid red; */
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+
+.adminbusiness__storepreview__modal__subcontainer{
+  /* border: 2px solid red; */
+  /* display: flex; */
+  /* justify-content: space-between; */
+  padding: 40px 0;
+}
+
+.adminbusiness__storepreview__modal__left{
+  width: 40%;
+  /* border: 2px solid yellow; */
+}
+
+
+.adminbusiness__storepreview__modal__right{
+  width: 60%;
+
+  /* border: 2px solid yellow; */
+}
+
+
+.store-info {
+  /* display: grid; */
+  /* grid-template-columns: auto 1fr; */
+  /* gap: 10px 20px; */
+  /* max-width: 600px; */
+  /* margin: 0 auto; */
+}
+
+.label {
+  font-weight: bold;
+  text-align: right;
+}
+
+.content {
+  text-align: left;
+}
+
+
+.adminbusiness__storepreview__modal__subcontainer__content{
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 20px 10px;
+}
+
+.adminbusiness__storepreview__modal__subcontainer__content > div{
+
+  /* border: 2px solid red; */
+  
+}

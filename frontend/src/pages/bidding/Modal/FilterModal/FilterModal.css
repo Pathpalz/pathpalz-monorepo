@@ -1,0 +1,43 @@
+.bid-filter-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 999;
+  display: none;
+}
+
+.bid-filter-modal-content {
+  background: var(--white);
+  padding: 2rem;
+  margin: 5% auto;
+  width: 90%;
+  /* max-width: 500px; */
+  /* display: flex; */
+  /* flex-direction: column; */
+  border-radius: 8px;
+  position: relative;
+}
+.user-bidding__search--clear{
+  margin-top: 10px;
+  display: flex; 
+   align-items: center;
+   gap: 10px;
+}
+.bid-filter-modal-close {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  border: none;
+}
+@media screen and (max-width: 700px) {
+  .bid-filter-modal-overlay{
+    display: block;
+  }
+  
+}

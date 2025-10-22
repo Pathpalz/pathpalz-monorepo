@@ -1,0 +1,23 @@
+<?php
+
+namespace App\Enums;
+
+enum AuctionStatusEnum:string
+{
+    case Draft = 'draft';
+    case Pending = 'pending';
+    case Active = 'active';
+    case Completed = 'completed';
+    case Cancelled = 'cancelled';
+
+    public function label(): string
+    {
+        return match ($this) {
+            self::Draft => 'Draft',
+            self::Pending => 'Pending',
+            self::Active => 'Active',
+            self::Completed => 'Completed',
+            self::Cancelled => 'Cancelled',
+        };
+    }
+}

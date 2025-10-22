@@ -1,0 +1,130 @@
+.account-type {
+	padding: 20px 40px;
+	background-color: var(--white);
+  flex-grow: 1;
+  
+}
+
+.account-type__title {
+	font-size: 25px;
+	margin-bottom: 20px;
+	font-weight: 700;
+	font-family: Inter;
+	color: var(--lightblack);
+}
+
+/* Form Element */
+.account-type__form {
+	display: flex;
+	flex-direction: column;
+	/* align-items: center; */
+	justify-content: space-between;
+	/* min-height: 550px; */
+  /* height: inherit; */
+	/*  */
+  height: 100%;
+}
+
+/* Options Container */
+.account-type__options {
+	display: flex;
+	justify-content: space-between;
+	width: 100%;
+	margin-top: 20px;
+}
+
+/* Individual Option */
+.account-type__option {
+	display: flex;
+	height: 169px;
+	flex-direction: column;
+	background-color: var(--dark-white);
+	width: 404px;
+	padding: 20px;
+	border: 1px solid var(--navyblue);
+	margin-bottom: 10px;
+	border-radius: 8px;
+	box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* Option Title */
+.account-type__option-title {
+	font-size: 25px;
+	font-weight: 700;
+	margin-left: 55px;
+	color: var(--lightblack);
+	font-family: Inter;
+}
+
+/* Option Control (Input and Label) */
+.account-type__option-control {
+	display: flex;
+	align-items: center;
+	gap: 20px;
+	margin-top: 20px;
+}
+
+/* Input Radio */
+.account-type__input {
+	margin-right: 8px;
+	width: 16px;
+	height: 16px;
+	/* : 1px solid var(--navyblue); */
+}
+
+.account-type__input {
+	appearance: none; /* Remove default checkbox styling */
+	-webkit-appearance: none; /* For Safari */
+	-moz-appearance: none; /* For Firefox */
+	width: 24px;
+	height: 24px;
+	border-radius: 50%; /* Makes it circular */
+	border: 2px solid var(--navyblue); /* Border color */
+	position: relative;
+	cursor: pointer;
+	outline: none;
+	transition: background-color 0.2s, border-color 0.2s;
+}
+
+/* When the checkbox is checked */
+.account-type__input:checked {
+	background-color: var(--lighter-green); /* Green color when checked */
+	border-color: var(--navyblue);
+}
+
+/* Inner circle (checked state) */
+.account-type__input:checked::before {
+	position: absolute;
+	top: 5px;
+	left: 5px;
+	width: 12px;
+	height: 12px;
+	border-radius: 50%;
+	background-color: white; /* Inner circle color */
+}
+
+/* Label */
+.account-type__label {
+	font-size: 20px;
+	color: var(--black);
+	cursor: pointer;
+	font-family: Inter;
+}
+
+/* Submit Button */
+.account-type__submit {
+  padding: 10px 50px ;
+  border-radius: 8px;
+  border: none;
+  margin-top: 140px;
+  font-size: 17px;
+  font-family:Inter;
+  font-weight: 500;
+  background-color: var(--navyblue);
+  color: var(--white);
+
+
+}
+
+.account-type__submit:hover {
+}

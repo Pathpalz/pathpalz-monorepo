@@ -1,0 +1,73 @@
+.user-store-hero {
+  /* border: 2px solid red; */
+  /* height: 400px; */
+  display: flex;
+  background-image: url("@/assets/user_storefront/herobackground.png");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.hero-custom-overlay {
+  position: absolute;
+  inset: 0;
+}
+
+.user-store-hero-sub-container {
+  /* border: 2px solid red; */
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  width: 80%;
+  margin: 10px auto;
+  text-align: center;
+  padding: 10rem 0;
+  z-index: 10;
+}
+
+.user-store-hero-top-text {
+  /* border: 2px solid red; */
+  font-size: 3rem;
+}
+
+.user-store-hero-middle-text {
+  /* border: 2px solid red; */
+  font-size: 2rem;
+}
+
+.user-store-hero-bottom-text {
+  /* border: 2px solid red; */
+  font-size: 1rem;
+}
+
+@media screen and (max-width: 500px) {
+  .user-store-hero {
+    padding: 3rem 0;
+  }
+
+  .user-store-hero-sub-container {
+    /* border: 2px solid green; */
+
+    width: 90%;
+    padding: 1rem 1rem;
+  }
+
+  .user-store-hero-top-text {
+    /* border: 2px solid red; */
+    font-size: 1.4rem;
+    font-weight: 500;
+  }
+
+  .user-store-hero-middle-text {
+    /* border: 2px solid red; */
+    font-size: 1.2rem;
+  }
+
+  .user-store-hero-bottom-text {
+    /* border: 2px solid red; */
+    font-size: 0.9rem;
+  }
+}

@@ -1,0 +1,68 @@
+.bidding__item {
+	padding: 0 30px;
+	font-family: Inter;
+}
+.bidding__item-heading {
+	padding: 20px 0;
+	font-weight: 600;
+	font-size: 36px;
+}
+/* .bidding__item-search {
+} */
+.bidding__item-search-description {
+	font-size: 20px;
+
+	letter-spacing: 0px;
+}
+
+/* .bidding__item-actions {
+} */
+.bidding__item-button {
+	margin-top: 20px;
+
+	padding: 15px 50px;
+	border-radius: 8px;
+	outline: none;
+	color: var(--white);
+	font: 17px "Inter";
+	border: none;
+	font-weight: 700;
+	margin-bottom: 40px;
+	background-color: var(--navyblue);
+	display: block;
+	text-align: center;
+}
+
+.bidding__form-group {
+	margin-top: 20px;
+}
+.bidding__input-required{
+  color: var(--redish);
+}
+.bidding__form-fields {
+	margin-top: 40px;
+}
+.bidding__label {
+	display: block;
+	margin: 10px 0px;
+	margin-top: 20px;
+	font: normal 20px Inter;
+}
+
+.bidding__input {
+	height: 63px;
+	border: 2px solid var(--navyblue);
+	max-width: 450px;
+	width: 100%;
+	border-radius: 8px;
+	outline: none;
+	display: block;
+	text-indent: 20px;
+	font-size: 20px;
+	background-color: var(--dark-white);
+	color: var(--muted);
+}
+.bidding__input::placeholder {
+	color: var(--muted);
+	font-size: 15px;
+}

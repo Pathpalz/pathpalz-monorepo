@@ -1,0 +1,556 @@
+.userNav--user {
+  font-family: Inter;
+  background-color: var(--white);
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  gap: 20px;
+}
+
+.userNav__top {
+  display: flex;
+  gap: 30px;
+  width: 100%;
+  justify-content: space-between;
+}
+
+.userNav__top a {
+  text-decoration: none;
+  color: var(--black);
+}
+
+.userNav__filter {
+  display: flex;
+  height: 51px;
+  background-color: var(--gray);
+  border-radius: 10px;
+  max-width: 600px;
+  position: relative;
+  flex: 1;
+}
+
+.userNav__filter-label {
+  width: 59px;
+  flex-shrink: 0;
+
+  background-color: var(--white);
+  box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+  font-family: Inter;
+  color: var(--black);
+}
+
+.userNav__filter-label img {
+  width: 14px;
+  height: auto;
+}
+
+.userNav__filter-input-wrapper {
+  height: 100%;
+  width: 100%;
+  max-width: 500px;
+
+  flex-grow: 1;
+}
+
+.userNav__filter-input {
+  height: 100%;
+  background-color: transparent;
+  border: none;
+  width: 100%;
+  outline: none;
+  text-indent: 20px;
+}
+
+.userNav__filter-input::placeholder {
+  font: normal 17px Inter;
+}
+
+.userNav__filter-icon {
+  background-color: var(--golden-yellow);
+  box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+  width: 56px !important;
+  border-top-right-radius: 10px;
+  border-bottom-right-radius: 10px;
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  cursor: pointer;
+  /* Styles for the search icon next to the filter */
+}
+
+.userNav__filter-icon svg {
+  height: 30px;
+  width: 30px;
+}
+
+/* Tabs section */
+.userNav__tabs {
+  /* Styles for the tabs container */
+  display: flex;
+  height: 72px;
+  background-color: var(--gray);
+  width: 284px;
+  border-radius: 10px;
+}
+
+.userNav__tab {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 142px;
+  font-family: Inter;
+  font-size: 17px;
+  font-weight: 500;
+  color: var(--black);
+
+  /* Styles for individual tab elements */
+}
+
+.userNav__tab--active {
+  box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+  background-color: var(--white);
+  border-radius: 10px;
+}
+
+/* Bottom section of the userNav */
+.userNav__bottom {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  min-width: 320px;
+
+  /* background-color: blue; */
+
+  /* Styles for the bottom section containing nav items and icons */
+}
+
+.userNav__user-section {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.userNav__welcome-section {
+  font-family: Inter;
+  position: relative;
+}
+
+.userNav__user-name {
+  font-weight: 300;
+  font-size: 13px;
+}
+
+.userNav__user-name a {
+  color: var(--light--navyblue);
+  text-decoration: none;
+}
+
+.userNav__settings {
+  font-weight: 500;
+  font-size: 13px;
+  cursor: pointer;
+  color: var(--black);
+}
+
+.userNav__nav-link {
+  /* Styles for the NavLink to Home */
+  font-size: 17px;
+  text-decoration: none;
+  color: var(--black);
+  font-family: Inter;
+}
+
+/* Icon elements */
+.userNav__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  /* General styles for icons in the userNav */
+}
+
+.userNav__icon img {
+  height: 100%;
+  width: 100%;
+}
+
+.userNav__icon svg {
+  height: 40px;
+  width: 40px;
+}
+
+.userNav__dot {
+  position: absolute;
+  font-size: 10px;
+  height: 20px;
+  width: 20px;
+  background-color: red;
+  border-radius: 50%;
+  top: 7px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  right: 8px;
+  color: var(--white);
+  border: 1px solid var(--black);
+}
+
+.userNav__user-section-name {
+  font-weight: 700;
+  color: var(--light--navyblue);
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.userNav__icon--cart {
+  /* Styles specific to the cart icon */
+  border-radius: 50%;
+  height: 43px;
+  width: 43px;
+  cursor: pointer;
+  /* background-color: blue; */
+}
+
+.userNav__icon--bell {
+  /* box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2); */
+  /* border-radius: 50%; */
+  height: 60px;
+  width: 60px;
+  cursor: pointer;
+  /* Styles specific to the bell icon */
+}
+
+.userNav__icon--user {
+  border-radius: 50%;
+  height: 43px;
+  width: 43px;
+  /* Styles specific to the user image/icon */
+}
+
+.userNav__icon--user img {
+  border-radius: 50%;
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+}
+
+.userNav__logo {
+  display: flex;
+  align-items: center;
+  font-size: 30px;
+  font-family: Inter;
+  font-weight: 700;
+  gap: 6px;
+}
+
+.userNav__logo img {
+  height: 36px;
+  width: auto;
+}
+
+.userNav__small-screen__icon {
+  display: none;
+}
+
+.userNav__enable-search {
+  display: none;
+}
+
+.userNav__icon--cart {
+  position: relative;
+}
+
+.cart-icon-wrapper {
+  position: relative;
+}
+
+.cart-item-count {
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-color: var(--tomato);
+  color: white;
+  font-size: 12px;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.usernav-hamsburger-icon {
+  display: none;
+}
+
+.user-navbar-sm {
+  display: none;
+}
+
+/* TABLET SCREEN SIZE */
+@media screen and (max-width: 1024px) {
+  .usernav-hamsburger-icon {
+    display: block;
+  }
+
+  .usernav-hamsburger-icon svg {
+    height: 25px;
+    width: 25px;
+  }
+  .cart-item-count {
+    top: -10px;
+    left: -10px;
+  }
+
+  .userNav__enable-search {
+    display: flex;
+
+    margin-top: 20px;
+    display: flex;
+    height: 35px;
+    background-color: var(--gray);
+    width: 100%;
+    border-radius: 10px;
+    flex-grow: 1;
+  }
+
+  .userNav__bottom {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    min-width: auto;
+  }
+
+  .userNav__icon--bell,
+  .userNav__user-section {
+    display: none;
+  }
+
+  .userNav__icon img {
+    height: 24px;
+    width: 24px;
+  }
+
+  .userNav__filter-label {
+    width: 53px;
+  }
+
+  .userNav__top {
+    display: flex;
+    /* width: auto;
+    flex: 1; */
+
+    display: flex;
+    gap: 30px;
+
+    justify-content: space-between;
+  }
+
+  .userNav__small-screen__icon {
+    display: flex;
+  }
+
+  .userNav__filter-icon {
+    background-color: var(--golden-yellow);
+    box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+    width: 56px !important;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    /* Styles for the search icon next to the filter */
+  }
+
+  .userNav__filter-icon svg {
+    height: 30px;
+    width: 30px;
+  }
+
+  .user-navbar-sm {
+    display: none;
+  }
+}
+
+@media screen and (max-width: 700px) {
+  .userNav--user {
+    display: none;
+  }
+  .user-navbar-sm__fixed-nav {
+    left: 0;
+    right: 0;
+    z-index: 10;
+    position: fixed;
+  }
+
+  .user-navbar-sm {
+    transition: all 3s;
+    display: block;
+    background-color: var(--dark-grayish);
+    padding: 10px;
+    padding-top: 10px;
+  }
+
+  .user-navbar-sm__top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .user-navbar-sm__logo {
+    color: var(--black);
+  }
+
+  .user-navbar-sm__logo a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .userNav__icon img {
+    height: 100%;
+    width: 100%;
+  }
+
+  .userNav__icon svg {
+    height: 24px;
+    width: 24px;
+  }
+
+  .userNav__logo {
+    font-size: 22px;
+  }
+
+  .user-navbar-sm__navs {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .userNav__icon--user {
+    border-radius: 50%;
+    height: 28px;
+    width: 28px;
+    /* Styles specific to the user image/icon */
+  }
+
+  .userNav__icon--cart {
+    /* Styles specific to the cart icon */
+    border-radius: 50%;
+    height: 28px;
+    width: 28px;
+    /* background-color: blue; */
+  }
+
+  .cart-item-count {
+    position: absolute;
+    top: -4px;
+    left: -4px;
+    background-color: var(--tomato);
+    color: white;
+    font-size: 9px;
+    border-radius: 50%;
+    width: 14px;
+    height: 14px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .usernav-hamsburger-icon svg {
+    height: 30px;
+    width: 30px;
+    color: var(--more-muted);
+  }
+
+  .user-navbar-sm__bottom {
+    margin-top: 10px;
+    height: 32px;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .userNav__filter-input-wrapper {
+    height: auto;
+    width: 100%;
+    max-width: 100%;
+    flex-grow: 1;
+    position: relative;
+  }
+
+  .userNav__filter-input_sm {
+    height: 32px;
+    background-color: var(--white);
+    border: none;
+    width: 100%;
+    outline: none;
+    font-weight: 300;
+    font-size: 11px;
+    text-indent: 40px;
+    border-top-left-radius: 50;
+    border-bottom-left-radius: 0;
+    border-radius: 15px;
+    /* box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.1); */
+  }
+
+  .userNav__filter-label {
+    width: auto;
+    flex-shrink: 1;
+    background-color: transparent;
+    box-shadow: none;
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+    font-family: Inter;
+    color: #282727;
+    top: 60%;
+    font-weight: 300;
+    left: 20px;
+    transform: translate(-50%, -50%);
+    position: absolute;
+  }
+
+  .userNav__icon--bell {
+    /* box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.5); */
+    display: block;
+    /* box-shadow: none; */
+    position: relative;
+    height: 25px;
+    width: 25px;
+    color: var(--more-muted);
+  }
+
+  .userNav__icon img {
+    height: 22px;
+    width: 22px;
+    color: var(--more-muted);
+  }
+
+  .userNav__dot {
+    position: absolute;
+    height: 14px;
+    width: 14px;
+    background-color: var(--tomato);
+    border-radius: 50%;
+    top: -2px;
+    color: var(--white);
+    right: 0px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 7px;
+  }
+
+  .userNav__icon--user img {
+    border: 1px solid var(--navyblue);
+  }
+}
+
+@media (max-width: 480px) {
+}

@@ -1,0 +1,8 @@
+.site__rating {
+	color: var(--yellow);
+	/* margin-bottom: 4px; */
+	/* Styles for the star rating section */
+}
+.site__rating path {
+	height: 10px;
+}

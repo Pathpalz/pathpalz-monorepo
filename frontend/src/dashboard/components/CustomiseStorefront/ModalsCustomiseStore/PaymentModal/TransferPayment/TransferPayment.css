@@ -1,0 +1,76 @@
+.customisestore-transfer-container{
+  /* border: 2px solid red; */
+}
+
+
+.customisestore-transfer-header{
+  /* border: 2px solid red; */
+  color: rgba(5, 5, 5, 1);
+  /* color: pink; */
+  font-size: larger;
+
+  font-weight: 500;
+}
+
+.customisestore-transfer-infogroup{
+  /* border: 2px solid yellow; */
+  display: flex;
+  justify-content: space-between;
+
+}
+
+
+.customisestore-transfer-content{
+  /* border: 2px solid saddlebrown; */
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+
+
+
+.customisestore-transfer-infogroup-maintext{
+  color: rgba(57, 103, 146, 1);
+
+}
+
+.customisestore-transfer-infogroup-subtext{
+  color: rgba(0, 0, 0, 0.5);
+
+}
+
+
+.customisestore-transfer-infogroup-left{
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.customisestore-transfer-infogroup-right{
+  display: flex;
+
+  align-items: flex-end;
+  
+   /* flex-direction: column; */
+  gap: 9px;
+}
+
+
+.customisestore-transfer-footer{
+  display: flex;
+  flex-direction: column;
+  /* justify-content: center; */
+  /* border: 2px solid red; */
+  align-items: center;
+  gap: 15px;
+  margin: 30px 0;
+}
+
+
+.customisestore-transfer-footer > img{
+  
+  width: 50px;
+  height: auto;
+}

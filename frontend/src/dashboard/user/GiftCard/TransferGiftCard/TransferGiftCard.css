@@ -1,0 +1,101 @@
+.transfer-gift-card__top-banner {
+	background: url("../../../../assets/images/giftcard-banner.png");
+	height: 142px;
+	background-repeat: no-repeat;
+	padding: 0px;
+	background-position: center;
+	background-size: cover;
+}
+.transfer-gift-card {
+	font-family: Inter;
+	background-color: var(--white);
+	border-radius: 8px;
+	margin: 0 20px;
+	margin-top: 20px;
+}
+.transfer-gift-card a {
+	color: inherit;
+	text-decoration: none;
+}
+.transfer-gift-card__container {
+	padding: 20px;
+	max-width: 1300px;
+	margin: auto;
+}
+.transfer-gift-card__input-form {
+}
+.transfer-gift-card__delivery-options {
+	display: flex;
+	align-items: center;
+	margin: 10px 0;
+}
+.transfer-gift-card__balance-info {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+.transfer-gift-card__label-text {
+	font-size: 40px;
+	color: var(--lightblack);
+	font-weight: 500;
+}
+.transfer-gift-card__form-fields {
+	margin-top: 20px;
+}
+.transfer-gift-card__form-field {
+	display: flex;
+	align-items: center;
+	/* justify-content: center; */
+}
+.transfer-gift-card__label,
+.transfer-gift-card__label {
+	font-size: 20px;
+	font-weight: 500;
+	display: block;
+	width: 200px;
+}
+.transfer-gift-card__input {
+	margin: 10px 0px;
+	border-radius: 8px;
+	padding:0px 10px;
+	outline: none;
+	border: 1px solid var(--transparent-black);
+	width: 455px;
+	background-color: #f0f1f5;
+	height: 71px;
+
+	font-size: 20px;
+}
+
+.transfer-gift-card__delivery-option {
+	cursor: pointer;
+	padding: 5px 10px;
+	border: 1px solid var(--light--navyblue);
+	border-radius: 5px;
+	margin-right: 10px;
+}
+.transfer-gift-card__delivery-option--active{
+  background-color: rgba(36, 148, 196, 0.40);
+}
+.transfer-gift-card__shopping{
+  font-size: 16px;
+	color: var(--light--navyblue);
+	font-size: 25px;
+	font-weight: 500;
+	cursor: pointer;
+	font-weight: bold;
+	text-align: center;
+}
+.transfer-gift-card__form-button-field{
+display: flex;
+}
+.transfer-gift-card__submit-button {
+	width: 455px;
+  /* margin: auto; */
+	height: 71px;
+	font-size: 24px;
+	border: none;
+	margin-top: 10px;
+	border-radius: 24px;
+	background-color: var(--lightest-green);
+}

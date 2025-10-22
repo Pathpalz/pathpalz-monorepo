@@ -1,0 +1,144 @@
+/* Block: HomeProductSection */
+.home-product-section {
+  /* Styles for the main product section container */
+  display: flex;
+  align-items: center;
+
+  position: relative;
+  padding: 20px;
+  margin-top: 20px;
+  font-family: Inter;
+  background-color: var(--white);
+  transition: all 0.3s;
+  transition: all 0.3s;
+}
+
+.home-product-section__heading {
+  font-weight: 700;
+  font-size: 23px;
+}
+
+.home-product-section__slide-section {
+  width: 100%;
+}
+
+.home-product-section:hover .home-product-section__button {
+  opacity: 1;
+
+}
+
+.home-product-section__slider-image {
+  height: 183px;
+  width: 250px;
+  object-fit: cover;
+  transition: all 0.4s;
+  scroll-snap-stop: normal;
+  scroll-snap-align: start;
+  flex-shrink: 0;
+}
+
+.home-product-section__slider-image:hover {
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.5);
+}
+.home-product-section__slider {
+  /* Styles for the product slider */
+
+  display: flex;
+  /* flex-grow: 0; */
+  overflow-x: scroll;
+    scroll-snap-type:x mandatory;
+  scroll-snap-align: start;
+  scroll-behavior: smooth;
+  gap: 20px;
+  margin: auto;
+  margin-top: 10px;
+  width: 100%;
+  padding: 10px 20px;
+}
+
+.home-product-section__slider::-webkit-scrollbar {
+  display: none;
+}
+
+
+/* Buttons */
+.home-product-section__button {
+  /* Styles for the navigation buttons */
+
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  /* background-color: #333; */
+  color: var(--black);
+  border: none;
+  cursor: pointer;
+  padding: 10px;
+  border-radius: 50%;
+  display: flex;
+  opacity: 0;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  transition: all 0.6s;
+  background-color: var(--verydark-grayish);
+}
+
+.home-product-section__button svg {
+  height: 20px;
+  width: 20px;
+}
+
+.home-product-section__button:hover {
+  background-color: var(--gray);
+}
+
+.home-product-section__button--left {
+  /* Styles for the left button */
+  left: 10px;
+}
+
+.home-product-section__button--right {
+  /* Styles for the right button */
+  right: 10px;
+}
+@media screen and (max-width: 700px) {
+  .home-product-section{
+padding: 10px;
+  }
+  .home-product-section__heading {
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.home-product-section__slider{
+  /* padding-top: 0; */
+  padding: 0;
+}
+  .home-product-section__slider-image {
+  height: 85px;
+  width: 110px;
+  object-fit: cover;
+  transition: all 0.4s;
+  scroll-snap-stop: normal;
+  scroll-snap-align: start;
+  flex-shrink: 0;
+}
+}
+/* Slider */
+
+@media screen and (max-width: 500px) {
+.home-product-section {
+  /* Styles for the main product section container */
+  display: flex;
+  align-items: center;
+
+  position: relative;
+  padding: 20px;
+  margin-top: 10px;
+  font-family: Inter;
+  background-color: var(--white);
+  transition: all 0.3s;
+  transition: all 0.3s;
+}
+
+}

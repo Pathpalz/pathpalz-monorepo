@@ -1,0 +1,167 @@
+/* using postcss for custom breakpoint names */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --white: #ffffff;
+  --dark-white: #f8fbfe;
+  --dark-gray: #f5f5f5;
+  --gray: #f3f4f6;
+  --darker-gray: rgba(0, 0, 0, 0.6);
+  --mid_dark-gray: #606063;
+  --light-grayish: #eeecec;
+  --dark-grayish: #f0f0f0;
+  --verydark-grayish: #d9d9d9;
+  --skyblue: #e4ecee;
+  --navyblue: #023e74;
+  --light--navyblue: #0078d9;
+  --light-blue: #2495c4;
+  --lighter-blue: #7FBEF2;
+
+  --light-skyblue: #bcf0f4;
+  --black: rgba(0, 0, 0, 0.7);
+  --lightblack: #050505;
+  --transparent-black: #0000001a;
+  --muted: #00000080;
+  --more-muted: rgba(0, 0, 0, 0.7);
+  --lightgreen: #14db34;
+  --golden-yellow: #cba34b;
+  --yellow: #f3b519;
+  --lighter-green: #29c763;
+  --lightest-green: #4fa647;
+  --lightest-green2: #23C55E;
+  --lighting-green: #dcfce7;
+  --tomato: #fb1416;
+  --redish: #ff0002;
+
+  /*  screen sizes */
+  --laptop-size: 1440px;
+  --sm: 640px;
+  --md: 768px;
+  --lg: 1024px;
+  --xl: 1280px;
+
+}
+
+
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+  background-color: var(--white);
+}
+
+::-webkit-scrollbar-track {
+  background-color: var(--white);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: var(--light-grayish);
+  border-radius: 10px;
+  border: 2px solid var(--white);
+  transition: background-color 0.3s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: var(--gray);
+}
+
+
+body {
+  /* padding: 20px 0; */
+  /* width: 100%;
+  min-width: 1228px; */
+  height: 100vh;
+  background-color: var(--light-skyblue);
+  /* overflow: hidden; */
+  overflow-y: scroll;
+  font-display: swap
+  
+}
+input{
+  transition: all 0.3s ease;
+}
+
+input:focus {
+  border: 1px solid var(--lighter-blue); 
+  /* box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.2);  */
+  
+}
+button {
+  border: none;
+  outline: none;
+  	box-shadow: 0px 0px 4px 0px rgba(0, 0, 0, 0.2);
+}
+
+#root {
+  margin: auto;
+}
+.row {
+  margin: auto;
+  max-width: 1550px;
+}
+
+.inter {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+.site-loading {
+  margin-top: 15px;
+  display: flex;
+  padding: 0 20px;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+.not-available {
+  width: 100%;
+  text-align: center !important;
+  padding: 10px;
+  font-family: Inter;
+  font-weight: 400;
+}
+
+.none-found {
+  text-align: center;
+  padding: 10px;
+  font-family: "Montserrat";
+  font-weight: 500;
+  color: var(--tomato);
+}
+
+.site-intial-loading {
+  min-height: 620px;
+  margin-top: 50px;
+  width: 100%;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+
+}
+.react-hot-toast {
+  animation: slide-in 0.5s ease-out;
+  transition: all 0.3s ease;
+  font-family: Inter;
+}
+
+
+
+@keyframes slide-in {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+

@@ -1,0 +1,49 @@
+.headline_menu_customise_store-content-container{
+  width: 90%;
+  /* border: 2px solid red; */
+  margin: 10px auto;
+}
+
+.headline_menu_customise_store-content-subcontainer{
+  width: 100%;
+  /* border: 2px solid red; */
+}
+
+.headline_menu_customise_store-top-content{
+  /* border: 2px solid green; */
+}
+
+.headline_menu_customise_store-top-content > div{
+  /* border: 2px solid green; */
+  margin-bottom: 15px;
+
+}
+
+.headline_menu_customise_store-top-content > input{
+  /* border: 2px solid green; */
+  width: 100%;
+  padding: 5px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+
+}
+
+.headline_menu_customise_store-bottom-content{
+  /* border: 2px solid yellow; */
+}
+
+
+.headline_menu_customise_store-bottom-content > div{
+  /* border: 2px solid green; */
+  margin-bottom: 15px;
+
+}
+
+.headline_menu_customise_store-bottom-content > input{
+  /* border: 2px solid green; */
+  width: 100%;
+  padding: 5px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+
+}

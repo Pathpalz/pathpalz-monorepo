@@ -1,0 +1,49 @@
+.help-center-accordian__title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+}
+
+.help-center-accordian__list {
+  display: flex;
+  flex-direction: column;
+}
+
+.help-center-accordian__item {
+  border-bottom: 1px solid #ddd;
+
+  padding: 1.5rem 0;
+  background-color: #fff;
+}
+
+.help-center-accordian__question {
+  font-weight: 600;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+}
+
+.help-center-accordian__icons {
+  display: flex;
+  gap: 0.3rem;
+}
+
+.help-center-accordian__icon {
+  font-size: 1rem;
+  color: #555;
+}
+
+.help-center-accordian__answer {
+  margin-top: 0.75rem;
+  line-height: 1.6;
+  color: #333;
+}
+
+
+.help-center-accordian__answer {
+  margin-top: 0.75rem;
+  line-height: 1.6;
+  color: #333;
+  transition: all 0.3s ease-in-out;
+}

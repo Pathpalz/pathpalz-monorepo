@@ -1,0 +1,41 @@
+.hero_menu_customise_store-content-container{
+  /* border: 2px solid red; */
+}
+
+.hero_menu_customise_store-content-subcontainer{
+  width: 90%;
+  margin: 20px auto;
+  /* border: 2px solid yellow; */
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+
+}
+
+.hero_menu_customise_store-content-subcontainer > div { 
+  /* border: 2px solid rebeccapurple; */
+
+}
+
+.hero_menu_customise_store-active-menu{
+  border-bottom: 5px solid rgba(36, 149, 196, 1);
+
+
+}
+
+.hero_menu_customise_store-link-wrapper{
+  cursor: pointer;
+  height: 27px;
+  /* padding-bottom: 1px; */
+  /* border: 2px solid red; */
+}
+
+.hero_menu_customise_store-link-wrapper > span{
+ 
+  padding-bottom: 2px;
+  /* border: 2px solid red; */
+}
+
+.hero_menu_customise_store-link-wrapper > span:hover{
+    border-bottom: 5px solid rgba(36, 149, 196, 1);
+}

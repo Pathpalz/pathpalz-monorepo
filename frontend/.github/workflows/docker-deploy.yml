@@ -1,0 +1,205 @@
+name: Palsync Frontend Docker Deployment
+
+on:
+  push:
+    branches:
+      - master
+
+jobs:
+  code_quality_scan:
+    runs-on: ubuntu-latest
+    outputs:
+      eslint_failed: ${{ steps.lint_check.outputs.failed }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 'lts/*'
+
+      - name: Install Dependencies
+        run: npm ci
+
+      - name: Run ESLint and Save Report
+        id: run_linter
+        run: |
+          npx eslint . --ext .js,.jsx,.ts,.tsx --format json -o eslint-report.json || true
+
+      - name: Check ESLint Results and Notify n8n
+        id: lint_check
+        continue-on-error: true
+        run: |
+          set -euxo pipefail
+
+          ERROR_COUNT=$(jq '[.[].errorCount] | add' eslint-report.json 2>/dev/null || echo 0)
+          echo "Extracted ERROR_COUNT: $ERROR_COUNT"
+
+          if [ "$ERROR_COUNT" -gt 0 ]; then
+            echo "Generating detailed ESLint error log (top 10)..."
+            jq -r '
+              map(
+                .filePath as $file |
+                .messages[] | "\($file):\(.line):\(.column) - \(.message) (\(.ruleId))"
+              ) | .[0:10] | join("\n")
+            ' eslint-report.json > detailed_errors.txt
+          else
+            echo "No lint errors" > detailed_errors.txt
+          fi
+
+          jq -n \
+            --arg event "ESLint Errors" \
+            --arg status "$( [ "$ERROR_COUNT" -gt 0 ] && echo "Failure" || echo "Success" )" \
+            --arg summary "Lint errors detected: $ERROR_COUNT issues." \
+            --arg details "$(cat detailed_errors.txt)" \
+            '{event: $event, status: $status, summary: $summary, details: $details}' > eslint_payload.json
+
+          echo "Payload to send:"
+          cat eslint_payload.json
+
+          HTTP_CODE=$(curl -s -o /dev/null -w "%{http_code}" -X POST https://pathpalz.app.n8n.cloud/webhook/frontend-alerts \
+            -H "Content-Type: application/json" \
+            -d @eslint_payload.json)
+
+          echo "Webhook HTTP status code: $HTTP_CODE"
+
+          if [ "$HTTP_CODE" -ne 200 ]; then
+            echo "❌ Failed to send ESLint errors to Slack"
+          else
+            echo "✅ ESLint message sent to Slack"
+          fi
+
+          if [ "$ERROR_COUNT" -gt 0 ]; then
+            echo "failed=true" >> $GITHUB_OUTPUT
+          else
+            echo "failed=false" >> $GITHUB_OUTPUT
+          fi
+
+
+  build_and_push_docker_image:
+    needs: code_quality_scan
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 'lts/*'
+
+      - name: Install Dependencies
+        run: npm ci
+
+      - name: Build Frontend App
+        id: build_frontend
+        env:
+          VITE_N8N_WEBHOOK_URL: ${{ secrets.VITE_N8N_WEBHOOK_URL }}
+        run: |
+          if ! npm run build; then
+            curl -X POST https://pathpalz.app.n8n.cloud/webhook/frontend-alerts \
+              -H "Content-Type: application/json" \
+              -d '{"event":"Build Failed","status":"Failure","summary":"The frontend build failed during CI."}'
+            exit 1
+          else
+            curl -X POST https://pathpalz.app.n8n.cloud/webhook/frontend-alerts \
+              -H "Content-Type: application/json" \
+              -d '{"event":"Build Success","status":"Success","summary":"Frontend build completed successfully."}'
+          fi
+
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v3
+
+      - name: Log in to Docker Hub
+        uses: docker/login-action@v3
+        with:
+          username: ${{ secrets.DOCKER_USERNAME }}
+          password: ${{ secrets.DOCKER_PASSWORD }}
+
+      - name: Build and Push Docker Image
+        id: build_image
+        run: |
+          IMAGE_TAG="${{ github.sha }}"
+          FULL_IMAGE_NAME="${{ secrets.DOCKER_USERNAME }}/frontend-app:$IMAGE_TAG"
+          echo "Building image: $FULL_IMAGE_NAME"
+          if ! docker build -t $FULL_IMAGE_NAME . ; then
+            curl -X POST https://pathpalz.app.n8n.cloud/webhook/frontend-alerts \
+              -H "Content-Type: application/json" \
+              -d "{\"event\":\"Docker Build Failed\",\"status\":\"Failure\",\"summary\":\"Docker image build failed for tag $IMAGE_TAG.\"}"
+            exit 1
+          fi
+
+          echo "Pushing image: $FULL_IMAGE_NAME"
+          if ! docker push $FULL_IMAGE_NAME ; then
+            curl -X POST https://pathpalz.app.n8n.cloud/webhook/frontend-alerts \
+              -H "Content-Type: application/json" \
+              -d "{\"event\":\"Docker Push Failed\",\"status\":\"Failure\",\"summary\":\"Docker image push failed for tag $IMAGE_TAG.\"}"
+            exit 1
+          fi
+
+          echo "Pushing 'latest' tag..."
+          docker tag $FULL_IMAGE_NAME ${{ secrets.DOCKER_USERNAME }}/frontend-app:latest
+          if ! docker push ${{ secrets.DOCKER_USERNAME }}/frontend-app:latest ; then
+            curl -X POST https://pathpalz.app.n8n.cloud/webhook/frontend-alerts \
+              -H "Content-Type: application/json" \
+              -d "{\"event\":\"Docker Push Failed\",\"status\":\"Failure\",\"summary\":\"Docker image push failed for 'latest' tag.\"}"
+            exit 1
+          fi
+
+          echo "image_name=$FULL_IMAGE_NAME" >> $GITHUB_OUTPUT
+
+          curl -X POST https://pathpalz.app.n8n.cloud/webhook/frontend-alerts \
+            -H "Content-Type: application/json" \
+            -d "{\"event\":\"Docker Build and Push Success\",\"status\":\"Success\",\"summary\":\"Docker image built and pushed successfully: $FULL_IMAGE_NAME\"}"
+
+      - name: Trigger Vercel Deployment
+        run: |
+          echo "Triggering Vercel deployment for the master branch..."
+          if ! curl -X POST "${{ secrets.VERCEL_DEPLOY_HOOK_URL }}" ; then
+            curl -X POST https://pathpalz.app.n8n.cloud/webhook/frontend-alerts \
+              -H "Content-Type: application/json" \
+              -d '{"event":"Vercel Deployment Failed","status":"Failure","summary":"Triggering Vercel deployment hook failed."}'
+            exit 1
+          else
+            curl -X POST https://pathpalz.app.n8n.cloud/webhook/frontend-alerts \
+              -H "Content-Type: application/json" \
+              -d '{"event":"Vercel Deployment Triggered","status":"Success","summary":"Vercel deployment triggered successfully."}'
+          fi
+
+  deploy_to_ec2:
+    needs: build_and_push_docker_image
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Setup SSH agent
+        uses: webfactory/ssh-agent@v0.9.0
+        with:
+          ssh-private-key: ${{ secrets.EC2_SSH_KEY }}
+
+      - name: Deploy to EC2
+        run: |
+          ssh -o StrictHostKeyChecking=no ${{ secrets.EC2_USER }}@${{ secrets.EC2_HOST }} << 'EOF'
+            set -e  # Exit immediately if a command fails
+            
+            echo "Pulling latest Docker image..."
+            docker pull ${{ secrets.DOCKER_USERNAME }}/frontend-app:latest
+
+            echo "Stopping and removing old container if it exists..."
+            docker rm -f frontend-app || true
+
+            echo "Running new container on internal port 3000..."
+            docker run -d --name frontend-app -p 3000:80 ${{ secrets.DOCKER_USERNAME }}/frontend-app:latest
+
+            echo "Waiting for app to become healthy..."
+            sleep 5
+
+            echo "Checking app health..."
+            if ! curl -f http://localhost:3000; then
+              echo "❌ App health check failed!"
+              exit 1
+            fi
+
+            echo "✅ Deployment complete and app is running."
+          EOF
+
+          

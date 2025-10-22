@@ -1,0 +1,17 @@
+.rating {
+  display: flex;
+}
+
+.rating__star {
+  font-size: 24px;
+  cursor: pointer;
+  color: #ccc; /* Default color for empty stars */
+}
+
+.rating__star--filled .rating__icon {
+  color: var(--yellow); 
+}
+
+.rating__icon {
+  transition: color 0.2s ease;
+}

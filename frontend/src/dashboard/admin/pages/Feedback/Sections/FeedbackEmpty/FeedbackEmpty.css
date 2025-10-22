@@ -1,0 +1,20 @@
+.business-feedback-empty{
+/* height: inherit; */
+/* background-color: aquamarine; */
+display: flex;
+flex-direction: column;
+height: 300px;
+align-items: center;
+width: 100%;
+justify-content: center;
+}
+/* .business-feedback-empty__img-section{
+
+}
+.business-feedback-empty__img{
+
+}
+*/
+.business-feedback-empty__text-section{
+margin-top:20px
+} 

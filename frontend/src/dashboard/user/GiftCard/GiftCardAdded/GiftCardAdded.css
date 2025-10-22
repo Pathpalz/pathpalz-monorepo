@@ -1,0 +1,124 @@
+/* Block: gift-card-added */
+.gift-card-added {
+	background-color: #f9f9f9;
+	border-radius: 8px;
+	width: 100%;
+	max-width: 600px;
+  padding: 20px;
+  font-family: Inter;
+	margin: 0 20px;
+  margin:auto;
+	margin-top: 20px;
+}
+
+
+/* Greeting */
+.gift-card-added__greeting {
+	font-size: 20px;
+	font-weight: bold;
+	margin-bottom: 20px;
+}
+
+/* Message container */
+.gift-card-added__message {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	margin-bottom: 20px;
+}
+
+/* Check icon */
+.gift-card-added__check-icon {
+	margin-bottom: 10px;
+  padding:10px;
+  color: var(--white);
+  background-color: #45a049;
+  border-radius: 40%;
+  font-size: 20px;
+}
+
+/* Info text */
+.gift-card-added__info-text {
+	font-size: 14px;
+	color: var(--mid_dark-gray);
+	text-align: center;
+	margin-top: 10px;
+}
+
+/* Balance sections */
+.gift-card-added__balance {
+	display: flex;
+	justify-content: space-between;
+	margin-bottom: 10px;
+}
+
+.gift-card-added__balance-label {
+	font-size: 14px;
+	color: var(--mid_dark-gray);
+}
+
+.gift-card-added__balance-amount {
+	font-size: 16px;
+	font-weight: bold;
+	color: #000; 
+}
+
+/* Button to send a thank you */
+.gift-card-added__thank-you-button {
+	margin-top: 20px;
+}
+
+.gift-card-added__button {
+	background-color: #4caf50;
+	color: var(--black);
+	border: none;
+	padding: 10px 20px;
+	font-size: 16px;
+	cursor: pointer;
+	border-radius: 16px;
+	width: 100%;
+}
+
+.gift-card-added__button:hover {
+	background-color: #45a049;
+}
+
+/* Actions section */
+.gift-card-added__actions {
+	margin-top: 40px;
+  /* border: 1px solid #ccc; */
+}
+
+/* Single action item */
+.gift-card-added__action {
+  border-bottom: 1px solid #ccc;
+  width: 100%;
+  padding: 10px 0px;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-bottom: 15px;
+}
+
+/* Action label */
+.gift-card-added__action-label {
+	font-size: 14px;
+	color: var(--black);
+	cursor: pointer;
+	transition: color 0.3s;
+}
+
+.gift-card-added__action-label:hover {
+	color: #0056b3;
+}
+
+/* Action icon */
+.gift-card-added__action-icon {
+	font-size: 18px;
+	color: #007bff;
+	transition: transform 0.3s;
+}
+
+.gift-card-added__action-icon:hover {
+	transform: translateX(5px);
+}

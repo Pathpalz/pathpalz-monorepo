@@ -1,0 +1,114 @@
+.guest-checkout {
+	padding: 20px;
+	font-family: Inter;
+  width: 100%;
+  max-width: 700px;
+}
+.guest-checkout__heading {
+	font-size: 24px;
+	font-weight: 500;
+}
+.guest-checkout__already-have-account {
+	color: var(--muted);
+}
+.guest-checkout__already-have-account a {
+	text-decoration: none;
+	color: var(--light--navyblue);
+}
+
+.guest-checkout__twin-field {
+	display: flex;
+	gap: 20px;
+}
+.guest-checkout__submit {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+.guest-checkout__submit-btn--cancel, .guest-checkout__submit-btn--continue{
+  background-color: var(--muted);
+  text-align: center;
+  margin-top: 30px;
+
+  border-radius: 8px;
+  font-weight: 500;
+  font-size: 20px;
+  color: var(--white);
+  padding: 10px 16px;
+  cursor: pointer;
+
+}
+.guest-checkout__submit-btn--cancel{
+   background-color: var(--tomato);
+}
+.guest-checkout__input-field {
+	flex: 1;
+}
+
+.guest-checkout__label {
+	/* Styles for labels */
+	display: block;
+	margin: 10px 0px;
+	margin-top: 20px;
+	font-weight: 600px;
+	font: 20px Inter;
+}
+
+.guest-checkout__input {
+	width: 100%;
+	height: 58px;
+	border-radius: 8px;
+	background-color: var(--dark-white);
+	outline: none;
+	border: 1px solid var(--navyblue);
+	display: block;
+	box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+	text-indent: 20px;
+	font-size: 20px;
+	color: var(--muted);
+	padding: 0 10px;
+	padding-left: 5px;
+
+	/* Styles for input fields (text, number, select) */
+}
+@media screen and (max-width:900px) {
+
+.guest-checkout__label {
+	/* Styles for labels */
+	display: block;
+	margin: 10px 0px;
+	margin-top: 10px;
+	font-weight: 600px;
+	font-size: 14px;
+}
+.guest-checkout__input {
+	width: 100%;
+	height: 50px;
+	border-radius: 6px;
+	background-color: var(--dark-white);
+	outline: none;
+	border: 1px solid var(--navyblue);
+	display: block;
+	box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+	text-indent: 20px;
+	font-size: 18px;
+	color: var(--muted);
+	padding: 0 10px;
+	padding-left: 5px;
+
+	/* Styles for input fields (text, number, select) */
+}
+
+.guest-checkout__submit-btn--cancel, .guest-checkout__submit-btn--continue{
+  text-align: center;
+  margin-top: 30px;
+
+  border-radius: 8px;
+  font-weight: 500;
+  font-size: 16px;
+  color: var(--white);
+  padding: 8px 14px;
+
+}
+
+}

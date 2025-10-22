@@ -1,0 +1,29 @@
+.all-product-admin-header{
+  display: flex;
+  justify-content: space-between;
+  margin: 0 50px;
+}
+
+
+.all-product-admin-header{
+  display: flex;
+  justify-content: space-between;
+  margin: 0 50px;
+  align-items: center;
+  padding: 5px;
+}
+
+
+.all-product-admin-previewproduct{
+  /* border: 2px solid red; */
+}
+
+
+.all-product-admin-previewproduct > button{
+  /* border: 2px solid red; */
+  background-color:  rgba(79, 166, 71, 1);
+  color: white;
+  border-radius: 4px;
+  padding: 5px;
+}
+

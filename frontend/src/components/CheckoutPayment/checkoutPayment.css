@@ -1,0 +1,41 @@
+.checkout-payment {
+	font-family: Inter;
+	padding: 20px;
+}
+/* Header Section */
+.checkout-payment__header {
+	/* display: flex; */
+	justify-content: space-between;
+	margin-bottom: 15px;
+}
+
+.checkout-payment__header-title {
+	font-size: 24px;
+	font-weight: 500;
+}
+.payment-popup{
+  margin: auto;
+  margin-top: 40px;
+}
+
+.checkout-payment__header-label {
+	font-size: 17px;
+	color: var(--lightblack);
+}
+
+/* Address Section */
+.checkout-payment__address {
+	margin-bottom: 20px;
+}
+
+.checkout-payment__address-name {
+	font-size: 1.2em;
+
+	color: var(--black);
+}
+
+.select-delivery__address-details {
+	font-size: 20px;
+	color: var(--black);
+	margin-top: 5px;
+}

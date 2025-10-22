@@ -1,0 +1,131 @@
+.business-product__previewmodal__content__container {
+	font-family: Inter;
+}
+.business-product__previewmodal__content__subcontainer {
+}
+.business-product__previewmodal__content__top {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	font-weight: 700;
+}
+.business-product__previewmodal__content__top-left{
+
+}
+.business-product__previewmodal__content__top-right{
+  display: flex;
+  gap: 10px;
+
+}
+.business-product__previewmodal__content__top-right > button{
+padding: 8px 14px;
+border-radius: 8px;
+border: none;
+outline: none;
+font-size: 17px;
+display: flex;
+align-items: center;
+gap: 5px;
+font-weight: 500;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.business-product__previewmodal__content__middle {
+	display: flex;
+	margin: 20px 0px;
+	gap: 20px;
+}
+.business-product__previewmodal__content__middle-left {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+	font-weight: 500;
+	font-size: 17px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+.business-product__previewmodal__content__middle-right {
+	font-size: 17px;
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+.business-product__previewmodal__content__middle-right--img {
+	display: flex;
+	gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.business-product__previewmodal__content__bottom {
+	display: flex;
+	justify-content: end;
+	gap: 20px;
+}
+.business-product__previewmodal__content__cancel__button {
+	border: none;
+	padding: 10px;
+	border-radius: 8px;
+	background-color: var(--white);
+	box-shadow: 0px 2px 2px rgba(0, 0, 0, 0.2);
+}
+.business-product__previewmodal__content__importitem__button {
+	border: none;
+	background-color: var(--white);
+	box-shadow: 0px 2px 2px rgba(0, 0, 0, 0.2);
+	padding: 10px;
+	border-radius: 8px;
+}
+
+.admin-feedback-overview__table table {
+	width: 100%;
+	border-collapse: collapse;
+	border: none;
+	margin: 20px 0;
+	margin-top: 10px;
+	font-size: 17px;
+	font-weight: 400;
+}
+.admin-feedback-overview__table th,
+.admin-feedback-overview__table td {
+	padding: 10px 20px;
+	text-align: left;
+}
+
+.admin-feedback-overview__table th {
+	background-color: #f4f4f4;
+	font-size: 17px;
+	font-weight: 400;
+}
+.admin-feedback-overview__table td {
+	border-bottom: 1px solid #ddd;
+}
+.admin-feedback-overview__exempt-row td{
+  border-bottom:none ;
+
+}
+
+.admin-feedback-overview__table td input[type="checkbox"] {
+	margin: 0;
+	border-radius: 8px;
+}

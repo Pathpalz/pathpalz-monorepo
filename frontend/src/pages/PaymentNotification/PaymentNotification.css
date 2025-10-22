@@ -1,0 +1,21 @@
+.payment-notification{
+  min-height: 100vh;
+  padding:20px ;
+  font-family: Inter;
+  background-color: var(--dark-grayish);
+}
+.payment-notification__header{
+  display: flex;
+  align-items: center;
+  /* justify-content: center; */
+  font-size: 22px;
+  font-family: "Montserrat";
+  font-weight: 700;
+  gap: 5px;
+}
+.payment-notification__header img{
+cursor: pointer;
+}
+.payment-notification__header span{
+cursor: pointer;
+}

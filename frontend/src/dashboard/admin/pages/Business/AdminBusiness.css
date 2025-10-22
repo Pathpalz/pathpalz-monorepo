@@ -1,0 +1,20 @@
+.adminbusiness__allmodal__main{
+
+}
+
+.adminbusiness__allmodal__container{
+
+}
+
+.adminbusiness__allmodal__close__button{
+
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: transparent;
+  /* border: 2px solid red; */
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+
+}

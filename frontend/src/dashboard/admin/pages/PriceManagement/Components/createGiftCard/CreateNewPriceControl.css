@@ -1,0 +1,160 @@
+.admin-create-price-attr {
+	
+	font-family: Inter;
+	background-color: var(--white);
+	max-width: 96%;
+  margin: 20px auto;
+  padding: 20px 40px;
+  border-radius: 8px;
+}
+.admin-create-price-attr__title {
+	font-weight: 600;
+	font-size: 24px;
+  display: flex;
+  align-items: center;
+}
+.admin-create-price-attr__text {
+	font-size: 24px;
+	margin-top: 20px;
+  font-weight: 500;
+
+}
+.admin-create-price-attr__text-bottom {
+	font-size: 24px;
+	margin-top: 20px;
+	margin-bottom: 10px;
+  font-weight: 500;
+
+}
+.admin-create-price-attr__form-section-one{
+  display: flex;
+  flex-direction: row;
+  margin-top: 30px;
+  gap:20px;
+  align-items: center;
+  /* justify-content:  center; */
+}
+.admin-create-price-attr__form-group {
+flex: 1;
+}
+.admin-create-price-attr__form-group__sub-group{
+  display: flex;
+  margin-top: 10px;
+  gap: 20px;
+  flex: 1;
+}
+.admin-create-price-attr__form-group__sub-group-field{
+  flex: 1;
+}
+.admin-create-price-attr__form {
+	width: 100%;
+}
+.admin-create-price-attr__field {
+	flex: 1;
+}
+.admin-create-price-attr__text-note {
+	font-size: 20px;
+	margin-bottom: 10px;
+}
+.admin-create-price-attr__label {
+	display: block;
+	margin: 10px 0px;
+	/* margin-top: 20px; */
+	font-weight: 600px;
+	font: 20px Inter;
+}
+
+.admin-create-price-attr__input {
+  max-width: 400px;
+	width: 100%;
+	height: 58px;
+	border-radius: 8px;
+	background-color: var(--dark-white);
+	outline: none;
+	border: 1px solid var(--navyblue);
+	display: block;
+	box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+	/* text-indent: 20px; */
+	font-size: 15px;
+	color: var(--muted);
+	padding: 0 20px;
+
+}
+.admin-create-price-attr__textarea{
+  width: 100%;
+
+	border-radius: 8px;
+	background-color: var(--dark-white);
+	outline: none;
+	border: 1px solid var(--navyblue);
+	display: block;
+	box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+	font-size: 15px;
+	color: var(--muted);
+	padding: 20px;
+}
+.admin-create-price-attr__input-control {
+	max-width: 780px;
+}
+.admin-create-price-attr__input::placeholder {
+	font-size: 15px;
+}
+.admin-create-price-attr__input-required {
+	color: var(--redish);
+}
+/* .admin-create-price-attr__input-optional{
+
+} */
+
+.admin-create-price-attr__fileUpload-button {
+	border: none;
+	padding: 15px 40px;
+	border-radius: 8px;
+	background-color: var(--navyblue);
+	margin-top: 40px;
+	font-size: 17px;
+	font-weight: 500;
+	color: var(--white);
+}
+.admin-create-price-attr__radio-container {
+	display: flex;
+	align-items: center;
+	margin-top: 10px;
+}
+.admin__back--price-attricon {
+	margin-left: -30px;
+	cursor: pointer;
+}
+.admin-create-price-attr__input__radio {
+	margin-right: 10px;
+	appearance: none; /* Remove default checkbox styling */
+	-webkit-appearance: none; /* For Safari */
+	-moz-appearance: none; /* For Firefox */
+	width: 24px;
+	height: 24px;
+	border-radius: 50%; /* Makes it circular */
+	border: 2px solid var(--navyblue); /* Border color */
+	position: relative;
+	cursor: pointer;
+	outline: none;
+	transition: background-color 0.2s, border-color 0.2s;
+}
+.admin-create-price-attr__expire-wrapper {
+	margin-top: 20px;
+}
+
+.admin-create-price-attr__input__radio:checked {
+	background-color: var(--lighter-green); /* Green color when checked */
+	border-color: var(--navyblue);
+}
+
+/* Inner circle (checked state) */
+.admin-create-price-attr__input__radio:checked::before {
+	position: absolute;
+	top: 5px;
+	left: 5px;
+	width: 12px;
+	height: 12px;
+	border-radius: 50%;
+	background-color: white; /* Inner circle color */
+}

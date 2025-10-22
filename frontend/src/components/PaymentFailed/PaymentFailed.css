@@ -1,0 +1,86 @@
+/* PaymentFailed.css */
+.payment-failed{
+    height: calc(100vh - 91px);
+  display: flex;
+  background-color: var(--dark-grayish);
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+/* Block Styles */
+.payment-failed__sub-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--white);
+  padding: 20px;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+/* Element Styles */
+.payment-failed__message {
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: var(--tomato);
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.payment-failed__icon {
+  font-size: 3rem;
+  color: var(--tomato);
+  margin-bottom: 15px;
+}
+
+.payment-failed__order-number {
+  font-size: 1rem;
+  color: #555;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.payment-failed__order-id {
+  font-weight: bold;
+  color: #333;
+}
+
+.payment-failed__actions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+}
+
+/* Button Styles */
+.payment-failed__button {
+  padding: 10px 20px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.payment-failed__button--retry {
+  background-color: var(--lightest-green);
+  color: white;
+}
+
+.payment-failed__button--retry:hover {
+  background-color: #c82333;
+  transform: scale(1.05);
+}
+
+.payment-failed__button--contact {
+  background-color: var(--light--navyblue);
+  color: white;
+}
+
+.payment-failed__button--contact:hover {
+  background-color: #0056b3;
+  transform: scale(1.05);
+}

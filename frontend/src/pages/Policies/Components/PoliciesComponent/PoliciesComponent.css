@@ -1,0 +1,42 @@
+.policy {
+  /* margin-bottom: 1.5rem; */
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #fff;
+  font-family: Inter;
+}
+
+.policy__title {
+  height: 250px;
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--white);
+  background-color: var(--lighter-blue);
+}
+
+.policy__content {
+  padding: 20px;
+  font-size: 18px;
+  line-height: 1.6;
+  font-weight: 500;
+  color: #555;
+  list-style-position: inside;
+}
+
+
+.policy__content h1{
+  margin-bottom: 10px;
+  font-size: 18px;
+  font-weight: 500;
+}
+.policy__content h2{
+  font-size: 18px;
+  font-weight: 500;
+}
+.policy__customer-service-menu{
+  padding: 20px;
+}

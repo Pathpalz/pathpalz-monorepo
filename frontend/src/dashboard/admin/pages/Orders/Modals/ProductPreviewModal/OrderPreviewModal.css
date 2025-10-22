@@ -1,0 +1,164 @@
+/* OrderPreviewModal.css */
+
+/* Base styles for the modal */
+.order-preview-modal {
+  font-family: Inter;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 10;
+}
+
+
+
+/* Content container styles */
+.order-preview-modal__content {
+  /* max-height: 400px; */
+  /* width: 100%; */
+  margin: auto;
+  background-color: #fff;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: row;
+  font-family: Inter;
+  /* gap: 20px; */
+}
+.order-preview-modal__content__order-item{
+  flex-grow: 2;
+
+}
+/* Header styles (Order placed, Total) */
+.order-preview-modal__header {
+  padding: 20px;
+height: 80px;
+  display: flex;
+  /* justify-content: ; */
+  gap: 50px;
+  margin-bottom: 20px;
+  background-color: var(--verydark-grayish);
+}
+
+.order-preview-modal__header-item {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.order-preview-modal__label {
+  font-weight: 600;
+  color: var(--black);
+}
+
+.order-preview-modal__value {
+  font-size: 16px;
+  color: #555;
+  margin-top: 5px;
+}
+
+/* Ordered item details section */
+.order-preview-modal__order-details {
+  margin-bottom: 20px;
+  padding: 0 20px;
+}
+
+.order-preview-modal__title {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.order-preview-modal__order-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.order-preview-modal__item-image img {
+  width: 85px;
+  height: 85px;
+  border-radius: 8px;
+  object-fit: cover;
+  margin-right: 15px;
+}
+
+.order-preview-modal__item-name {
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--black);
+  flex-grow: 1;
+}
+
+.order-preview-modal__item-quantity {
+  font-size: 14px;
+  color:var(--light--navyblue);
+  font-weight: 600;
+
+}
+
+.order-preview-modal__item-order-number {
+  font-size: 14px;
+  color: var(--black);
+  margin-top: 5px;
+}
+.order-preview-modal__item-order-status{
+  font-size: 14px;
+  color: var(--black);
+  margin-top: 5px;
+}
+
+/* Delivery & Tracking section */
+.order-preview-modal__delivery-tracking {
+  /* margin-bottom: 20px; */
+  flex-grow: 1;
+}
+
+.order-preview-modal__section-title {
+  font-size: 18px;
+  height: 80px;
+  padding: 20px;
+padding-left: 0;
+  font-weight: 600;
+  background-color: var(--verydark-grayish);
+  margin-bottom: 20px;
+  color: var(--more-muted);
+}
+
+.order-preview-modal__delivery-details {
+  display: flex;
+  flex-direction: column;
+}
+
+.order-preview-modal__detail-item {
+  margin-bottom: 15px;
+}
+
+.order-preview-modal__detail-item .order-preview-modal__label {
+  font-weight: 500;
+}
+
+.order-preview-modal__detail-item .order-preview-modal__value {
+  font-size: 14px;
+  color: #555;
+}
+
+/* Responsive Styling */
+/* @media (max-width: 768px) {
+  .order-preview-modal__content {
+    width: 100%;
+    padding: 15px;
+  }
+
+  .order-preview-modal__header {
+    flex-direction: column;
+  }
+
+  .order-preview-modal__order-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .order-preview-modal__item-image img {
+    width: 50px;
+    height: 50px;
+  }
+} */

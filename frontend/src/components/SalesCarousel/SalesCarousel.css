@@ -1,0 +1,93 @@
+/* .sale-carousel-wrapper {
+
+  scroll-behavior: smooth;
+  
+  scrollbar-width: none; 
+
+} */
+/* .sale-carousel-container {
+  position: relative;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  overflow-x:scroll ;
+  scroll-snap-type: x mandatory;
+} */
+.sale-carousel-wrapper {
+  width: 100%;
+  padding: 10px;
+  gap: 20px;
+  /* margin: 0 20px; */
+  display: flex;
+  flex-grow: 0;
+  flex-shrink: 0;
+  flex-wrap: nowrap;
+  overflow-x: scroll;
+  scroll-snap-type: x mandatory;
+
+}
+
+.sale-carousel-container {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  overflow: none;
+  /* scroll-snap-type: x mandatory; */
+}
+
+.sale-carousel__main-section {
+  position: relative;
+}
+
+.sale-carousel-container::-webkit-scrollbar {
+  display: none;
+}
+
+.sale-carousel-button {
+  display: block;
+  position: absolute;
+  z-index: 10;
+  background-color: var(--dark-gray);
+  color: var(--lightblack);
+  padding: 5px;
+  border-radius: 50%;
+  border: none;
+  opacity: 0;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  top: 50%;
+  /* transform: translate(-50%,-50%); */
+  transition: all 1s;
+}
+
+.sale-carousel__main-section:hover .sale-carousel-button {
+  opacity: 1;
+
+}
+
+.sale-carousel-button:hover {
+  background-color: rgba(0, 0, 0, 0.1);
+}
+
+.sale-carousel-button.left {
+  left: 0;
+}
+
+.sale-carousel-button.right {
+  right: 0;
+}
+
+
+.sale-carousel-wrapper::-webkit-scrollbar {
+  display: none;
+  /* Chrome, Safari */
+}
+
+@media screen and (max-width:500px) {
+.sale-carousel-wrapper{
+  gap: 10px;
+  padding-top: 0;
+}
+}

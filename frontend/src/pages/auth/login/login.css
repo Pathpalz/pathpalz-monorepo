@@ -1,0 +1,370 @@
+.login {
+  background-color: var(--skyblue) !important;
+  min-height: 100vh;
+  height: 100%;
+  display: flex;
+  font-family: Inter;
+  justify-content: space-around;
+  align-items: center;
+  position: relative;
+  width: 100%;
+}
+
+.login__illustration img {
+  width: 500px;
+  height: auto;
+}
+
+.login__form {
+  max-width: 400px;
+  width: 100%;
+}
+
+.login__title {
+  font: normal 32px Montserrat;
+  font-weight: 700;
+  color: var(--navyblue);
+}
+
+.login__form-fields {
+  margin-top: 40px;
+}
+
+.login__label {
+  display: block;
+  margin: 10px 0px;
+  margin-top: 20px;
+  font: normal 20px Inter;
+}
+
+.login__input {
+  width: 100%;
+  height: 63px;
+  border-radius: 16px;
+  outline: none;
+  border: none;
+  display: block;
+  text-indent: 20px;
+  font-size: 20px;
+  background-color: var(--white);
+  color: var(--muted);
+}
+
+.login__form-checkbox {
+  display: flex;
+  align-items: center;
+
+  margin-top: 20px;
+  gap: 10px;
+}
+
+.login__input__checkbox {
+  height: 20px;
+  border-radius: 16px;
+  outline: none;
+  border: none;
+  display: block;
+}
+
+.checkbox-label {
+  display: block;
+  font: normal 20px Inter;
+}
+
+.login_error {
+  font: normal 14px Inter;
+  color: var(--black);
+  opacity: 0.5;
+  margin-top: 10px;
+}
+
+.login__submit {
+  margin-top: 20px;
+  width: 100%;
+  height: 63px;
+  border-radius: 16px;
+  outline: none;
+  color: var(--white);
+  font: normal 24px Montserrat;
+  border: none;
+  font-weight: 700;
+  background-color: var(--navyblue);
+  display: block;
+  cursor: pointer;
+  text-align: center;
+}
+
+.login-position--relative {
+  position: relative;
+}
+
+.login-icon {
+  position: absolute;
+  top: 50%;
+  right: 20px;
+  transform: translateY(-50%);
+}
+
+.register-icon svg {
+  height: 1.5em !important;
+}
+
+.login__form-group select {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  padding: 8px;
+  cursor: pointer;
+}
+
+.privacy-blue {
+  color: var(--navyblue);
+}
+
+.login__have-account,
+.login__forgot-pwsd {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 16px;
+}
+
+.login__forgot-pwsd,
+.login__login-text {
+  cursor: pointer;
+  color: var(--light--navyblue);
+}
+
+/* CSS */
+
+/* Container for the checkbox */
+.checkbox-container {
+  display: inline-flex;
+  align-items: center;
+  cursor: pointer;
+  position: relative;
+}
+
+/* Hide default checkbox */
+.checkbox-container input[type="checkbox"] {
+  position: absolute;
+  opacity: 0;
+  cursor: pointer;
+  width: 100%;
+  height: 100%;
+  z-index: 2;
+  /* Ensure it stays on top for clicking */
+}
+
+/* Custom checkbox appearance */
+.checkbox-container .checkmark {
+  width: 24px;
+  height: 24px;
+  background-color: #f0f0f0;
+  border: 2px solid #ccc;
+  border-radius: 4px;
+  position: relative;
+  display: inline-block;
+  transition: background-color 0.3s, border-color 0.3s;
+}
+
+/* Add the check mark with ::after pseudo-element */
+.checkbox-container input[type="checkbox"]:checked+.checkmark::after {
+  content: '';
+  position: absolute;
+  top: -16px;
+  right: -16px;
+  width: 10px;
+  height: 35px;
+  border-right: 3px solid #4CAF50;
+  border-bottom: 3px solid #4CAF50;
+  transform: rotate(45deg);
+  transform-origin: 0% 0%;
+}
+
+
+
+/* Media Queries for Responsiveness */
+
+/* Mobile Devices (up to 600px) */
+@media screen and (max-width: 600px) {
+  .login {
+    flex-direction: column;
+    justify-content: flex-start;
+    padding: 10px;
+    overflow-y: auto;
+  }
+
+  .login__illustration {
+    display: none;
+    /* Hide illustration on mobile */
+  }
+
+  .login__form {
+    max-width: 100%;
+    width: 100%;
+    margin-top: 40px;
+    padding: 0 15px;
+  }
+
+  .login__title {
+    font-size: 24px;
+    text-align: center;
+  }
+
+  .login__form-fields {
+    margin-top: 20px;
+  }
+
+  .login__label {
+    font-size: 16px;
+    margin-top: 15px;
+  }
+
+  .login__input {
+    height: 50px;
+    font-size: 16px;
+    text-indent: 15px;
+    border-radius: 12px;
+  }
+
+  .login__form-checkbox {
+    flex-direction: row;
+    gap: 10px;
+  }
+
+  .checkbox-container .checkmark {
+    width: 20px;
+    height: 20px;
+  }
+
+  .checkbox-label {
+    font-size: 16px;
+  }
+
+  .login_error {
+    font-size: 12px;
+  }
+
+  .login__submit {
+    height: 50px;
+    font-size: 20px;
+    border-radius: 12px;
+    margin-top: 15px;
+  }
+
+  .login-icon {
+    right: 10px;
+  }
+
+  .login__have-account {
+    font-size: 16px;
+  }
+
+  .checkbox-container input[type="checkbox"]:checked+.checkmark::after {
+    top: -14px;
+    right: -14px;
+    width: 8px;
+    height: 30px;
+    border-right-width: 2px;
+    border-bottom-width: 2px;
+  }
+}
+
+/* Tablet Devices (601px to 1024px) */
+@media screen and (min-width: 601px) and (max-width: 1024px) {
+  .login {
+    flex-direction: column;
+    justify-content: center;
+    padding: 20px;
+  }
+
+  .login__illustration img {
+    width: 400px;
+    max-width: 100%;
+    height: auto;
+  }
+
+  .login__form {
+    max-width: 500px;
+    width: 100%;
+    margin-top: 30px;
+  }
+
+  .login__title {
+    font-size: 28px;
+    text-align: center;
+  }
+
+  .login__form-fields {
+    margin-top: 30px;
+  }
+
+  .login__label {
+    font-size: 18px;
+  }
+
+  .login__input {
+    height: 55px;
+    font-size: 18px;
+  }
+
+  .checkbox-container .checkmark {
+    width: 22px;
+    height: 22px;
+  }
+
+  .login__submit {
+    height: 55px;
+    font-size: 22px;
+  }
+}
+
+/* Desktop Devices (1025px and above) */
+@media screen and (min-width: 1025px) {
+  .login {
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px;
+  }
+
+  .login__illustration img {
+    width: 500px;
+    height: auto;
+  }
+
+  .login__form {
+    max-width: 400px;
+  }
+}
+
+/* Additional Responsive Adjustments for Form Elements */
+@media screen and (max-width: 1024px) {
+  .login__form-group select {
+    width: 100%;
+    height: 55px;
+    font-size: 18px;
+    text-indent: 15px;
+  }
+
+  .login-position--relative {
+    width: 100%;
+  }
+
+  .login-icon {
+    top: 50%;
+    right: 15px;
+  }
+}
+
+/* Orientation-specific adjustments */
+@media screen and (max-height: 600px) and (max-width: 1024px) {
+  .login {
+    min-height: 100vh;
+    justify-content: flex-start;
+    padding-top: 20px;
+  }
+
+  .login__illustration {
+    display: none;
+  }
+}

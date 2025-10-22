@@ -1,0 +1,11 @@
+.cancel-component{
+  display: flex;
+  justify-content: right;
+  color: var(--tomato);
+  cursor: pointer;
+  margin-bottom: 5px;
+  font-family: Inter;
+}
+.cancel-component > span{
+cursor: pointer;
+}

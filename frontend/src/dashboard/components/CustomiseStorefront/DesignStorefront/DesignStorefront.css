@@ -1,0 +1,273 @@
+.design-storefront-menu {
+  padding: 1rem;
+  display: flex;
+  justify-content: space-between;
+}
+
+.design-storefront-menu-logo {
+  width: 50px;
+}
+.design-storefront-menu-logo-cont {
+  margin-right: 5px;
+}
+.design-store-back {
+  text-decoration: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  gap: 8px;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.8rem 2rem;
+  background: #fff;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.design-storefront-right-nav {
+  align-items: center;
+  display: flex;
+  gap: 20px;
+  flex: 1;
+  justify-content: flex-end;
+  /* width: 100%; */
+}
+.search-bar {
+  display: flex;
+  align-items: center;
+  /* width: 50%;
+  max-width: 500px; */
+  border-radius: 8px;
+  /* overflow: hidden; */
+  border: 1px solid #e5e7eb;
+  background: #f9fafb;
+}
+
+.search-bar input {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 0.6rem 0.9rem;
+  background: transparent;
+  font-size: 0.95rem;
+}
+
+.search-btn {
+  background: #d6ad60;
+  border: none;
+  outline: none;
+  padding: 0.6rem 0.9rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.search-btn:hover {
+  background: #b98d45;
+}
+
+.cart-icon {
+  cursor: pointer;
+  color: #0f172a;
+}
+
+.cart-icon > img {
+  width: 35px;
+}
+
+.design-storefront-hero {
+  position: relative;
+  object-fit: cover;
+  height: 50vh;
+}
+
+.image-overlay {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 10;
+}
+.hero-custom-overlay {
+  position: absolute;
+  inset: 0;
+}
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero-title {
+  z-index: 20;
+}
+
+.hero-subtitle {
+  z-index: 20;
+}
+
+.products-section {
+  padding: 3rem 2rem;
+  background: #f9fafb;
+  text-align: center;
+  cursor: not-allowed;
+}
+
+.section-title {
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 2rem;
+  color: #111827;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.product-card {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card.skeleton:hover {
+  transform: none;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.skeleton-image {
+  width: 100%;
+  height: 200px;
+  background: #e5e7eb;
+  background-size: 200% 100%;
+}
+
+.skeleton-info {
+  padding: 1rem;
+}
+
+.skeleton-line {
+  height: 14px;
+  background: #e5e7eb;
+  background-size: 200% 100%;
+  border-radius: 6px;
+  margin-bottom: 0.8rem;
+}
+
+.skeleton-line.short {
+  width: 60%;
+}
+
+.skeleton-btn {
+  width: 100%;
+  height: 38px;
+  border-radius: 8px;
+  background: #e5e7eb;
+  background-size: 200% 100%;
+}
+
+.design-storefront-footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 2rem;
+  background: #e5e5e5;
+  color: #111;
+  font-size: 0.95rem;
+}
+
+.design-storefront-footer-left p,
+.design-storefront-footer-right p {
+  margin: 0.3rem 0;
+}
+
+.footer-left a {
+  color: #111;
+  text-decoration: none;
+}
+
+.footer-left a:hover {
+  text-decoration: underline;
+}
+
+.editable {
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+  padding: 5px;
+  border: 2px dashed var(--light--navyblue);
+  border-radius: 5px;
+}
+
+.editable:hover {
+  border-color: red;
+}
+
+.design-storefront-image-icon {
+  color: white;
+}
+
+@media (max-width: 600px) {
+  .search-bar {
+    border-radius: 8px;
+    overflow: hidden;
+    width: auto;
+    border: none;
+    background: none;
+  }
+  .search-bar input {
+    display: none;
+    padding: 0.6rem o.6rem;
+  }
+
+  .search-btn {
+    border-radius: 50%;
+  }
+
+  .products-section {
+    padding: 1rem 1rem;
+  }
+  .product-grid {
+    grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+    gap: 0.5rem;
+  }
+
+  .skeleton-image {
+    height: 120px;
+  }
+
+  .skeleton-line {
+    height: 9px;
+  }
+  .skeleton-btn {
+    height: 28px;
+  }
+  .skeleton-info {
+    padding: 0.5rem;
+  }
+  .footer {
+    flex-direction: column;
+    text-align: center;
+    gap: 1rem;
+  }
+
+  .design-storefront-footer {
+    flex-direction: column;
+    gap: 15px;
+  }
+}

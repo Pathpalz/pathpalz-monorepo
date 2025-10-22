@@ -1,0 +1,292 @@
+.personal-doc_info {
+  padding: 20px 40px;
+}
+.personal-doc_info__fied-required {
+  color: var(--redish);
+}
+
+.personal-doc_info__form {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.personal-doc_info__form-group {
+  flex: 1;
+}
+
+.personal-doc_info__label {
+  display: block;
+  margin: 10px 0px;
+  margin-top: 20px;
+  font-weight: 600px;
+  font: 20px Inter;
+}
+.personal-doc_info__upload-icon {
+  color: var(--lighter-green);
+  margin-left: 10px;
+}
+
+.personal-doc_info__input {
+  width: 100%;
+  height: 58px;
+  border-radius: 8px;
+  background-color: var(--dark-white);
+  outline: none;
+  border: 1px solid var(--navyblue);
+  display: block;
+  font-size: 20px;
+  color: var(--muted);
+  box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+  text-indent: 20px;
+  /* Styles for input fields (text, number, select) */
+}
+.personal-doc_info_date-icon::-webkit-calendar-picker-indicator {
+  background: transparent;
+  cursor: pointer; /* Optional: Make it look like it's still clickable */
+}
+
+.personal-doc_info__date-icon {
+  position: absolute;
+  top: 50%;
+  right: 20px;
+  transform: translateY(-50%);
+}
+
+.personal-doc_info__form-radio {
+  margin-top: 20px;
+}
+.personal-doc_info--flex {
+  display: flex;
+  gap: 10px;
+}
+.personal-doc_info__radio-container {
+  flex: 1;
+  background-color: var(--dark-white);
+  height: 58px;
+  display: flex;
+  align-items: center;
+  border-radius: 8px;
+  border: 1px solid var(--navyblue);
+  box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+.personal-doc_info__input__radio {
+  margin-left: 20px;
+
+  margin-right: 10px;
+  appearance: none; /* Remove default checkbox styling */
+  -webkit-appearance: none; /* For Safari */
+  -moz-appearance: none; /* For Firefox */
+  width: 24px;
+  height: 24px;
+  border-radius: 50%; /* Makes it circular */
+  border: 2px solid var(--navyblue); /* Border color */
+  position: relative;
+  cursor: pointer;
+  outline: none;
+  transition: background-color 0.2s, border-color 0.2s;
+}
+
+.personal-doc_info__input__radio:checked {
+  background-color: var(--lighter-green); /* Green color when checked */
+  border-color: var(--navyblue);
+}
+
+/* Inner circle (checked state) */
+.personal-doc_info__input__radio:checked::before {
+  position: absolute;
+  top: 5px;
+  left: 5px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: white; /* Inner circle color */
+}
+
+.personal-doc_info-position--relative {
+  position: relative;
+}
+
+.personal-doc_info__select-wrapper {
+  /* Wrapper styles for the select dropdown and icon */
+}
+
+.personal-doc_info__dropdown-icon {
+  /* Styles for the dropdown icon next to the select */
+}
+.personal-doc_info__file-upload {
+  display: none;
+}
+
+.personal-doc_info__fileUpload {
+  width: 664px;
+  margin: auto;
+  margin-top: 40px;
+  display: flex;
+  align-items: center;
+  padding: 20px 0;
+  flex-direction: column;
+
+  background-color: var(--dark-gray);
+}
+.personal-doc_info__success-icon {
+  color: green;
+  margin-left: 8px;
+  font-size: 20px;
+}
+.personal-doc_info__fileUpload-note {
+  font-size: 14px;
+  font-family: Inter;
+  margin-top: 5px;
+}
+.personal-doc_info__fileUpload-img {
+  height: 42px;
+  width: auto;
+  cursor: pointer;
+}
+.personal-doc_info__file {
+  cursor: pointer;
+  padding: 5px 0px;
+  display: flex;
+  align-items: center;
+}
+.personal-doc__upload-message {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.personal-doc_info__fileUpload-button {
+  border: none;
+  padding: 15px 100px;
+  border-radius: 8px;
+  background-color: var(--navyblue);
+  margin-top: 20px;
+  color: var(--white);
+}
+.personal-doc_info__fileUpload-button-wrap {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.personal-doc__file-wrap {
+  display: flex;
+  align-items: center;
+}
+.personal-doc__uploaded--success-message {
+  margin-right: 15px;
+  font-size: 20px;
+  font-family: Inter;
+}
+.personal-doc__file-wrap svg {
+  height: 24px;
+  width: 24px;
+  color: var(--lighter-green);
+}
+
+/* Media Queries for Responsiveness */
+
+/* Mobile Devices (up to 600px) */
+@media screen and (max-width: 600px) {
+  .personal-doc_info {
+    padding: 10px 15px;
+  }
+
+  .personal-doc_info__form {
+    flex-direction: column-reverse;
+    gap: 20px;
+  }
+
+  .personal-doc_info__form-group {
+    flex: none;
+    width: 100%;
+  }
+
+  .personal-doc_info__input,
+  .personal-doc_info__radio-container {
+    height: 50px;
+    font-size: 16px;
+    text-indent: 15px;
+  }
+
+  .personal-doc_info__label {
+    font-size: 16px;
+    margin-top: 15px;
+  }
+
+  .personal-doc_info__fileUpload {
+    width: 100%;
+    margin-top: 20px;
+    padding: 15px 10px;
+  }
+
+  .personal-doc_info__fileUpload-button {
+    padding: 12px 60px;
+    font-size: 14px;
+  }
+
+  .personal-doc_info__input__radio {
+    width: 20px;
+    height: 20px;
+  }
+
+  .personal-doc_info__input__radio:checked::before {
+    top: 4px;
+    left: 4px;
+    width: 10px;
+    height: 10px;
+  }
+}
+
+/* Tablet Devices (601px to 1024px) */
+@media screen and (min-width: 601px) and (max-width: 1024px) {
+  .personal-doc_info {
+    padding: 15px 30px;
+  }
+
+  .personal-doc_info__form {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .personal-doc_info__form-group {
+    flex: none;
+    width: 100%;
+  }
+
+  .personal-doc_info__input,
+  .personal-doc_info__radio-container {
+    height: 60px;
+    font-size: 18px;
+  }
+
+  .personal-doc_info__fileUpload {
+    width: 90%;
+    margin-top: 30px;
+  }
+}
+
+/* Desktop Devices (1025px and above) */
+@media screen and (min-width: 1025px) {
+  .personal-doc_info__form {
+    justify-content: space-between;
+    gap: 40px;
+  }
+
+  .personal-doc_info__form-group {
+    flex: 1;
+  }
+}
+
+/* Additional Responsive Adjustments */
+@media screen and (max-width: 1024px) {
+  .personal-doc_info--flex {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .personal-doc_info__radio-container {
+    width: 100%;
+  }
+}

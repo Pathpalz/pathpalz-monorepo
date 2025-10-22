@@ -1,0 +1,195 @@
+.interfacecustomisestore {
+	/* border: 2px solid black; */
+	font-family: Inter;
+}
+
+.interfacecustomisestore-container {
+	/* border: 2px solid palegreen; */
+}
+
+.interfacecustomisestore-subcontainer {
+}
+
+.interfacecustomisestore-navbar {
+	height: 80px;
+	/* border: 2px solid red; */
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background-color: rgba(255, 255, 255, 1);
+}
+
+.interfacecustomisestore-navbar-content {
+	width: 95%;
+	/* border: 2px solid rebeccapurple; */
+	margin: 0 auto;
+	height: 80%;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+.interfacecustomisestore-navbar-content-left {
+	display: flex;
+	gap: 2rem;
+	align-items: center;
+}
+
+.interfacecustomisestore-navbar-content-left-main-text {
+	/* font-size: 32px; */
+}
+
+.interfacecustomisestore-navbar-content-right {
+	display: flex;
+	gap: 2rem;
+	align-items: center;
+}
+
+.interfacecustomisestore-content {
+	background-image: url("../../../../../assets/dashboardscreen/storefront/dashboard_customisestorefront_backgroundimage_desktop.png");
+	min-height: 60vh;
+  padding: 20px 0;
+	background-size: cover; /* Ensure the image covers the div */
+	background-position: center; /* Center the image */
+	width: 100%;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.interfacecustomisestore-content-input-container {
+	width: 70%;
+	/* border: 2px solid yellow; */
+	background: white;
+	height: 70%;
+	display: flex;
+	justify-content: center;
+	/* align-items: center; */
+}
+
+.interfacecustomisestore-content-input-subcontainer {
+	width: 90%;
+	/* border: 2px solid red; */
+	display: flex;
+	/* justify-content: center; */
+	align-items: center;
+
+	flex-direction: column;
+}
+
+.interfacecustomisestore-headline-container {
+	border: 2px solid rgba(36, 149, 196, 1);
+	padding: 10px 20px;
+	font-weight: 500;
+	font-size: 2rem;
+	margin-top: 35px;
+}
+.interfacecustomisestore-footer-left--login {
+	font-weight: 600;
+	font-size: 16px;
+color: var(--light-blue);
+}
+
+.interfacecustomisestore-subheadline-container {
+	border: 2px solid rgba(36, 149, 196, 1);
+	padding: 10px 20px;
+	font-weight: 500;
+	font-size: 18px;
+	margin-top: 30px;
+  margin-bottom: 30px;
+	color: var(--muted);
+}
+
+.interfacecustomisestore-footer {
+	display: flex;
+	background-color: rgba(217, 217, 217, 1);
+	padding: 20px 40px;
+	/* border: 2px solid red; */
+	justify-content: space-between;
+}
+.interfacecustomisestore-footer-left {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	/* border: 2px solid red; */
+	/* margin-left: 20px; */
+	gap: 0.7rem;
+}
+.interfacecustomisestore-footer-left__sub-conatainer {
+	display: flex;
+	align-items: center;
+	gap: 5px;
+}
+.interfacecustomisestore-footer-left__sub-conatainer a {
+	text-decoration: none;
+	color: inherit;
+	font-weight: 700;
+}
+.interfacecustomisestore-footer-right-subcontainer {
+	width: auto;
+	display: flex;
+	flex-direction: column;
+	/* border: 2px solid red; */
+	/* gap: 0.4rem; */
+}
+
+.interfacecustomisestore-navbar-content-right__filter {
+	display: flex;
+	height: 51px;
+	background-color: var(--gray);
+	width: max-content;
+	border-radius: 8px;
+	
+}
+
+.interfacecustomisestore-navbar-content-right__filter-input-wrapper {
+	height: 100%;
+	width: 100%;
+	flex-grow: 1;
+}
+.interfacecustomisestore-navbar-content-right__filter-input {
+	height: 100%;
+	background-color: transparent;
+	border: none;
+	width: 100%;
+	outline: none;
+	text-indent:20px;
+}
+.interfacecustomisestore-navbar-content-right__filter-input::placeholder {
+	font: normal 17px Inter;
+}
+.interfacecustomisestore-navbar-content-right__filter-icon {
+	background-color: var(--golden-yellow);
+	box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+	width: 56px !important;
+	border-top-right-radius: 10px;
+	border-bottom-right-radius: 10px;
+	display: flex;
+	flex-shrink: 0;
+	align-items: center;
+	justify-content: center;
+	border: none;
+	/* Styles for the search icon next to the filter */
+}
+.interfacecustomisestore-navbar-content-right__filter-icon svg {
+	height: 30px;
+	width: 30px;
+}
+.interfacecustomisestore-navbar-content-right__icon {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	position: relative;
+	/* General styles for icons in the interfacecustomisestore-navbar-content-right */
+}
+.interfacecustomisestore-navbar-content-right__icon--cart {
+	/* Styles specific to the cart icon */
+	border-radius: 50%;
+	height: 32px;
+	width: 32px;
+	/* background-color: blue; */
+}
+.interfacecustomisestore-navbar-content-right__cart-icon-wrapper {
+	position: relative;
+}

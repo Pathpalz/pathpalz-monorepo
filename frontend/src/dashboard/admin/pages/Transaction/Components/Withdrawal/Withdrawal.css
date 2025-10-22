@@ -1,0 +1,129 @@
+.admin-withdrawal-modal {
+  max-width: 400px;
+  margin: auto;
+  padding: 20px;
+  background: white;
+  font-family: Inter;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.admin-withdrawal-modal__title {
+  font-size: 30px;
+  font-weight: bold;
+  margin-bottom: 10px;
+
+  text-align: center;
+
+}
+
+.admin-withdrawal-modal__subtitle {
+  font-size: 17px;
+  color: var(--black);
+  text-align: left;
+  margin-top: 30px;
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+.admin-withdrawal-modal__input-group {
+  text-align: left;
+  margin-bottom: 10px;
+}
+
+.admin-withdrawal-modal__input-group label {
+  font-size: 17px;
+  color: var(--black);
+  display: block;
+  margin-bottom: 4px;
+}
+
+.admin-withdrawal-modal__input-field {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid var(--darker-gray);
+  border-radius: 5px;
+  font-size: 14px;
+  outline: none;
+}
+.admin-withdrawal-modal__input-field--confirm-withdrawal{
+  border: 1px solid var(--light--navyblue);
+  height: 50px;
+  margin-top: 10px;
+}
+/* background-color: var(--lightest-green); */
+
+.admin-withdrawal-modal__input-row {
+  display: flex;
+  gap: 10px;
+}
+
+.admin-withdrawal-modal__input-row .admin-withdrawal-modal__input-group {
+  flex: 1;
+}
+
+.admin-withdrawal-modal__username {
+  text-align: left;
+  margin-top: 10px;
+  font-size: 16px;
+}
+
+.admin-withdrawal-modal__warning-note {
+  text-align: right;
+  margin-top: 10px;
+  font-size: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: end;
+  gap: 3px;
+}
+.admin-withdrawal-modal__title--navybluecolor{
+  color: var(--navyblue);
+}
+
+.admin-withdrawal-modal__save-details {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  /* margin: 50px 0; */
+  margin-top: 50px;
+  margin-bottom: 20px;
+}
+
+.admin-withdrawal-modal__fee-info {
+  font-size: 12px;
+  color: #777;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 4px;
+}
+
+.admin-withdrawal-modal__info-icon {
+  font-size: 14px;
+}
+
+.admin-withdrawal-modal__withdraw-button {
+  width: 100%;
+  padding: 12px;
+  background-color: #2c6baf;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+
+  cursor: pointer;
+}
+.admin-withdrawal-modal__withdraw-button--confirm-withdrawal{
+  background-color: var(--lightest-green);
+  font-size: 20px;
+  font-weight: 500;
+  margin-top: 10px;
+  color: var(--black);
+}
+
+.admin-withdrawal-modal__withdraw-button:hover {
+  background-color: #1f4f87;
+}

@@ -1,0 +1,144 @@
+.products-container {
+  padding: 24px;
+  font-family: Arial, sans-serif;
+}
+
+.products-container h2 {
+  font-size: 25px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.tab-header {
+  display: flex;
+  justify-content: space-between;
+  background-color: #ffffff;
+  padding: 20px;
+}
+
+/* Tabs */
+.tabs {
+  display: flex;
+  gap: 10px;
+}
+
+.tab-btn {
+  padding: 6px 14px;
+  cursor: pointer;
+  background-color: #ffffff;
+  border: none;
+  box-shadow: none;
+  border-radius: 8px;
+}
+
+.tab-btn.active {
+  background: #d9d9d9;
+}
+
+/* Actions */
+.actions {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  /* margin-bottom: 15px; */
+}
+
+.actions button {
+  border: none;
+  background: #fff;
+  cursor: pointer;
+  font-size: 18px;
+  padding: 6px;
+  border-radius: 6px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+/* Table */
+.products-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+.products-table th,
+.products-table td {
+  padding: 20px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+}
+
+.products-table th {
+  background: #d9d9d9;
+}
+
+tbody {
+  background-color: #ffffff;
+}
+.status {
+  font-weight: bold;
+}
+
+.status-active {
+  color: green;
+}
+
+.status-pending {
+  color: red;
+}
+
+.status-inactive {
+  color: gray;
+}
+
+.view-btn {
+  background: #28a745;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.view-btn:hover {
+  background: #218838;
+}
+
+/* Pagination */
+.pagination-cont {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  background-color: #ffffff;
+  border-radius: 4px;
+}
+
+.pagination button,
+.pagination .page {
+  padding: 10px 12px;
+  cursor: pointer;
+  background-color: #ffffff;
+  box-shadow: none;
+}
+
+.pagination .active {
+  border: 1px solid #ccc;
+}
+
+.pagination span {
+  padding: 0 5px;
+}
+
+.delete-btn {
+  color: #ff0000;
+}
+
+.filters {
+  margin-top: 16px;
+}

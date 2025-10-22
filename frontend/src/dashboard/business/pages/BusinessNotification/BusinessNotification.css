@@ -1,0 +1,109 @@
+.business-notification-component {
+  max-width: 96%;
+  margin: 20px auto;
+  
+  font-family: Inter;
+  border-radius: 8px;
+  padding: 16px;
+  color: var(--black);
+  /* background-color: var(--white); */
+}
+
+.business-notification-component__header {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  padding-bottom: 8px;
+}
+
+.business-notification-component__list {
+  display: flex;
+  background-color: var(--white);
+  padding: 20px;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+
+
+
+/* Header row containing title and delete button */
+
+.business-notification-component__item {
+  background-color: #fff;
+  border-bottom: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 12px 16px;
+  padding-left: 0;
+  transition: box-shadow 0.3s ease;
+  position: relative;
+}
+
+.business-notification-component__header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.business-notification-component__title {
+  font-weight: 600;
+  font-size: 17px;
+  color: var(--black);
+}
+
+.business-notification-component__time {
+  font-size: 014px;
+  color:var(--mid_dark-gray);
+}
+
+/* Move delete button below message */
+.business-notification-component__message {
+  font-size: 14px;
+  line-height: 1.4;
+  color: var(--black);
+  font-style: italic;
+  margin-top: 5px;
+  margin-bottom: 8px;
+}
+.business-notification-component__time{
+    margin-top: 5px;
+
+}
+.business-notification-component__delete{
+  display: flex;
+  align-items: end;
+  justify-content: end;
+  
+}
+.business-notification-component__delete-btn {
+  display: flex;
+  justify-content: end;
+  background: transparent;
+  border: none;
+  color: var(--black);
+  cursor: pointer;
+  font-size: 1rem;
+  transition: color 0.2s ease;
+  padding: 4px;
+}
+
+.business-notification-component__delete-btn:hover {
+  color:var(--tomato); /* red color on hover */
+}
+.business-notification-component__marker-section{
+display: flex;
+gap: 20px;
+font-weight: 600;
+}
+.business-notification-component__unread{
+  color: var(--light--navyblue);
+  font-size: 15px;
+  cursor: pointer;
+  
+}.business-notification-component__markasread{
+  color: var(--lightest-green);
+  font-size: 15px;
+  cursor: pointer;
+
+}

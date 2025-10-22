@@ -1,0 +1,191 @@
+.formcustomisestore {
+  /* border: 2px solid red; */
+  /* padding: 0 10px; */
+}
+
+.formcustomisestore-subcontainer {
+  display: flex;
+}
+.formcustomisestore-left {
+  width: 70%;
+  /* border: 2px solid green; */
+  margin-left: 20px;
+}
+
+.formcustomisestore-right {
+  width: 30%;
+  /* border: 2px solid yellowgreen; */
+}
+.formcustomisestore-back-arrow {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 20px;
+  cursor: pointer;
+}
+
+.formcustomisestores__section {
+  /* overflow-y: auto; */
+}
+
+.formcustomisestores__content__container {
+  display: flex;
+  border: 2px solid red;
+  width: 100%;
+}
+
+.formcustomisestores__content__subcontainer {
+  width: 98%;
+  margin: 15px auto;
+  /* border: 2px solid goldenrod; */
+  /* display: flex; */
+}
+
+.formcustomisestores__backbutton {
+  /* width: 40px; */
+  /* border: 2px solid red; */
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 1.2rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.formcustomisestores__backbutton img {
+  width: 35px;
+}
+
+.formcustomisestores__formsandsteps {
+  display: flex;
+  /* border: 2px solid blue; */
+  width: 100%;
+  /* overflow-y: auto; */
+}
+.formcustomisestores__form__container {
+  width: 65%;
+  /* border: 2px solid green; */
+}
+
+.formcustomisestores__form__subcontainer {
+  width: 80%;
+  margin: 0 auto;
+
+  /* border: 2px solid yellow; */
+}
+
+.formcustomisestores__steps__container {
+  width: 35%;
+  /* border: 2px solid green; */
+}
+
+.formcustomisestores__steps__subcontainer {
+  width: 100%;
+  margin: 0 auto;
+
+  display: flex;
+
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.formcustomisestores__singlestep {
+  /* border: 2px solid yellow; */
+  height: 90px;
+  width: 100%;
+  max-width: 368px;
+  display: flex;
+  align-items: center;
+  border-radius: 8px;
+  padding: 0px 1rem;
+  background-color: var(--white);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.formcustomisestores__form {
+  /* margin-top: 30px; */
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  overflow-y: auto;
+  /* border: 2px solid yellow; */
+  /* background: rgba(243, 244, 246, 1); */
+  /* padding: 30px; */
+}
+
+.formcustomisestores__input__group {
+  display: flex;
+  gap: 0.4rem;
+  flex-direction: column;
+}
+
+.formcustomisestores__input__group > label {
+  /* border: 2px solid yellow; */
+  font-size: 16px;
+}
+
+.formcustomisestores__input__group > input {
+  /* border: 2px solid red; */
+  border: 1px solid var(--navyblue);
+  background-color: var(--dark-white);
+  height: 50px;
+  border-radius: 8px;
+  padding: 10px;
+}
+.formcustomisestores__input__group > select {
+  /* border: 2px solid red; */
+  border: 1px solid var(--navyblue);
+  background-color: var(--dark-white);
+  height: 50px;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.formcustomisestores__input__group > input:focus {
+  border-color: var(--navyblue);
+  outline: none;
+}
+
+.formcustomisestores__input__group > textarea {
+  /* border: 2px solid red; */
+  border: 1px solid var(--navyblue);
+  padding: 10px;
+
+  background-color: var(--dark-white);
+
+  height: 160px;
+  border-radius: 8px;
+}
+
+.formcustomisestores__input__group > textarea:focus {
+  border-color: var(--navyblue);
+  outline: none;
+}
+
+.formcustomisestores__price__group {
+  display: flex;
+  justify-content: space-between;
+}
+
+.formcustomisestores__input__subgroup {
+  width: 40%;
+}
+
+.formcustomisestores__button {
+  width: 120px;
+  padding: 9px;
+  font-family: Inter;
+  border-radius: 8px;
+  background-color: var(--navyblue);
+  color: rgba(243, 244, 246, 1);
+}
+
+@media (max-width: 600px) {
+  .formcustomisestores__steps__container {
+    display: none;
+  }
+  .formcustomisestores__form__container {
+    width: 100%;
+  }
+}

@@ -1,0 +1,22 @@
+.customer-returns-refunds-container  {
+  /* max-width: 900px; */
+  margin: 0 auto;
+  padding: 0 20px;
+  font-family: Inter;
+}
+
+.customer-returns-refunds__heading{
+  margin: 20px 0;
+  margin-top: 10px;
+  font-size: 36px;
+  font-weight: 500;
+}
+
+
+.customer-returns-refunds-grid{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4rem 2rem;
+  justify-content: space-between;
+  padding: 4rem 0;
+}

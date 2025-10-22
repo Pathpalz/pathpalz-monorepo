@@ -1,0 +1,61 @@
+.adminbusiness__ordereditems__modal__subcontainer {
+  
+  padding: 10px;
+  
+}
+
+.adminbusiness__ordereditems__modal__top {
+  display: flex;
+  justify-content: space-between;
+  border: 2px solid yellow;
+}
+
+.adminbusiness__ordereditems__modal__top__left {
+  display: flex;
+  gap: 50px;
+  border: 2px solid gray;
+}
+
+.adminbusiness__ordereditems__modal__bottom {
+  /* display: flex; */
+  /* gap: 50px; */
+  /* margin-top: 10px; */
+  border: 2px solid salmon;
+}
+
+.adminbusiness__ordereditems__modal__bottom__content{
+  display: flex;
+  /* flex-direction: column; */
+  /* gap: 10px; */
+  border: 2px solid saddlebrown;
+}
+
+.adminbusiness__ordereditems__modal__bottom__leftcontent__container{
+  
+  border: 2px solid pink;
+  width: 60%;
+}
+
+.adminbusiness__ordereditems__modal__bottom__leftcontent__item{
+  display: flex;
+  gap: 10px;
+
+
+}
+
+
+.adminbusiness__ordereditems__modal__bottom__rightcontent__container{
+  border: 2px solid purple;
+  width: 40%;
+  
+  height: 60vh;
+}
+
+
+.adminbusiness__ordereditems__modal__bottom__rightcontent__subcontainer{
+  display: flex;
+  border: 2px solid red;
+  height: 100%;
+  flex-direction: column;
+  gap: 50px;
+}

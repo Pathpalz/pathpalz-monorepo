@@ -1,0 +1,28 @@
+{
+  "name": "pathpalz-monorepo",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pathpalz/pathpalz-monorepo.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/pathpalz/pathpalz-monorepo/issues"
+  },
+  "homepage": "https://github.com/pathpalz/pathpalz-monorepo#readme",
+  "description": "",
+  "dependencies": {
+    "@sentry/nextjs": "^10.20.0",
+    "@sentry/node": "^10.20.0",
+    "@sentry/webpack-plugin": "^4.4.0",
+    "next": "^15.5.6",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  }
+}

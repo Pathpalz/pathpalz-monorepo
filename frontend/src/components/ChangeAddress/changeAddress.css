@@ -1,0 +1,20 @@
+.change-address__title {
+  margin-bottom: 50px;
+  margin-top: 50px;
+}
+
+.change-address__container {
+  max-width: 500px;
+}
+
+.guest-checkout__submit-btn--continue {
+  background-color: var(--lightest-green);
+}
+
+@media screen and (max-width: 900px) {
+  .change-address__title {
+    margin-bottom: 10px;
+    margin-top: 10px;
+    font-size: 18px;
+  }
+}

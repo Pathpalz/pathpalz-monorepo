@@ -1,0 +1,15 @@
+.giftcard-landing-page {
+	background-color: var(--dark-grayish);
+	font-family: Inter;
+}
+.giftcard-landing-page__content {
+	padding: 10px 20px;
+  padding-top:0 ;
+}
+.giftcard-landing-page__product-boxes {
+	display: flex;
+	gap: 20px;
+	justify-content: space-between;
+	margin-top: 20px;
+	flex-wrap: wrap;
+}

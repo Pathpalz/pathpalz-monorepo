@@ -1,0 +1,83 @@
+.bidding-page__sales-container-right {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: calc(100vw - 345px);
+  /* overflow: hidden; */
+}
+
+.bidding-page__sales-container {
+  /* margin-top: 20px; */
+  display: flex;
+  gap: 20px;
+  padding: 20px 20px;
+  padding-bottom: 0;
+}
+
+.bidding-page__sales-container-bottom {
+  padding: 20px 20px;
+}
+
+.bidding-page__sales-container-left {
+  padding: 30px 10px;
+  width: 277px;
+  display: flex;
+  flex-shrink: 0;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  /* margin-left: 50px; */
+  background-color: var(--white);
+}
+
+.bidding-page__sales-second-section {
+  padding: 0px 20px;
+}
+
+.bidding-page__sales-container-left-img {
+  height: auto;
+  width: 100%;
+  object-fit: cover;
+}
+
+.bidding-page__sales-container-left-content {
+  font-weight: 600;
+  font-size: 36px;
+  text-align: center;
+  color: var(--light--navyblue);
+}
+
+@media screen and (max-width: 1300px) {
+
+  /* .bidding-page__sales-container-right {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 20px;
+		justify-content: center;
+    width: 100%;
+      background-color: aqua;
+      } */
+  .bidding-page__sales-container {
+    display: block;
+  }
+
+  .bidding-page__sales-container-left {
+    display: none;
+  }
+
+  .bidding-page__sales-container-right {
+    width: auto;
+  }
+
+
+}
+
+@media screen and (max-width: 500px) {
+.bidding-page__sales-container {
+  padding: 10px;
+}
+
+.bidding-page__sales-second-section {
+  padding: 0px 10px;
+}
+}

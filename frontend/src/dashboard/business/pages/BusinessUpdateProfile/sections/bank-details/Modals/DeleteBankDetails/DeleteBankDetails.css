@@ -1,0 +1,46 @@
+
+.bank-details__confirmdelete__modal {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	width: 100%;
+}
+
+.bank-details__confirmdelete__modal__subcontainer {
+	display: flex;
+	width: 90%;
+	text-align: center;
+	flex-direction: column;
+	/* border: 2px solid red; */
+	justify-content: center;
+	gap: 5px;
+}
+
+.bank-details__confirmdelete__modal__buttons {
+	display: flex;
+	justify-content: space-between;
+	width: 70%;
+	/* border: 2px solid gold; */
+	margin: 0 auto;
+	font-size: 20px;
+	margin-top: 10px;
+}
+
+.bank-details__confirmdelete__modal__yes__button {
+	border-radius: 16px;
+	padding: 8px 20px;
+	background-color: rgba(41, 199, 99, 1);
+	font-size: 20px;
+	border: none;
+	outline: none;
+}
+
+.bank-details__confirmdelete__modal__no__button {
+	padding: 8px 20px;
+	font-size: 20px;
+	border-radius: 16px;
+	border: none;
+	outline: none;
+	background-color: rgba(242, 30, 30, 1);
+}

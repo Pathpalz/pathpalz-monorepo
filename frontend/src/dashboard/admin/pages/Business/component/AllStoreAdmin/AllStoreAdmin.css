@@ -1,0 +1,158 @@
+.store-table-container {
+  padding: 20px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.05);
+  overflow-x: auto;
+  margin: 20px;
+}
+
+/* Title Header */
+.table-header {
+  margin-bottom: 16px;
+}
+
+.table-title {
+  font-size: 25px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.table-subtitle {
+  font-size: 14px;
+}
+
+.store-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.store-table th {
+  background: #f7f9fc;
+  text-align: left;
+  padding: 12px;
+  text-transform: uppercase;
+  font-size: 12px;
+  letter-spacing: 0.5px;
+}
+
+.store-table td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+
+.store-table tr.even {
+  background: #fff;
+}
+
+.store-table tr.odd {
+  background: #fafafa;
+}
+
+.store-table tr:hover {
+  background: #f1f7ff;
+  transition: 0.2s ease-in-out;
+}
+
+.bold {
+  font-weight: 600;
+}
+
+.center {
+  text-align: center;
+}
+
+.comment {
+  color: #666;
+  font-style: italic;
+}
+
+.status-badge {
+  padding: 4px 8px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.status-badge.active {
+  background: #e6f9ed;
+  color: #2e8b57;
+}
+
+.status-badge.inactive {
+  background: #fdecea;
+  color: #d93025;
+}
+
+.view-btn {
+  padding: 6px 14px;
+  border: none;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  background: #2563eb;
+  color: white;
+  transition: background 0.2s ease-in-out;
+}
+
+.view-btn:hover {
+  background: #1d4ed8;
+}
+
+.action-col {
+  text-align: center;
+}
+
+/* Pagination */
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 16px;
+  gap: 12px;
+}
+
+.pagination button {
+  background: #f1f5f9;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  color: #334155;
+  transition: background 0.2s ease-in-out;
+}
+
+.pagination button:hover:not(:disabled) {
+  background: #2563eb;
+  color: white;
+}
+
+.pagination button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.pagination span {
+  font-size: 14px;
+  color: #475569;
+}
+
+.filters {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+.filters input,
+.filters select {
+  padding: 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.filters input {
+  min-width: 50%;
+}

@@ -1,0 +1,57 @@
+.LandingPageProductDisplay__sales {
+
+  padding: 10px 20px;
+  display: grid;
+  /* width: 100%; */
+  margin-top: 20px;
+  grid-template-columns: repeat(4, minmax(250px, 1fr));
+  gap: 30px;
+  min-height: 620px;
+}
+
+@media screen and (max-width: 1300px) {
+  .LandingPageProductDisplay__sales {
+
+    padding: 10px 20px;
+    display: grid;
+    width: 100%;
+    margin-top: 20px;
+    grid-template-columns: repeat(3, minmax(250px, 1fr));
+    gap: 30px;
+
+  }
+}
+
+@media screen and (max-width: 900px) {
+  .LandingPageProductDisplay__sales {
+
+    padding: 10px 20px;
+    display: grid;
+    width: 100%;
+    margin-top: 20px;
+    grid-template-columns: repeat(2, minmax(250px, 1fr));
+    gap: 30px;
+
+  }
+}
+@media screen and (max-width: 700px) {
+  .LandingPageProductDisplay__sales {
+    
+    padding: 10px 20px;
+    display: grid;
+    width: 100%;
+    margin-top: 20px;
+    grid-template-columns: repeat(2, minmax(150px, 1fr));
+    gap: 30px;
+    
+  }
+}
+@media screen and (max-width: 500px) {
+  .LandingPageProductDisplay__sales {
+    padding: 10px 10px;
+    gap: 20px;
+    /* row-gap:0 ; */
+    
+  }
+  
+}

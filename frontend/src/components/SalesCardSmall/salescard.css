@@ -1,0 +1,219 @@
+/* Block: SaleCard */
+.small-sale-card {
+  /* height: 275px; */
+  width: 183px;
+  margin: auto;
+  width: 100%;
+
+  padding: 10px 10px;
+  border-radius: 16px;
+  background-color: var(--white);
+  box-shadow: 0px 0px 4px 0px rgba(0, 0, 0, 0.1);
+  /* Styles for the overall card container */
+}
+
+.small-sale-card__image-container {
+  width: 100%;
+  display: flex;
+
+  /* Styles for the image container */
+}
+
+.small-sale-card__image {
+  width: 100%;
+  border-radius: 16px;
+  height: 105px;
+  object-fit: cover;
+  margin: auto;
+  /* Styles for the product image */
+}
+
+.small-sale-card__content {
+  margin-top: 10px;
+  /* Styles for the content section */
+}
+
+.small-sale-card__brand {
+  font-weight: 700;
+  font-size: 12px;
+  color: var(--mid_dark-gray);
+  /* Styles for the brand name text */
+}
+
+.small-sale-card__title {
+  font-weight: 700;
+  font-size: 13px;
+  color: var(--black);
+  margin: 4px 0;
+  /* Styles for the product title text */
+}
+
+.small-sale-card__rating {
+  color: var(--yellow);
+  /* margin-bottom: 4px; */
+  /* Styles for the star rating section */
+}
+
+.small-sale-card__rating path {
+  height: 8px;
+}
+
+.small-sale-card__pricing {
+  /* Styles for the pricing section */
+  font-weight: 700;
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.small-sale-card__price-symbol {
+  font-weight: bold;
+}
+
+.small-sale-card__price {
+  display: flex;
+  color: var(--light-blue);
+  align-items: center;
+  /* Styles for the product price */
+}
+
+.small-sale-card__shopping-cart {
+  background-color: var(--light-blue);
+
+  height: 30px;
+  width: 30px;
+  color: var(--white);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* Styles for the shopping cart icon or button */
+}
+
+.small-sale-card__shopping-cart svg {
+  font-size: 24px;
+}
+
+.small-sale-card__rrp {
+  font-weight: 300;
+  font-size: 10px;
+  text-decoration: line-through;
+  color: var(--mid_dark-gray);
+}
+
+@media (max-width: 1300px) {
+  .small-sale-card {
+    width: 132px;
+    width: 100%;
+    border-radius: 8px;
+  }
+
+  .small-sale-card__image-container {
+    width: 100%;
+    display: flex;
+
+    /* Styles for the image container */
+  }
+
+  .small-sale-card__image {
+    border-radius: 8px;
+    height: 76px;
+    object-fit: contain;
+    /* Styles for the product image */
+  }
+
+  .small-sale-card__content {
+    margin-top: 5px;
+    /* Styles for the content section */
+  }
+
+  .small-sale-card__content .site__rating svg {
+    height: 10px;
+    width: 10px;
+  }
+
+  .small-sale-card__brand {
+
+    font-size: 9px;
+
+    /* Styles for the brand name text */
+  }
+
+  .small-sale-card__title {
+
+    font-size: 9.5px;
+
+    /* Styles for the product title text */
+  }
+
+  .small-sale-card__rating path {
+    height: 8px;
+  }
+
+  .small-sale-card__pricing {
+    /* Styles for the pricing section */
+    font-weight: 700;
+    font-size: 10.9px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .small-sale-card__price-symbol {
+    font-weight: bold;
+  }
+
+  .small-sale-card__price {
+    display: flex;
+    color: var(--light-blue);
+    align-items: center;
+    /* Styles for the product price */
+  }
+
+  .small-sale-card__shopping-cart {
+    background-color: var(--light-blue);
+
+    height: 20px;
+    width: 20px;
+    color: var(--white);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* Styles for the shopping cart icon or button */
+  }
+
+  .small-sale-card__shopping-cart svg {
+    font-size: 15px;
+  }
+
+  .small-sale-card__rrp {
+    font-weight: 300;
+    font-size: 7.4px;
+    text-decoration: line-through;
+    color: var(--mid_dark-gray);
+  }
+
+  /* .small-sale-card {
+
+		border-radius: 8px;
+	}
+	.small-sale-card__image {
+
+		border-radius: 16px;
+		height: 90px;
+		object-fit: cover;
+		margin: auto;
+	}
+	.small-sale-card__content {
+		margin-top: 5px;
+	}
+	.small-sale-card__brand {
+		font-size: 10px;
+	}
+	.small-sale-card__title {
+		font-size: 10px;
+		margin: 2px 0;
+} */
+}

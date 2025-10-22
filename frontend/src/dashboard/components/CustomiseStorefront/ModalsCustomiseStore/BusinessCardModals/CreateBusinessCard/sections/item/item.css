@@ -1,0 +1,70 @@
+.create-business-card__item {
+	padding: 0 30px;
+	font-family: Inter;
+}
+.create-business-card__item-heading {
+	padding: 30px 0;
+	font-weight:400;
+	font-size: 24px;
+  padding-bottom: 10px;
+}
+/* .create-business-card__item-search {
+} */
+.create-business-card__item-search-description {
+	font-size: 20px;
+
+	letter-spacing: 0px;
+}
+
+/* .create-business-card__item-actions {
+} */
+.create-business-card__item-button {
+	margin-top: 20px;
+
+	padding: 15px 50px;
+	border-radius: 8px;
+	outline: none;
+	color: var(--white);
+	font: 17px "Inter";
+	border: none;
+	font-weight: 700;
+	margin-bottom: 40px;
+	background-color: var(--navyblue);
+	display: block;
+	text-align: center;
+}
+
+.create-business-card__form-group {
+	margin-top: 20px;
+}
+.create-business-card__input-required{
+  color: var(--redish);
+}
+.create-business-card__form-fields {
+	margin-top: 40px;
+}
+.create-business-card__label {
+	display: block;
+	margin: 10px 0px;
+	margin-top: 20px;
+	font: normal 20px Inter;
+}
+
+.create-business-card__input {
+	height: 63px;
+	border: 2px solid var(--navyblue);
+	max-width: 450px;
+	width: 100%;
+	border-radius: 8px;
+	outline: none;
+	display: block;
+	text-indent: 20px;
+	font-size: 20px;
+	background-color: var(--dark-white);
+	color: var(--muted);
+}
+.create-business-card__input::placeholder {
+	color: var(--muted);
+	font-size: 15px;
+}
+

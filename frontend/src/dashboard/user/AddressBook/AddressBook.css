@@ -1,0 +1,246 @@
+.addressbook__address-page {
+  padding: 30px;
+  font-family: Inter;
+  background-color: var(--white);
+  min-height: calc(100vh - 276px);
+}
+
+.addressbook__page-title {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.addressbook__header-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.addressbook__add-btn {
+  background-color: var(--light--navyblue);
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.addressbook__add-btn:hover {
+  background-color: #0f75d3;
+}
+.addressbook__address-list {
+  display: flex;
+  /* flex-direction: column; */
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.addressbook__address-card {
+  flex: 1 1 calc(50% - 10px);
+  /* background: var(--light-grayish); */
+  border-radius: 8px;
+  padding: 20px;
+  position: relative;
+  border: 1px solid var(--verydark-grayish);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.addressbook__address-content p {
+  margin: 4px 0;
+  font-size: 14px;
+}
+
+.addressbook__default-status {
+  margin-top: 10px;
+}
+
+.addressbook__default-label {
+  color: var(--lightest-green);
+  font-weight: bold;
+}
+
+.addressbook__non-default {
+  color: var(--muted);
+}
+
+.addressbook__icon-bar {
+  display: flex;
+  gap: 15px;
+  align-items: end;
+  justify-content: right;
+}
+
+.addressbook__icon {
+  cursor: pointer;
+  font-size: 18px;
+  transition: color 0.2s ease;
+}
+
+.addressbook__default-icon {
+  color: var(--yellow);
+}
+
+.addressbook__edit-icon:hover {
+  color: #1e90ff;
+}
+
+.addressbook__delete-icon:hover {
+  color: var(--tomato);
+}
+
+/* Modals */
+.addressbook__modal-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.addressbook__modal {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  width: 600px;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.addressbook__modal h2 {
+  margin-bottom: 15px;
+}
+
+.addressbook__form-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.addressbook__form-field {
+  flex: 1 1 45%;
+  display: flex;
+  flex-direction: column;
+}
+
+.addressbook__form-field input {
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  outline: none;
+  border-radius: 4px;
+}
+
+.addressbook__modal-actions {
+  margin-top: 20px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.addressbook__btn {
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  border: none;
+}
+
+.addressbook__btn.addressbook__cancel {
+  background-color: var(--light-grayish);
+  color: black;
+}
+
+.addressbook__btn.addressbook__delete {
+  background-color: var(--tomato);
+  color: white;
+}
+
+.addressbook__btn.addressbook__save {
+  background-color: var(--lightest-green);
+  color: white;
+}
+
+
+
+/* ≤ 1300px */
+@media screen and (max-width: 1300px) {
+  .addressbook__modal {
+    /* width: 90%; */
+  }
+}
+
+/* ≤ 700px */
+@media screen and (max-width: 700px) {
+  .addressbook__address-card {
+    padding: 15px;
+  }
+.addressbook__address-list {
+  display: flex;
+  /* flex-direction: column; */
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+
+  .addressbook__icon-bar {
+    top: 15px;
+    right: 15px;
+    gap: 10px;
+  }
+
+  .addressbook__form-field {
+    flex: 1 1 100%;
+  }
+
+  .addressbook__modal {
+    padding: 20px;
+    width: 95%;
+  }
+}
+
+/* ≤ 500px */
+@media screen and (max-width: 500px) {
+  .addressbook__page-title {
+    font-size: 20px;
+    text-align: center;
+  }
+
+  .addressbook__address-card {
+    padding: 12px;
+    font-size: 13px;
+  }
+
+  .addressbook__address-content p {
+    font-size: 13px;
+  }
+
+  .modal {
+    padding: 15px;
+    width: 95%;
+  }
+
+  .btn {
+    padding: 6px 10px;
+    font-size: 14px;
+  }
+
+  .icon {
+    font-size: 16px;
+  }
+
+  .modal-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}

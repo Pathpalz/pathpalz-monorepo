@@ -1,0 +1,59 @@
+.gift-card__cover-image {
+	background-image: url("/images/image\ 105.png");
+	height: 150px;
+	background-size: cover;
+	background-position: center;
+	background-clip: border-box;
+	background-repeat: no-repeat;
+	width: 100%;
+}
+
+.gift-card__sub-section{
+  padding: 20px 60px;
+  background-color: var(--white);
+  margin: 20px;
+  border-radius: 16px;
+}
+.gift-card {
+	min-height: 100vh;
+	font-family: Inter;
+}
+.gift-card__content {
+	height: calc(100vh - 150px);
+	display: flex;
+  overflow-y:scroll;  
+	align-items: center;
+	justify-content: center;
+	flex-direction: column;
+}
+
+.gift-card__image img {
+	height: 312px;
+}
+.gift-card__text {
+	font-size: 24px;
+	font-weight: 500;
+}
+.gift-card__text-small {
+	margin-top: 5px;
+	font-size: 20px;
+}
+.gift-card__button {
+	height: 50px;
+	width: 180px;
+	margin-top: 20px;
+	font-weight: 700;
+	border-radius: 8px;
+	outline: none;
+	box-shadow: 2px 2px 2px rgba(0, 0, 0, 0.5);
+	color: var(--white);
+	border: none;
+	font-size: 17px;
+
+	background-color: var(--navyblue);
+	display: block;
+	text-align: center;
+}
+.gift-card__text-termsOfService {
+	color: var(--light--navyblue);
+}

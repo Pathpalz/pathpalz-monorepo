@@ -1,0 +1,342 @@
+/* Block: SaleCard */
+.sale-card {
+  box-shadow: 0px 2px 2px 0px rgba(0, 0, 0, 0.2);
+  max-height: 295px;
+  width: 277px;
+  padding: 10px 10px;
+  border-radius: 16px;
+  background-color: var(--white);
+  font-family: Inter;
+  cursor: pointer;
+}
+
+.sale-card-bid {
+  max-height: 255px;
+
+  /* scroll-snap-align: start; */
+  scroll-snap-stop: normal;
+  scroll-snap-align: start;
+
+  flex-shrink: 0;
+}
+
+.sale-card:nth-child(4n + 1) {
+  /* Selects the first sale-card in every row */
+  justify-self: start;
+}
+
+/* Last sale-card in each row */
+.sale-card:nth-child(4n + 3) {
+  /* Selects the last item in every row */
+  justify-self: center;
+}
+
+.sale-card:nth-child(4n + 2) {
+  /* Selects the first sale-card in every row */
+  justify-self: center;
+}
+
+/* Last sale-card in each row */
+.sale-card:nth-child(4n) {
+  /* Selects the last item in every row */
+  justify-self: end;
+}
+
+.sale-card__image-container {
+  width: 100%;
+  height: 160px;
+
+  /* Styles for the image container */
+}
+
+.sale-card__rrp {
+  font-weight: 300;
+  font-size: 10px;
+  text-decoration: line-through;
+  color: var(--mid_dark-gray);
+}
+
+.sale-card__image {
+  width: 100%;
+  border-radius: 16px;
+  height: 160px;
+  object-fit: cover;
+  /* Styles for the product image */
+}
+
+.sale-card__content {
+  margin-top: 10px;
+  /* Styles for the content section */
+}
+
+.sale-card__brand {
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--mid_dark-gray);
+  /* Styles for the brand name text */
+}
+
+.sale-card__title {
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--black);
+  margin: 4px 0;
+  /* Styles for the product title text */
+}
+
+.sale-card__rating {
+  color: var(--yellow);
+  /* margin-bottom: 4px; */
+  /* Styles for the star rating section */
+}
+
+.sale-card__rating path {
+  height: 10px;
+}
+
+.sale-card__pricing {
+  /* Styles for the pricing section */
+  font-weight: 700;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.sale-card__price-symbol {
+  font-weight: bold;
+}
+
+.sale-card__price {
+  display: flex;
+  color: var(--light-blue);
+  align-items: center;
+  /* Styles for the product price */
+}
+
+.sale-card__price_loading {
+  width: 60px;
+  height: 20px;
+  background: var(--light-gray);
+  border-radius: 4px;
+  animation: pulse 1.5s infinite;
+}
+
+.sale-card__bid-price {
+  margin-left: 10px;
+  font-size: 14px;
+  color: var(--more-muted);
+}
+
+.sale-card__bid-day-left {
+  font-size: 14px;
+  font-weight: bold;
+  color: rgba(0, 0, 0, 0.3);
+}
+
+.sale-card__shopping-cart {
+  background-color: var(--light-blue);
+  padding: 5px;
+  height: 30px;
+  width: 30px;
+  color: var(--white);
+  border-radius: 50%;
+  /* Styles for the shopping cart icon or button */
+}
+
+.sales-card__no-brand_mt {
+  margin-top: 30px;
+}
+
+@media screen and (max-width: 1300px) {
+  .sale-card:nth-child(3n + 1) {
+    /* Selects the first sale-card in every row */
+    justify-self: start;
+  }
+
+  /* Last sale-card in each row */
+  .sale-card:nth-child(3n + 2) {
+    /* Selects the last item in every row */
+    justify-self: center;
+  }
+
+  /* Last sale-card in each row */
+  .sale-card:nth-child(3n) {
+    /* Selects the last item in every row */
+    justify-self: end;
+  }
+}
+
+@media screen and (max-width: 900px) {
+  /* Block: SaleCard */
+  .sale-card {
+    box-shadow: 0px 2px 2px 0px rgba(0, 0, 0, 0.2);
+    max-height: 295px;
+    width: 277px;
+    padding: 10px 10px;
+    border-radius: 16px;
+    background-color: var(--white);
+    font-family: Inter;
+    cursor: pointer;
+  }
+
+  .sale-card:nth-child(2n + 1) {
+    /* Selects the first sale-card in every row */
+    justify-self: start;
+  }
+
+  /* Last sale-card in each row */
+  .sale-card:nth-child(2n) {
+    /* Selects the last item in every row */
+    justify-self: end;
+  }
+}
+
+@media screen and (max-width: 700px) {
+  /* Block: SaleCard */
+  .sale-card {
+    box-shadow: 0px 2px 2px 0px rgba(0, 0, 0, 0.2);
+    max-height: auto;
+    height: max-content;
+    min-width: 150px;
+    width: 100%;
+    padding: 10px 10px;
+    border-radius: 16px;
+    background-color: var(--white);
+    font-family: Inter;
+    cursor: pointer;
+  }
+
+  .sale-card-bid {
+    width: 190px;
+  }
+
+  .sale-card:nth-child(2n + 1) {
+    /* Selects the first sale-card in every row */
+    justify-self: start;
+  }
+
+  .sale-card__image {
+    height: 100px;
+  }
+
+  /* Last sale-card in each row */
+  .sale-card:nth-child(2n) {
+    /* Selects the last item in every row */
+    justify-self: end;
+  }
+
+  .sale-card__image-container {
+    width: 100%;
+    height: auto;
+  }
+
+  .sale-card__rrp {
+    font-weight: 300;
+    font-size: 7px;
+    text-decoration: line-through;
+    color: var(--mid_dark-gray);
+  }
+
+  .sale-card__content {
+    margin-top: 5px;
+    /* Styles for the content section */
+  }
+
+  .sale-card__content .site__rating {
+    margin: 0;
+    padding: 0;
+    /* height: 10px; */
+  }
+
+  .sale-card__content .site__rating {
+    /* height: 10px; */
+  }
+
+  .sale-card__content .site__rating svg {
+    width: 10px !important;
+    height: 9px !important;
+    margin-top: 0;
+  }
+
+  .sale-card__brand {
+    font-weight: 700;
+    font-size: 9px;
+    color: var(--mid_dark-gray);
+    /* Styles for the brand name text */
+  }
+
+  .sale-card__title {
+    font-weight: 700;
+    font-size: 9px;
+    color: var(--black);
+    margin: 4px 0;
+    margin-bottom: 0;
+    /* Styles for the product title text */
+  }
+
+  .sale-card__rating {
+    color: var(--yellow);
+    /* margin-bottom: 4px; */
+    /* Styles for the star rating section */
+  }
+
+  .sale-card__rating path {
+    height: 10px;
+  }
+
+  .sale-card__pricing {
+    /* Styles for the pricing section */
+    font-weight: 700;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .sale-card__price-symbol {
+    font-weight: bold;
+  }
+
+  .sale-card__price {
+    display: flex;
+    color: var(--light-blue);
+    align-items: center;
+    /* Styles for the product price */
+  }
+
+  .sale-card__bid-price {
+    margin-left: 10px;
+    font-size: 14px;
+    color: var(--more-muted);
+  }
+
+  .sale-card__bid-day-left {
+    font-size: 10px;
+    font-weight: bold;
+    color: rgba(0, 0, 0, 0.3);
+  }
+
+  .sale-card__shopping-cart {
+    background-color: var(--light-blue);
+    padding: 5px;
+    height: 18px;
+    width: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--white);
+    border-radius: 50%;
+    /* Styles for the shopping cart icon or button */
+  }
+
+  .sale-card__shopping-cart svg {
+    width: 12px;
+    height: 12px;
+    flex-shrink: 0;
+  }
+
+  .sales-card__no-brand_mt {
+    margin-top: 20px;
+  }
+}

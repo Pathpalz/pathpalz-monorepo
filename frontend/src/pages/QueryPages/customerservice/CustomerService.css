@@ -1,0 +1,32 @@
+
+.customer-service-container {
+  padding: 20px ;
+  font-family: Inter;
+}
+.customer-service__heading{
+  margin-bottom: 10px;
+  font-size: 36px;
+  font-weight: 500;
+}
+.customer-service-customer-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4rem 2rem;
+  justify-content: space-between;
+  padding-bottom: 20px;
+}
+
+.customer-service-customer-card {
+  background-color: #007bff; /* Blue color */
+  color: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease-in-out;
+}
+
+.customer-service__description{
+  margin-bottom: 40px;
+  font-size: 20px;
+  font-weight: 500;
+}

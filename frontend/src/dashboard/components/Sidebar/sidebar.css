@@ -1,0 +1,123 @@
+.sidebar {
+  height: 100%;
+  background-color: var(--white);
+  padding: 0px 10px;
+}
+
+.sidebar__list::-webkit-scrollbar {
+  display: none;
+}
+
+.sidebar__company-name {
+  margin: 20px 0px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.sidebar__company-name-container {
+  text-decoration: none;
+  color: var(--black);
+}
+
+.sidebar__list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+  gap: 10px;
+  overflow-y: scroll;
+  height: calc(100vh - 100px);
+}
+
+.sidebar__list-item {
+  padding: 10px 5px;
+  border-radius: 10px;
+  color: var(--lightblack);
+}
+
+.sidebar-logout {
+  margin-top: 40px;
+}
+
+.sidebar-logout .sidebar__link {
+  color: var(--tomato);
+}
+
+.sidebar-logout:hover .sidebar__link {
+  color: var(--white);
+}
+
+.sidebar__list-item--logout {
+  color: var(--tomato);
+  font-weight: 500;
+}
+
+.sidebar-logout:hover {
+  color: var(--white) !important;
+}
+
+.sidebar__list-item--active {
+  background-color: var(--light--navyblue);
+  transition: 0.5s all;
+}
+
+.sidebar__list-item--active a {
+  color: var(--white);
+  transition: 0.5s all;
+}
+
+.sidebar__list-item:hover {
+  background-color: var(--light--navyblue);
+  color: var(--white);
+  transition: 0.5s all;
+}
+
+.sidebar__list-item:hover a {
+  color: var(--white);
+  transition: 0.5s all;
+}
+
+.sidebar__link {
+  text-decoration: none;
+
+  color: var(--lightblack);
+  font: normal 17px Inter;
+  line-height: 20.57px;
+  display: flex;
+  gap: 10px;
+  padding: 5px 10px;
+  align-items: center;
+}
+
+.sidebar__icon {
+  margin-right: 10px;
+}
+
+.overview-margin {
+  margin-bottom: 20px;
+}
+.sidebar__link_back {
+  display: none;
+  margin-top: 10px;
+  padding: 10px;
+}
+
+@media (max-width: 600px) {
+  .sidebar__company-name {
+    display: none;
+  }
+  .sidebar {
+    padding: 0;
+  }
+  .sidebar_link_name {
+    display: none;
+  }
+  .sidebar__link_back {
+    display: block;
+  }
+  .overview-margin {
+    margin-bottom: 0px;
+  }
+}

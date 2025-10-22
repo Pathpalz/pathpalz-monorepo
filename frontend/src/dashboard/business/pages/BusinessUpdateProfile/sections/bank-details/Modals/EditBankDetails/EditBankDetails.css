@@ -1,0 +1,60 @@
+
+.edit_bank_info__form {
+	display: flex;
+	flex-direction: column;
+  width: 100%;
+  min-width: 400px;
+	gap: 10px;
+	font-family: Inter;
+}
+
+.edit_bank_info__label {
+	display: block;
+	margin: 10px 0px;
+	margin-top: 20px;
+	font-weight: 600px;
+	font: 20px Inter;
+}
+.edit_bank_info__heading {
+	font-size: 25px;
+	font-weight: 700;
+  text-align: center;
+}
+.edit_bank_info__intro {
+	font-weight: 500;
+	font-size: 17px;
+}
+.edit_bank_info__input {
+width: 100%;
+	height: 48px;
+	border-radius: 8px;
+	background-color: var(--dark-white);
+	outline: none;
+	border: 1px solid var(--navyblue);
+	display: block;
+	box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+	text-indent: 20px;
+}
+
+.edit_bank_info__fileUpload-button {
+	border: none;
+	padding: 15px 100px;
+  width: 100%;
+	border-radius: 8px;
+	background-color: var(--navyblue);
+	margin-top: 40px;
+	color: var(--white);
+}
+.edit_bank_info__cancel-x{
+  cursor: pointer;
+}
+.edit_bank_info__fileUpload-button-wrap {
+	width: 100%;
+  margin-top: 20px;
+	display: flex;
+	/* align-items: center; */
+	/* justify-content: center; */
+}
+.edit_bank_info__cancel{
+  text-align: right;
+}

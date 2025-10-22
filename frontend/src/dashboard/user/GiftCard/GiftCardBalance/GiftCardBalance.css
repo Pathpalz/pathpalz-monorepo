@@ -1,0 +1,204 @@
+/* Block: gift-card-balance */
+.gift-card-balance {
+	font-family: Inter;
+	background-color: var(--white);
+	border-radius: 8px;
+	/* max-width: 800px; */
+	margin: 0 20px;
+	margin-top: 20px;
+}
+.gift-card-balance a{
+  color: inherit;
+	text-decoration: none;
+}
+
+.gift-card-balance__container {
+	padding: 20px;
+  
+}
+
+/* Header Section */
+.gift-card-balance__header {
+	margin-bottom: 20px;
+	padding: 30px 10px;
+	border: 1px solid var(--light--navyblue);
+}
+.gift-card-balance__wrapper {
+	display: flex;
+	justify-content: space-between;
+}
+.gift-card-balance__balance-info {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-bottom: 10px;
+}
+
+.gift-card-balance__label {
+	font-size: 40px;
+	color: var(--lightblack);
+	font-weight: 500;
+}
+
+.gift-card-balance__top-banner {
+	background: url("../../../../assets/images/giftcard-banner.png");
+	height: 142px;
+	background-repeat: no-repeat;
+	padding: 0px;
+	background-position: center;
+	background-size: cover;
+}
+.gift-card-balance__amount {
+	font-size: 24px;
+	font-weight: bold;
+	font-size: 40px;
+	color: var(--light--navyblue);
+	font-weight: 500;
+	margin-left: 10px;
+}
+
+.gift-card-balance__actions {
+	display: flex;
+	gap: 10px;
+	margin-top: 20px;
+}
+
+.gift-card-balance__button {
+	padding: 20px 20px;
+	font-size: 14px;
+	flex: 1;
+	border: none;
+	background-color: transparent;
+	border: 0.5px solid rgba(0, 0, 0, 0.3);
+	color: var(--lightblack);
+	font-size: 24px;
+	cursor: pointer;
+	border-radius: 24px;
+	transition: box-shadow 0.3s;
+}
+
+.gift-card-balance__button:hover {
+	box-shadow: 0 0 4px 0 rgba(0, 0, 0, 0.4);
+}
+
+/* Shopping Section */
+.gift-card-balance__shopping {
+	margin-top: 20px;
+	font-size: 16px;
+	color: var(--light--navyblue);
+	font-size: 25px;
+	font-weight: 500;
+	cursor: pointer;
+	font-weight: bold;
+	text-align: center;
+}
+
+.gift-card-balance__shopping-text:hover {
+	text-decoration: underline;
+}
+
+/* Expiry Information */
+.gift-card-balance__expiry-title {
+	margin-top: 20px;
+	font-size: 18px;
+	/* font-weight: bold; */
+	color: var(--mid_dark-gray);
+}
+
+.gift-card-balance__expiry-info {
+	margin-top: 10px;
+	font-size: 16px;
+	color: #333;
+}
+
+.gift-card-balance__expiry-amount {
+	font-weight: bold;
+	margin-right: 6px;
+	color: var(--lightblack);
+}
+
+/* Activity Table */
+.gift-card-balance__activity {
+	margin-top: 20px;
+}
+
+.gift-card-balance__activity-table {
+	width: 100%;
+	border-collapse: collapse;
+	margin-top: 10px;
+	border-left: 1px solid var(--transparent-black);
+	border-right: 1px solid var(--transparent-black);
+}
+
+.gift-card-balance__activity-caption {
+	text-align: left;
+	font-size: 24px;
+	font-weight: 500;
+
+	margin-bottom: 10px;
+	color: var(--lightblack);
+}
+
+.gift-card-balance__table-header {
+	font-weight: 400;
+}
+
+.gift-card-balance__table-cell {
+	padding: 12px;
+	text-align: left;
+	border-bottom: 1px solid var(--transparent-black);
+	border-top: 1px solid var(--transparent-black);
+}
+
+.gift-card-balance__table-cell:first-child {
+	width: 150px;
+}
+
+.gift-card-balance__table-body tr:nth-child(even) {
+	background-color: #f9f9f9;
+}
+
+.gift-card-balance__table-row:hover {
+	background-color: #f1f1f1;
+}
+
+/* Pagination Section */
+.gift-card-balance__pagination {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	margin-top: 30px;
+	gap: 20px;
+}
+
+.gift-card-balance__pagination-item {
+	display: flex;
+	align-items: center;
+	font-size: 16px;
+	height: 40px;
+	width: 120px;
+  justify-content: center;
+  gap: 10px;
+  text-align: center;
+	border: 1px solid var(--transparent-black);
+  transition: transform 0.3s;
+  border-radius: 16px;
+}
+
+.gift-card-balance__pagination-icon {
+	font-size: 15px;
+	margin-left: 8px;
+	color: var(--lightblack);
+	cursor: pointer;
+}
+
+.gift-card-balance__pagination-item:hover {
+  transform: translateX(5px);
+}
+
+.gift-card-balance__pagination-text {
+
+  color: var(--lightblack);
+	cursor: pointer;
+}
+

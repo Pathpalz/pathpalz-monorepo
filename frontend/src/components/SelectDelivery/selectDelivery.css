@@ -1,0 +1,225 @@
+/* Base styles for the SelectDelivery block */
+.select-delivery {
+  font-family: Inter;
+  padding: 20px;
+  margin-bottom: 0;
+}
+
+/* Header Section */
+.select-delivery__header {
+  /* display: flex; */
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.select-delivery__header-title {
+  font-size: 24px;
+  font-weight: 500;
+}
+
+.select-delivery__header-label {
+  font-size: 17px;
+  font-weight: 300;
+  color: var(--lightblack);
+}
+
+/* Address Section */
+.select-delivery__address {
+  margin-bottom: 20px;
+}
+
+.select-delivery__address-name {
+  font-size: 16px;
+
+  color: var(--black);
+}
+
+.select-delivery__address-details {
+  font-size: 16px;
+  color: var(--black);
+  margin-top: 5px;
+}
+
+.select-delivery__no-address-details {
+  color: var(--tomato);
+  font-size: 17px;
+}
+
+.select-delivery__address-change {
+  font-size: 16px;
+  color: var(--light--navyblue);
+  /* text-decoration: underline; */
+  cursor: pointer;
+  display: flex;
+  font-weight: 700;
+  margin-top: 10px;
+  font-family: Inter !important;
+  gap: 50px;
+}
+
+.select-delivery__add-new-address {
+  display: flex;
+  align-items: center;
+}
+
+.select-delivery__add-new-address--icon {
+  color: var(--lighter-green);
+  margin-right: 6px;
+}
+
+.select-delivery__address-change select {
+  font-weight: 700;
+  font-size: 16px;
+  outline: none;
+  border: none;
+  color: var(--light--navyblue);
+  max-width: 170px;
+}
+
+.select-delivery__address-change option {
+
+  color: var(--black);
+
+}
+
+.select-delivery__address-change:hover {
+  text-decoration: none;
+}
+
+/* Cart Items Section */
+.select-delivery__cart-items {
+  margin-bottom: 20px;
+  /* padding: 15px; */
+
+  border-radius: 8px;
+}
+
+/* .select-delivery__cart-items::before {
+	content: "Items in Your Cart:";
+	font-weight: bold;
+	display: block;
+	margin-bottom: 10px;
+	font-size: 1.1em;
+} */
+
+/* Delivery Options Section */
+.select-delivery__delivery-options {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+  border: 1px solid var(--navyblue);
+  padding: 15px;
+  border-radius: 8px;
+  font-size: 20px;
+  color: var(--black);
+}
+
+.select-delivery__checkbox {
+  margin-right: 10px;
+  /* border-radius: 50%; */
+}
+
+.select-delivery__option-label {
+  font-size: 1em;
+  font-weight: 700;
+}
+
+.select-delivery__option-date {
+  font-size: 0.9em;
+  margin-left: 5px;
+}
+
+.select-delivery__payment-checkout {
+  margin-bottom: 40px;
+}
+
+@media screen and (max-width:1300px) {
+  .select-delivery__option-label {
+    font-size: 14px;
+    font-weight: 400;
+  }
+
+  .select-delivery__option-date {
+
+    font-size: 14px;
+    margin-left: 5px;
+  }
+}
+
+@media screen and (max-width:900px) {
+  .select-delivery {
+    padding: 0;
+    margin-bottom: 20px;
+
+  }
+
+  .select-delivery__header-title {
+    font-size: 20px;
+  }
+
+}
+
+@media screen and (max-width:500px) {
+  .select-delivery {
+    margin-bottom: 0;
+  }
+.select-delivery__no-address-details {
+  color: var(--tomato);
+  font-size: 14px;
+}
+
+
+  .select-delivery__address-change {
+    font-size: 14px;
+    color: var(--light--navyblue);
+    /* text-decoration: underline; */
+    cursor: pointer;
+    display: flex;
+    font-weight: 500;
+    margin-top: 10px;
+    font-family: Inter !important;
+    gap: 10px;
+    justify-content: space-between;
+  }
+  
+  .select-delivery__address-change select {
+    font-size: 14px;
+    font-weight: 500;
+  }
+  .select-delivery__header-label{
+    font-size: 14px;
+  }
+
+  .select-delivery__address-details {
+    font-size: 12px;
+    color: var(--black);
+    margin-top: 5px;
+}
+.select-delivery__address-name {
+    font-size: 14px;
+    color: var(--black);
+}
+  .select-delivery__header-title {
+    font-size: 16px;
+    font-weight: 500;
+  }
+
+  .select-delivery__address {
+    margin-bottom: 10px;
+  }
+
+  .select-delivery__delivery-options {
+    margin-bottom: 10px;
+    padding: 10px;
+    font-size: 14px;
+  }
+
+  .select-delivery__option-date {
+    margin-left: 0;
+    /* flex: 1; */
+    display: none;
+  }
+
+
+
+}

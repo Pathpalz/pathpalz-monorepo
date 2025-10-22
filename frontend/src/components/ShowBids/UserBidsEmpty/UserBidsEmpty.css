@@ -1,0 +1,48 @@
+/* Block: user-bids-empty */
+.user-bids-empty {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	max-width: 700px;
+	margin: auto;
+	width: 100%;
+
+	font-family: Inter;
+	text-align: center;
+	min-height: 260px;
+}
+
+.user-bids-empty__message {
+	font-size: 40px;
+	font-weight: 700;
+	color: var(--black);
+	margin-bottom: 16px;
+}
+
+.user-bids-empty__description {
+	font-size: 24px;
+  font-weight: 500;
+	color: var(--more-muted);
+	margin-bottom: 24px;
+}
+
+.user-bids-empty__button {
+	padding: 12px 30px;
+	font-size: 16px;
+	background-color: var(--navyblue);
+	color: #fff;
+	border: none;
+	border-radius: 24px;
+	cursor: pointer;
+	transition: background-color 0.3s ease;
+}
+
+.user-bids-empty__button:hover {
+	background-color: #e59a00;
+}
+
+.user-bids-empty__button:focus {
+	outline: none;
+	border-color: #f3b400;
+}

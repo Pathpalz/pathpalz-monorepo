@@ -1,0 +1,289 @@
+/* gift-card-details.css */
+
+/* Block styles */
+.gift-card-details {
+  display: flex;
+  flex-direction: column;
+}
+
+.gift-card-details__section {
+  display: flex;
+  justify-content: space-between;
+  margin: 20px;
+  gap: 20px;
+}
+
+.gift-card-details__actions.side-bar-actions {
+  display: none;
+}
+
+.gift-card-details__main {
+  flex: 1;
+}
+
+.gift-card-details__images {
+  width: 100%;
+}
+
+.gift-card-details__big-image img {
+  width: 100%;
+  max-height: 500px;
+  object-fit: cover;
+}
+
+.gift-card-details__description {
+  margin-top: 20px;
+}
+
+.gift-card-details__description-title {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.gift-card-details__description-content {
+  font-size: 14px;
+  color: rgba(0, 0, 0, 0.7);
+}
+
+/* Action buttons */
+.gift-card-details__actions {
+  display: flex;
+  gap: 20px;
+  flex-direction: column;
+  margin-top: 20px;
+}
+
+.gift-card-details__action-button {
+  padding: 10px 20px;
+  font-size: 16px;
+  width: 100%;
+  display: block;
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  font-size: 24px;
+  color: var(--black);
+  font-weight: 500;
+}
+
+.gift-card-details__action-button--buy {
+  background-color: var(--lightest-green);
+}
+
+.gift-card-details__action-button--add-to-basket {
+  background-color: var(--verydark-grayish);
+}
+
+/* Features section */
+.gift-card-details__features {
+  flex: 1;
+  border: 1px solid var(--light--navyblue);
+  padding: 20px;
+  background-color: var(--white);
+}
+
+.gift-card-details__feature-item {
+  margin-bottom: 20px;
+  font-size: 24px;
+  display: flex;
+
+  justify-content: space-between;
+}
+.gift-card-details__feature-item--title {
+  margin-bottom: 20px;
+  font-weight: 500;
+  font-size: 36px;
+}
+
+.gift-card-details__radio-buttons {
+  margin-bottom: 20px;
+  display: flex;
+  gap: 20px;
+}
+
+.gift-card-details__radio-item {
+  display: flex;
+  align-items: center;
+  font-size: 17px;
+}
+
+.gift-card-details__radio-item input {
+  margin-right: 10px;
+}
+
+.gift-card-details__price-options {
+  display: flex;
+  gap: 20px;
+  /* flex-direction: column; */
+}
+
+.gift-card-details__price-option {
+  margin-bottom: 10px;
+  border: 0.5px solid var(--mid_dark-gray);
+  padding: 5px 10px;
+  border-radius: 16px;
+  font-size: 24px;
+  font-weight: 500;
+}
+
+.gift-card-details__custom-amount {
+  /* margin-bottom: 20px; */
+
+  /* padding: 10px; */
+  font-size: 24px;
+  text-align: center;
+  border: none;
+  outline: none;
+  /* background-color: red; */
+  border-radius: 8px;
+}
+
+.gift-card-details__custom-amount input {
+}
+
+.gift-card-details__quantity {
+  font-size: 24px;
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+.gift-card-details__quantity-number {
+  font-size: 16px;
+
+  border: 0.5px solid var(--mid_dark-gray);
+  padding: 5px 5px;
+  outline: none;
+  border-radius: 16px;
+  width: 80px;
+  padding: 10px 10px;
+}
+
+.gift-card-details__delivery {
+  margin-bottom: 20px;
+  font-size: 24px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+}
+
+.gift-card-details__delivery-options {
+  font-size: 24px;
+  font-weight: 400;
+  display: flex;
+  gap: 10px;
+}
+
+.gift-card-details__delivery-options span {
+  cursor: pointer;
+  padding: 5px 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.gift-card-details__form-field textarea {
+  width: calc(100% - 170px);
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid var(--muted);
+  background-color: var(--dark-gray);
+  border-radius: 8px;
+  height: 100px;
+}
+
+.gift-card-details__delivery-date__input {
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid var(--muted);
+  border-radius: 5px;
+}
+
+.gift-card-details__form-field {
+  margin-bottom: 20px;
+  gap: 20px;
+  display: flex;
+  align-items: center;
+}
+.gift-card-details__form-input {
+  width: calc(100% - 170px);
+  padding: 10px;
+  outline: none;
+  font-size: 16px;
+  border: 1px solid var(--muted);
+  background-color: var(--dark-gray);
+  border-radius: 5px;
+  height: 70px;
+}
+.gift-card-details__form-label {
+  font-size: 24px;
+  font-weight: 500;
+  width: 150px;
+}
+
+.gift-card-details__email-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 5px;
+  margin-bottom: 10px;
+  background-color: rgba(41, 199, 99, 0.244);
+  min-height: 100px;
+  border-radius: 8px;
+}
+
+.gift-card-details__email-tag {
+  background-color: #f0f0f0;
+  border-radius: 20px;
+  padding: 5px 10px;
+  height: 25px;
+  display: flex;
+  align-items: center;
+}
+
+.gift-card-details__remove-icon {
+  margin-left: 8px;
+  cursor: pointer;
+  color: #888;
+}
+
+.gift-card-details__email-input-row {
+  display: flex;
+  gap: 10px;
+  flex: 1 0 1;
+}
+
+.gift-card-details__add-btn {
+  padding: 6px 12px;
+  background-color: var(--lightest-green);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.gift-card-details__email-input-row {
+  flex-grow: 1;
+}
+.gift-card-details__email-input-row > input {
+  width: calc(100% - 200px);
+  padding: 10px;
+  outline: none;
+  font-size: 16px;
+  border: 1px solid var(--muted);
+  background-color: var(--dark-gray);
+  border-radius: 5px;
+  height: 40px;
+}
+
+@media (max-width: 600px) {
+  .gift-card-details__section {
+    flex-direction: column;
+  }
+
+  .gift-card-details__actions {
+    display: none;
+  }
+
+  .gift-card-details__actions.side-bar-actions {
+    display: flex;
+  }
+}

@@ -1,0 +1,190 @@
+.navbar--user {
+  background-color: var(--white);
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+.navbar__top_content {
+  gap: 20px;
+  align-items: center;
+  display: none;
+}
+
+.navbar__filter {
+  display: flex;
+  height: 72px;
+  background-color: var(--gray);
+  width: 576px;
+}
+
+.navbar__filter-label {
+  width: 111px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background-color: var(--white);
+  box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+  border-radius: 10px;
+  color: var(--black);
+  font-size: 17px;
+  font-weight: 500;
+  font-family: Inter;
+}
+
+.navbar__filter-input-wrapper {
+  height: 100%;
+  width: 100%;
+  flex-grow: 1;
+}
+
+.navbar__filter-input {
+  height: 100%;
+  background-color: transparent;
+  border: none;
+  width: 100%;
+  outline: none;
+  text-indent: 40px;
+}
+.navbar__filter-input::placeholder {
+  font: normal 17px Inter;
+}
+.navbar__filter-icon {
+  background-color: var(--golden-yellow);
+  box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+  width: 90px !important;
+  border-radius: 10px;
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  /* Styles for the search icon next to the filter */
+}
+.navbar__filter-icon svg {
+  height: 30px;
+  width: 30px;
+}
+/* Tabs section */
+.navbar__tabs {
+  /* Styles for the tabs container */
+  display: flex;
+  height: 50px;
+  background-color: var(--gray);
+  width: 284px;
+  border-radius: 10px;
+}
+
+.navbar__tab {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 142px;
+  font-family: Inter;
+  font-size: 17px;
+  font-weight: 500;
+  color: var(--black);
+
+  /* Styles for individual tab elements */
+}
+.navbar__tab--active {
+  box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+  background-color: var(--white);
+  border-radius: 10px;
+}
+
+/* Bottom section of the Navbar */
+.navbar__bottom {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+
+  /* Styles for the bottom section containing nav items and icons */
+}
+
+.navbar__nav-link {
+  /* Styles for the NavLink to Home */
+  font-size: 17px;
+  text-decoration: none;
+  color: var(--black);
+  font-family: Inter;
+}
+
+/* Icon elements */
+.navbar__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  /* General styles for icons in the navbar */
+}
+.navbar__icon svg {
+  height: 40px;
+  width: 40px;
+}
+.navbar__dot {
+  position: absolute;
+  font-size: 10px;
+  height: 20px;
+
+  border: 1px solid var(--black);
+  width: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: red;
+  border-radius: 50%;
+  top: 8px;
+  right: 12px;
+  color: var(--white);
+}
+
+.navbar__icon--cart {
+  /* Styles specific to the cart icon */
+  border-radius: 50%;
+  height: 46px;
+  width: 46px;
+  /* background-color: blue; */
+}
+
+.navbar__icon--bell {
+  border-radius: 50%;
+  height: 40px;
+  cursor: pointer;
+  width: 40px;
+  /* Styles specific to the bell icon */
+}
+
+.navbar__icon--bell > svg {
+  height: 30px;
+  width: 30px;
+}
+
+.navbar__icon--user {
+  border-radius: 50%;
+  height: 40px;
+  width: 40px;
+  /* Styles specific to the user image/icon */
+}
+.navbar__icon--user img {
+  width: 100%;
+  border-radius: 50%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@media (max-width: 600px) {
+  .navbar__top_content {
+    display: flex;
+  }
+  .navbar__top {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+  }
+}

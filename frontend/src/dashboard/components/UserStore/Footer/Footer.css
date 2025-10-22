@@ -1,0 +1,25 @@
+.user-store-footer {
+	background: rgba(217, 217, 217, 1);
+	padding: 20px;
+  margin-top: 20px;
+}
+
+.user-store-footer-container {
+	/* border: 2px solid yellow; */
+	width: 100%;
+}
+
+.user-store-footer-subcontainer {
+	/* border: 2px solid green; */
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+.user-store-footer-subcontainer > div{
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.user-store-footer-subcontainer > div {
+}

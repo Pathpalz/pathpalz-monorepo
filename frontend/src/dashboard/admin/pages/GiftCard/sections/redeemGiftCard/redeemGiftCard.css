@@ -1,0 +1,152 @@
+.redeemGiftCard {
+	font-family: Inter;
+	margin: 20px;
+	padding: 20px;
+	padding-left: 60px;
+	margin: 0px 20px;
+	display: flex;
+	min-height: 100vh;
+	justify-content: space-between;
+	background-color: var(--white);
+}
+
+.redeem-giftCard__back-icon {
+	margin-left: -40px;
+	cursor: pointer;
+}
+.redeem-giftCard__title {
+	font-weight: 600;
+	font-size: 36px;
+}
+
+.redeem-giftCard__text {
+	font-size: 24px;
+	font-weight: 500;
+	margin: 10px 0;
+}
+.redeem-giftCard__form-group {
+	display: flex;
+	justify-content: space-between;
+	gap: 40px;
+}
+.redeem-giftCard__form {
+	width: 100%;
+}
+.redeem-giftCard__field {
+	flex: 1;
+}
+.redeem-giftCard__text-note {
+	font-size: 20px;
+	margin-bottom: 10px;
+}
+.redeem-giftCard__label {
+	display: block;
+	margin: 10px 0px;
+	font-weight: 600px;
+	font: 20px Inter;
+}
+.redeemGiftCard-left {
+	flex-grow: 1;
+}
+/* .redeemGiftCard-right{
+
+} */
+.redeem-giftCard__result {
+	display: flex;
+	margin-top: 40px;
+	gap: 30px;
+}
+.redeem-giftCard__result-right,
+.redeem-giftCard__result-left {
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+}
+
+.redeem-giftCard__result-left-item {
+	font-weight: 600;
+}
+
+/* .redeem-giftCard__result-right {
+}
+.redeem-giftCard__result-right-item {
+}
+.redeem-giftCard__result-amount {
+} */
+.redeem-giftCard__result-input {
+	height: 30px;
+	padding: 0 10px;
+	border: none;
+	color: var(--black);
+	background-color: var(--dark-white);
+	box-shadow: 0px 2px 2px 1px rgba(0, 0, 0, 0.2);
+}
+.redeem-giftCard__input {
+	width: 100%;
+	height: 58px;
+
+	border-radius: 8px;
+	background-color: var(--dark-white);
+	outline: none;
+	border: 1px solid var(--navyblue);
+	display: block;
+	box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+	/* text-indent: 20px; */
+	font-size: 15px;
+	color: var(--muted);
+	padding: 0 20px;
+	max-width: 587px;
+}
+.redeem-giftCard__input-required {
+	color: var(--redish);
+}
+
+.redeem-giftCard__fileUpload-button {
+	border: none;
+	padding: 15px 40px;
+	border-radius: 8px;
+	background-color: var(--navyblue);
+	margin-top: 40px;
+	font-size: 17px;
+	font-weight: 500;
+	color: var(--white);
+}
+.redeem-giftCard__load-card {
+	margin-top: 20px;
+}
+.redeem-giftCard__load-card button {
+	border: none;
+	padding: 12px;
+	color: var(--white);
+	background-color: #23c55e;
+	border-radius: 8px;
+}
+.redeem-giftCard__balance {
+	margin-top: 20px;
+	display: flex;
+	justify-content: space-between;
+}
+.redeem-giftCard__balance-info {
+	/* flex-grow: 1; */
+	border-radius: 8px;
+	padding: 20px;
+	background-color: var(--lighting-green);
+}
+
+.redeem-giftCard__balance-label {
+	font-size: 20px;
+	color: var(--muted);
+}
+
+.redeem-giftCard__balance-amount {
+	font-size: 30px;
+	color: var(--black);
+	font-weight: 600;
+	margin-top: 10px;
+}
+.redeem-giftCard__card-history {
+	color: var(--navyblue);
+	margin-top: 10px;
+	font-weight: 500;
+	font-size: 25px;
+}

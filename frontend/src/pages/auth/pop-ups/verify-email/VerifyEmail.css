@@ -1,0 +1,219 @@
+/* Popup Styles */
+
+.verify-email--popup__overlay {
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 1000;
+  position: fixed;
+  inset: 0;
+  pointer-events: auto;
+}
+
+.verify-email--popup__overlay-content {
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+
+.verify-email--popup__content {
+  border-radius: 8px;
+  background: #fff;
+  font-family: Inter;
+  text-align: center;
+}
+
+.verify-email--popup__message {
+  color: var(--navyblue);
+  font-size: 1.2rem;
+  font-weight: bold;
+  font-size: 32px;
+}
+
+.popup__custom-message {
+  margin-top: 20px;
+}
+
+.popup__custom-message__timer {
+  margin-top: 20px;
+}
+
+.verify-email--popup__icon {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.verify-email--popup__icon__box {
+  width: 40px;
+  height: 40px;
+  border: 3px solid var(--navyblue);
+  text-align: center;
+  font-size: 18px;
+  outline: none;
+}
+
+.verify-email--popup__icon__box:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+.verify-email--popup__submit-button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: var(--navyblue);
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.verify-email--popup__submit-button:hover {
+  background-color: #0056b3;
+}
+
+/* Media Queries for Responsiveness */
+
+/* Mobile Devices (up to 600px) */
+@media screen and (max-width: 600px) {
+  .verify-email--popup {
+    padding: 10px;
+    overflow-y: auto;
+  }
+
+  .verify-email--popup__content {
+    max-width: 95%;
+    width: 100%;
+    padding: 1rem 1.5rem;
+    margin: auto;
+  }
+
+  .verify-email--popup__message {
+    font-size: 24px;
+  }
+
+  .popup__custom-message {
+    margin-top: 15px;
+    font-size: 16px;
+  }
+
+  .popup__custom-message__timer {
+    margin-top: 15px;
+    font-size: 16px;
+  }
+
+  .verify-email--popup__icon {
+    gap: 5px;
+    margin-top: 15px;
+  }
+
+  .verify-email--popup__icon__box {
+    width: 35px;
+    height: 35px;
+    border: 2px solid var(--navyblue);
+    font-size: 14px;
+  }
+
+  .verify-email--popup__submit-button {
+    margin-top: 15px;
+    padding: 8px 15px;
+    font-size: 16px;
+  }
+}
+
+/* Tablet Devices (601px to 1024px) */
+@media screen and (min-width: 601px) and (max-width: 1024px) {
+  .verify-email--popup__content {
+    max-width: 80%;
+    padding: 1.5rem 2rem;
+    margin: auto;
+  }
+
+  .verify-email--popup__message {
+    font-size: 28px;
+  }
+
+  .popup__custom-message {
+    margin-top: 18px;
+    font-size: 18px;
+  }
+
+  .popup__custom-message__timer {
+    margin-top: 18px;
+    font-size: 18px;
+  }
+
+  .verify-email--popup__icon {
+    gap: 6px;
+    margin-top: 18px;
+  }
+
+  .verify-email--popup__submit-button {
+    margin-top: 18px;
+    padding: 9px 18px;
+    font-size: 18px;
+  }
+}
+
+/* Desktop Devices (1025px and above) */
+@media screen and (min-width: 1025px) {
+  .verify-email--popup__content {
+    max-width: 627px;
+    padding: 2rem 3rem;
+  }
+
+  .verify-email--popup__message {
+    font-size: 32px;
+  }
+}
+
+/* Accessibility and Small Screen Adjustments */
+@media screen and (max-width: 1024px) {
+  .verify-email--popup {
+    align-items: flex-start;
+    padding-top: 10vh;
+  }
+
+  .verify-email--popup__content {
+    position: relative;
+    top: 0;
+    transform: none;
+  }
+}
+
+/* Ensure Proper Scaling on Very Small Devices */
+@media screen and (max-width: 375px) {
+  .verify-email--popup__content {
+    padding: 1rem;
+  }
+
+  .verify-email--popup__message {
+    font-size: 20px;
+  }
+
+  .popup__custom-message,
+  .popup__custom-message__timer {
+    font-size: 14px;
+    margin-top: 10px;
+  }
+
+  .verify-email--popup__icon {
+    gap: 4px;
+    margin-top: 10px;
+  }
+
+  .verify-email--popup__submit-button {
+    margin-top: 10px;
+    padding: 6px 12px;
+    font-size: 14px;
+  }
+}
+
+/* Enhanced Focus States for Accessibility */
+@media (hover: hover) {
+  .verify-email--popup__icon__box:hover {
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+  }
+}

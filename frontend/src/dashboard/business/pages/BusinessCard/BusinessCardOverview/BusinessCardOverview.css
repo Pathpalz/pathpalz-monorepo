@@ -1,0 +1,136 @@
+.business-card-overview {
+  /* border: 2px solid red; */
+  /* height: calc(100vh - 297px); */
+  height: 100%;
+  font-family: Inter;
+  /* padding: 40px 10px; */
+  background-color: var(--grey);
+}
+.business-card-overview__banner-image {
+  background-image: url("/images/image\ 105.png");
+  height: 150px;
+  background-size: cover;
+  background-position: center;
+  background-clip: border-box;
+  background-repeat: no-repeat;
+  width: 100%;
+}
+.business-card-overview-container {
+  min-height: 100%;
+  margin: auto;
+  margin-top: -75px;
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  padding-top: 0;
+
+  /* width: 90%; */
+}
+.business-card-overview-botttom {
+  padding: 20px;
+}
+
+.business-card-overview-sub-container {
+  background-color: var(--white);
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+  width: 100%;
+}
+
+.business-card-overview-top {
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+  background-color: var(--light-grayish);
+  display: flex;
+  gap: 40px;
+  /* justify-content: space-between; */
+  padding: 0px 20px;
+}
+
+.business-card-overview-sub-top--active {
+  border-bottom: 8px solid var(--navyblue);
+}
+
+.business-card-overview-sub-top {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 75px;
+  font-family: Inter;
+  font-size: 20px;
+}
+
+.business-card-overview-sub-bottom {
+}
+
+.business-card-overview-sub-bottom-header {
+  display: flex;
+  justify-content: space-between;
+  /* border: 2px solid pink; */
+  width: 100%;
+  padding: 10px 0;
+  margin-bottom: 40px;
+}
+
+.business-card-overview-sub-bottom-header-text {
+  /* border: 2px solid yellow; */
+  font-size: 17px;
+  width: 75%;
+}
+
+.business-card-overview-sub-bottom-header-button {
+  background-color: rgba(2, 62, 115, 1);
+  font-weight: 500;
+  padding: 13px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+  gap: 8px;
+  color: var(--white);
+}
+
+.business-card-overview-sub-bottom-content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.business-card-overview-sub-bottom-content-card-container {
+  width: 195px;
+  height: 121px;
+  /* background-color: rgba(176, 223, 170, 1); */
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  justify-content: space-between;
+  border-radius: 12px;
+  /* background:url("../../../../../assets//images/cardbg.png") */
+}
+
+.business-card-overview-sub-bottom-content-card {
+  /* height:100%; */
+
+  /* border: 2px solid red; */
+  display: flex;
+  justify-content: space-between;
+
+  border-radius: 5px;
+}
+
+.business-card-overview-sub-bottom-content-card-tite {
+  text-align: center;
+  font-weight: 700;
+  font-size: 20px;
+  border-radius: 5px;
+}
+
+@media (max-width: 600px) {
+  .business-card-overview-sub-bottom-header {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .business-card-overview-sub-bottom-header-text {
+    width: 100%;
+  }
+}

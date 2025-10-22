@@ -1,0 +1,160 @@
+/* Popup Styles */
+.changepswd-popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 1000;
+  font-family: Inter;
+  /* Ensure it's on top er content */
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+
+}
+
+
+.changepswd-popup__content {
+
+  padding: 2rem 3rem;
+
+}
+
+.changepswd__label {
+  display: block;
+  margin: 10px 0px;
+  margin-top: 20px;
+  font: 20px normal Inter;
+}
+
+.changepswd-popup__message {
+  color: var(--navyblue);
+  font-size: 1.2rem;
+  font-weight: 700;
+  font-size: 32px;
+  text-align: center;
+  font-family: Montserrat;
+}
+
+.changepswd__submit {
+  font: normal 24px Montserrat;
+  font-weight: 700;
+}
+
+
+
+
+
+
+.changepswd__form-fields {
+  margin-top: 40px;
+}
+
+.changepswd__label {
+  display: block;
+  margin: 10px 0px;
+  margin: 20px 0;
+  font: normal Inter;
+}
+
+.changepswd__input {
+  width: 100%;
+  height: 63px;
+  border-radius: 16px;
+  outline: none;
+  border: 2px solid var(--navyblue);
+  display: block;
+  text-indent: 20px;
+
+}
+
+
+.changepswd_error {
+  font: normal Inter;
+  color: var(--black);
+  opacity: 0.5;
+  margin: 20px 0;
+}
+
+.changepswd__submit {
+  margin-top: 20px;
+  width: 100%;
+  height: 63px;
+  border-radius: 16px;
+  outline: none;
+  color: var(--white);
+  font: normal 24px Montserrat;
+  border: none;
+  font-weight: 700;
+  background-color: var(--navyblue);
+  display: block;
+  text-align: center;
+}
+
+.changepswd-position--relative {
+  position: relative;
+}
+
+.changepswd-icon {
+  position: absolute;
+  top: 50%;
+  right: 20px;
+  transform: translateY(-50%);
+}
+
+.changepswd-icon svg {
+  height: 1.5em !important;
+}
+
+@media screen and (max-width: 900px) {
+
+  .changepswd-popup__content {
+
+    padding: 20px;
+
+  }
+}
+
+@media screen and (max-width: 500px) {
+
+  .changepswd-popup__message {
+    color: var(--navyblue);
+    font-size: 1rem;
+    font-weight: 700;
+    text-align: center;
+    font-family: Montserrat;
+  }
+
+  .changepswd__submit {
+    height: 50px;
+    /* font-family: Inter; */
+    font-size: 18px;
+
+  }
+
+  .changepswd__input {
+    width: 100%;
+    height: 50px;
+    border-radius: 16px;
+    outline: none;
+    border: 2px solid var(--navyblue);
+    display: block;
+    text-indent: 20px;
+
+  }
+
+  .changepswd__label {
+    display: block;
+    margin: 10px 0px;
+    font-size: 16px;
+  }
+
+  .changepswd_error {
+
+    margin: 10px 0;
+  }
+
+}

@@ -1,0 +1,13 @@
+.asidemenucustomstore{
+  /* border: 2px solid  green; */
+  /* width: 100%; */
+
+  background-color: var(--white);
+  padding: 20px 7px;
+  min-height: 370px;
+  border-radius: 8px;
+  border: 1px solid  rgba(5, 5, 5,0.15);
+  margin-bottom: 20px;
+
+  /* text-align: center; */
+}

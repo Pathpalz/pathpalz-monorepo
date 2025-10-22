@@ -1,0 +1,220 @@
+
+.return-ordered-product__item {
+	display: flex;
+	gap: 15px;
+	margin-bottom: 20px;
+}
+
+.return-ordered-product__item-image img {
+	width: 100px;
+	height: 100px;
+	object-fit: cover;
+	border-radius: 5px;
+}
+
+.return-ordered-product__item-details {
+	flex-grow: 1;
+}
+
+.return-ordered-product__item-title {
+	font-weight: 500;
+  font-size: 24px;
+	margin-bottom: 5px;
+}
+
+.return-ordered-product__item-price {
+  font-size: 1rem;
+  
+	color:var(--light-blue);
+  font-weight: 700;
+  font-size: 17px;
+}
+
+.return-ordered-product__item-order-number,
+.return-ordered-product__item-status {
+	font-size: 17px;
+  font-weight: 500;
+	color: var(--black);
+}
+
+.return-ordered-product__item-actions {
+	margin-top: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+.return-ordered-product__action-button {
+	padding: 10px 15px;
+	font-size: 17px;
+	color: var(--black);
+	background-color: var(--golden-yellow);
+	border: none;
+	border-radius: 16px;
+  font-weight: 500;
+	cursor: pointer;
+}
+
+/* OrderPreviewModal.css */
+
+/* Base styles for the modal */
+.business-order-preview-modal {
+  font-family: Inter;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 10;
+}
+
+.user-return-delivery__form {
+  padding: 20px;
+  font-family: Inter;
+  /* max-width: 1024px;
+  margin: auto; */
+}
+
+.user-return-delivery__form-group {
+  display: flex;
+  gap: 40px;
+  margin-bottom: 20px;
+}
+
+.user-return-delivery__form-field {
+  flex: 1;
+}
+
+.user-return-delivery__form-label,
+.user-return-delivery__form-input {
+  display: block;
+}
+
+.user-return-delivery__form-label {
+  font-size: 18px;
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+
+.user-return-delivery__form-input {
+  border: 0.3px solid var(--verydark-grayish);
+  outline: none;
+  height: 44px;
+  width: 100%;
+  /* max-width: 500px; */
+  padding: 10px;
+}
+
+.user-return-delivery__form-file-upload {}
+
+.user-return-delivery__form-file-upload__heading {
+  margin-top: 40px;
+  font-weight: 500;
+  text-align: center;
+  font-size: 24px;
+}
+
+.user-return-delivery__fileUpload {
+  max-width: 1024px;
+  width: 80%;
+  margin: auto;
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 180px;
+  height: 100%;
+  flex-direction: column;
+
+  background-color: var(--dark-white);
+}
+
+.user-return-delivery__fileUpload-img {
+  height: 70px;
+  width: auto;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+.user-return-delivery__fileUpload-input {
+  display: none;
+}
+
+.user-return-delivery__fileUpload-note {
+  font-size: 14px;
+  font-family: Inter;
+  margin-top: 10px;
+  text-align: center;
+  color: var(--muted);
+}
+
+.user-return-delivery__fileUpload-accepts {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 10px;
+}
+
+.user-return-delivery__button-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.user-return-delivery__button {
+  margin-top: 40px;
+
+  padding: 9px 75px;
+  border-radius: 8px;
+  outline: none;
+  color: var(--white);
+  font: 17px "Inter";
+  border: none;
+  font-weight: 700;
+  margin-bottom: 20px;
+  background-color: var(--light--navyblue);
+  display: block;
+  text-align: center;
+}
+
+.user-return-delivery-preview__uploaded-img-container {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 20px;
+
+}
+
+.user-return-delivery__form-input::placeholder {
+  font-style: italic;
+}
+
+.user-return-delivery-preview__uploaded-img-parent {
+
+  position: relative;
+}
+
+.user-return-delivery-preview__uploaded-img-uploaded {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  margin-right: 10px;
+  margin-bottom: 10px;
+}
+
+.user-return-delivery-preview__uploaded-img__remove-icon {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  background-color: rgba(255, 255, 255, 0.7);
+  color: #000;
+  font-size: 20px;
+  width: 25px;
+  height: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all 0.5s;
+}
+
+.user-return-delivery-preview__uploaded-img__remove-icon:hover {
+  background-color: var(--tomato);
+}
+

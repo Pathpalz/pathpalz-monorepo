@@ -1,0 +1,123 @@
+/* UpdateTagModal.css */
+
+
+.update-tag__form-head {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  text-align: center;
+  color: var(--navyblue);
+  font-family: "Montserrat";
+}
+
+.update-tag__form {
+  width: 100%;
+}
+
+.update-tag__form-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.update-tag__field {
+  flex: 1;
+  margin-bottom: 20px;
+}
+
+.update-tag__label {
+  display: block;
+  margin: 10px 0;
+  font-weight: 400;
+  font-size: 20px;
+}
+
+.update-tag__input-required {
+  color: var(--redish);
+  margin-left: 4px;
+}
+
+.update-tag__input,
+.update-tag__textarea {
+  width: 100%;
+  height: 58px;
+  border-radius: 8px;
+  background-color: var(--dark-white);
+  outline: none;
+  border: 1px solid var(--navyblue);
+  display: block;
+  box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+  font-size: 15px;
+  padding: 10px 20px;
+}
+
+.update-tag__textarea {
+  padding: 20px;
+  height: auto;
+}
+
+.update-tag__input::placeholder,
+.update-tag__textarea::placeholder {
+  font-size: 15px;
+}
+
+.update-tag__multi-select-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.update-tag__multi-select-option {
+  background-color: #f1f1f1;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  user-select: none;
+}
+
+.update-tag__multi-select-option:hover {
+  background-color: #e0e0e0;
+}
+
+.update-tag__multi-select-option.selected {
+  background-color: #0078d9;
+  color: #fff;
+  border-color: #005bb5;
+}
+
+.update-tag__dynamic-fields {
+  margin-top: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.update-tag__dynamic-fields .update-tag__field {
+  flex-wrap: wrap;
+  flex: 1 1 auto;
+}
+
+.update-tag__button-wrap {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.update-tag__button {
+  border: none;
+  padding: 8px 40px;
+  border-radius: 8px;
+  background-color: var(--navyblue);
+  margin-top: 40px;
+  font-size: 17px;
+  font-weight: 500;
+  color: var(--white);
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.update-tag__button:hover {
+  background-color: var(--navyblue-dark);
+}

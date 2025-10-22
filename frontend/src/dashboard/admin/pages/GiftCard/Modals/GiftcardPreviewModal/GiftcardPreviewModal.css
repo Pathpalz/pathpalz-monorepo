@@ -1,0 +1,112 @@
+.giftcard-preview {
+  font-family: Inter, sans-serif;
+  position: relative;
+}
+
+.giftcard-preview__close {
+  position: absolute;
+  right: 16px;
+  top: 16px;
+  font-size: 20px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #666;
+}
+
+.giftcard-preview__title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #1e293b;
+}
+
+.giftcard-preview__grid {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  row-gap: 12px;
+  column-gap: 16px;
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.giftcard-preview__grid span:first-child {
+  font-weight: 600;
+  color: #475569;
+}
+
+.giftcard-preview__amount {
+  font-weight: 700;
+  color: #0f766e;
+}
+
+.giftcard-preview__subtitle {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 20px 0 10px;
+  color: #334155;
+}
+
+.giftcard-preview__uploads img {
+  max-width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.giftcard-preview__uploads--placeholder {
+  padding: 20px;
+  background: #f1f5f9;
+  border-radius: 8px;
+  text-align: center;
+  color: #64748b;
+}
+
+.giftcard-preview__status {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.status-btn {
+  padding: 10px 20px;
+  border-radius: 20px;
+  border: 1px solid #cbd5e1;
+  background: #f8fafc;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.status-btn.active {
+  background: #dcfce7;
+  color: #15803d;
+  border-color: #16a34a;
+}
+
+.status-btn.inactive {
+  background: #fee2e2;
+  color: #b91c1c;
+  border-color: #ef4444;
+}
+
+.giftcard-preview__footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.btn-primary {
+  background: #1e40af;
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn-secondary {
+  background: white;
+  border: 1px solid #cbd5e1;
+  padding: 12px 28px;
+  border-radius: 8px;
+  cursor: pointer;
+}

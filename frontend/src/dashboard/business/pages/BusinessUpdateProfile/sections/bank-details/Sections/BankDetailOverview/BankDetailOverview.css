@@ -1,0 +1,75 @@
+.bank-detail-overview__header {
+  margin: 20px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: Inter;
+  font-weight: 700;
+  font-size: 22px;
+}
+
+.bank-detail-overview__table {
+  width: 100%;
+  box-shadow: 0px 0px 2px 2px rgba(0, 0, 0, 0.08);
+  border-collapse: collapse;
+}
+.bank-detail-overview__table-container {
+  padding: 0 20px;
+  padding-bottom: 20px;
+  overflow: auto;
+}
+.bank-detail-overview__table-row--header {
+  background-color: var(--light-grayish);
+}
+.bank-detail-overview__table-row--header th {
+  font-weight: 500;
+  font-size: 17px;
+}
+
+.bank-detail-overview__table-cell {
+  padding: 10px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+  /* vertical-align: baseline; */
+  text-align: left;
+}
+
+.bank-detail-overview__checkbox {
+  width: 15px;
+  height: 15px;
+}
+
+.bank-detail-overview__add-button__btn {
+  padding: 8px 12px;
+  background-color: var(--lightest-green2);
+  /* border: none; */
+  color: var(--white);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.bank-detail-overview__button--edit {
+  /* background-color: #4caf50; */
+  color: var(--navyblue);
+  border: 0;
+}
+
+.bank-detail-overview__button--delete {
+  background-color: inherit;
+  /* color: white; */
+}
+.bank-detail-overview__button--save {
+  background-color: var(--navyblue);
+  color: white;
+  padding: 9px 35px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  border-radius: 4px;
+}
+.bank-detail-overview__save-button-container {
+  margin-top: 40px;
+  margin-bottom: 20px;
+}
+.bank-detail-overview__button--save:hover {
+  background-color: #45a049;
+}

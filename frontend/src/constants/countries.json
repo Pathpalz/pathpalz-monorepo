@@ -1,0 +1,6 @@
+{
+  "countries": [
+    { "code": "NG", "name": "Nigeria", "callingCode": "+234" },
+    { "code": "GB", "name": "United Kingdom", "callingCode": "+44" }
+  ]
+}

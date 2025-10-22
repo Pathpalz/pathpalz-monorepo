@@ -1,0 +1,89 @@
+.bidding-detail {
+	padding: 20px 40px;
+	font-family: Inter;
+}
+.bidding-detail__title {
+	font-weight: 600;
+	font-size: 36px;
+}
+.bidding-detail__text {
+	font-size: 20px;
+	margin: 30px 0;
+}
+.bidding-detail__form-group {
+	display: flex;
+	justify-content: space-between;
+	gap: 40px;
+}
+.bidding-detail__form {
+	width: 100%;
+	margin-top: 20px;
+}
+.bidding-detail__field {
+	flex: 1;
+}
+.bidding-detail__label {
+	display: block;
+	margin: 10px 0px;
+	margin-top: 20px;
+	font-weight: 600px;
+	font: 20px Inter;
+}
+.bidding-detail__input {
+	width: 100%;
+	height: 58px;
+	border-radius: 8px;
+	background-color: var(--dark-white);
+	outline: none;
+	border: 1px solid var(--navyblue);
+	display: block;
+	box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+	text-indent: 20px;
+	font-size: 15px;
+	color: var(--muted);
+}
+.bidding-detail__input-color{
+  width: 68px;
+  /* height: 50px; */
+  
+
+}
+.bidding-detail__input::placeholder {
+	font-size: 15px;
+}
+.bidding-detail__input-required{
+  color:	var(--redish);
+}
+/* .bidding-detail__input-optional{
+
+} */
+.bidding-detail__textarea {
+	width: 100%;
+	/* height: 58px; */
+	border-radius: 8px;
+	background-color: var(--dark-white);
+	outline: none;
+	border: 1px solid var(--navyblue);
+	display: block;
+  padding: 20px;
+	box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+	text-indent: 10px;
+	font-size: 15px;
+	color: var(--muted);
+}
+.bidding-detail__fileUpload-button {
+	border: none;
+	padding: 20px 100px;
+	border-radius: 8px;
+	background-color: var(--navyblue);
+	margin-top: 20px;
+	font-size: 17px;
+	font-weight: 500;
+	color: var(--white);
+  margin-top: 60px;
+}
+.bidding-detail__field-row {
+	display: flex;
+	justify-content: space-between;
+	gap: 40px;
+}

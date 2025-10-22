@@ -1,0 +1,49 @@
+.query-page__box-item {
+  background-color: var(--light--navyblue);
+  flex: 0 1 calc(50% - 1rem); /* 2 columns with space between */
+  padding: 1.5rem;
+  max-width: 590px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  display: flex;
+  font-family: inherit;
+  gap: 1rem;
+  align-items: flex-start;
+  transition: transform 0.3s ease-in-out;
+}
+.query-page__box-item:hover {
+  transform: translateY(-5px);
+}
+.query-page__box-item__image-wrapper {
+  flex-shrink: 0;
+  border-radius: 50%;
+}
+
+.query-page__box-item__image {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.query-page__box-item__content {
+  flex-grow: 1;
+  color: var(--white);
+  font-size: 17px;
+  font-weight: 500;
+}
+
+.query-page__box-item__title {
+  font-size: 30px;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: var(--white);
+  font-family: "Montserrat";
+  cursor: pointer;
+}
+
+@media (max-width: 600px) {
+  .query-page__box-item {
+    flex: 0 1 calc(100% - 1rem);
+  }
+}

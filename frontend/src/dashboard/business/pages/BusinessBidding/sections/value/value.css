@@ -1,0 +1,114 @@
+.bidding-value {
+	padding: 20px 40px;
+	font-family: Inter;
+}
+.bidding-value__title {
+	font-weight: 600;
+	font-size: 36px;
+}
+.bidding-value__text {
+	font-size: 20px;
+	margin: 30px 0;
+}
+
+.bidding-value__form {
+	width: 100%;
+	margin-top: 20px;
+}
+.bidding-value__field {
+	flex: 1;
+}
+.bidding-value__label {
+	display: block;
+	margin: 10px 0px;
+	margin-top: 20px;
+	font-weight: 600px;
+	font: 20px Inter;
+}
+.bidding-value__input {
+	width: 100%;
+	max-width: 443px;
+	height: 58px;
+	border-radius: 8px;
+	background-color: var(--dark-white);
+	outline: none;
+	border: 1px solid var(--navyblue);
+	display: block;
+	box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+	text-indent: 20px;
+	font-size: 15px;
+	color: var(--muted);
+}
+.bidding-value__input::placeholder {
+	font-size: 15px;
+}
+.bidding-value__reserve-note {
+	color: var(--muted);
+	font-size: 20px;
+	margin-bottom: 20px;
+}
+.bidding-value__input-required {
+	color: var(--redish);
+}
+
+.bidding-value__fileUpload-button {
+	border: none;
+	padding: 20px 100px;
+	border-radius: 8px;
+	background-color: var(--navyblue);
+	margin-top: 20px;
+	font-size: 17px;
+	font-weight: 500;
+	color: var(--white);
+	margin-top: 60px;
+}
+.bidding-value__cylinder-toggle {
+	position: relative;
+	display: inline-block;
+	margin-bottom: 20px;
+	width: 60px; /* Fixed width for the toggle */
+	height: 30px; /* Fixed height for the toggle */
+}
+
+/* Hide the default checkbox */
+.bidding-value__cylinder-toggle input {
+	opacity: 0;
+	width: 0;
+	height: 0;
+}
+
+/* Create the cylindrical slider */
+.bidding-value__cylinder-toggle .slider {
+	position: absolute;
+	cursor: pointer;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	background-color: #ccc;
+	transition: 0.4s;
+	border-radius: 15px; /* Cylindrical shape */
+}
+
+/* When the checkbox is checked, change background color */
+.bidding-value__cylinder-toggle input:checked + .slider {
+	background-color: #4caf50;
+}
+
+/* Create the circular knob */
+.bidding-value__cylinder-toggle .slider:before {
+	content: "";
+	position: absolute;
+	left: 4px;
+	top: 4px;
+	width: 22px;
+	height: 22px;
+	border-radius: 50%;
+	background-color: white;
+	transition: 0.4s;
+}
+
+/* Move the knob to the right when checked */
+.bidding-value__cylinder-toggle input:checked + .slider:before {
+	transform: translateX(30px);
+}

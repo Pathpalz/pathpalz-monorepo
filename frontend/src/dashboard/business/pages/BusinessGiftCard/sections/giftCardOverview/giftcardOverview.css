@@ -1,0 +1,109 @@
+/* Base styling for the Giftcard Overview */
+.giftcard-overview {
+	font-family: Inter;
+	margin: 20px;
+	padding: 20px 20px;
+	margin: 0px 30px;
+	background-color: var(--white);
+}
+
+.giftcard-overview__header {
+	font-size: 24px;
+	font-weight: bold;
+}
+
+.giftcard-overview__balance {
+	margin-top: 20px;
+	display: flex;
+	justify-content: space-between;
+}
+
+.giftcard-overview__balance-info {
+	/* flex-grow: 1; */
+	border-radius: 8px;
+	padding: 20px;
+	background-color: var(--lighting-green);
+}
+
+.giftcard-overview__balance-label {
+	font-size: 20px;
+	color: var(--muted);
+}
+
+.giftcard-overview__balance-amount {
+	font-size: 30px;
+	color: var(--black);
+	font-weight: 600;
+	margin-top: 10px;
+}
+
+.giftcard-overview__actions {
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+}
+
+.giftcard-overview__action-create,
+.giftcard-overview__action-redeem {
+	padding: 10px;
+	border-radius: 8px;
+	background-color: #007bff;
+	color: white;
+	text-align: center;
+	margin-bottom: 10px;
+	cursor: pointer;
+}
+
+.giftcard-overview__action-create {
+	background-color: var(--lighter-green);
+}
+.giftcard-overview__reload {
+	display: flex;
+	align-items: center;
+	margin-top: 20px;
+}
+.giftcard-overview__transaction-table_transaction_type,
+.giftcard-overview__transaction-table_transaction_giftcode {
+	color: var(--muted);
+}
+
+.giftcard-overview__reload-icon {
+	margin-right: 10px;
+	padding: 4px;
+	border-radius: 8px;
+	color: var(--white);
+	background-color: var(--lighter-green); /* Placeholder for icon styling */
+}
+.giftcard-overview__transaction-table_description {
+	color: var(--navyblue);
+	font-weight: 600;
+	font-style: italic;
+}
+.giftcard-overview__reload-text {
+	font-size: 18px;
+	font-weight: 700;
+	color: var(--navyblue);
+}
+
+.giftcard-overview__transactions {
+	margin-top: 20px;
+}
+
+.giftcard-overview__transaction-table {
+	width: 100%;
+	border-collapse: collapse;
+}
+
+.giftcard-overview__transaction-table th,
+.giftcard-overview__transaction-table td {
+	padding: 10px;
+	border: 1px solid #ddd;
+	text-align: left;
+}
+
+.giftcard-overview__transaction-table th {
+	background-color: #f4f4f4;
+}
+.giftcard-no-information-available{
+  text-align: center;
+}

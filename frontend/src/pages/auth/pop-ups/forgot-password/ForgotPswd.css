@@ -1,0 +1,161 @@
+/* Popup Styles */
+.forgotpswd-popup {
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  padding: 20px;
+}
+
+.forgotpswd-popup__overlay {
+
+  background-color: rgba(0, 0, 0, 0.6);
+  z-index: 1000;
+  position: fixed;
+  inset: 0;
+
+
+}
+
+.register_error {
+  font: normal 16px Inter;
+  color: var(--black);
+  margin-top: 20px;
+  text-align: left;
+}
+
+.forgotpswd-popup__content {
+  width: 100%;
+  padding: 30px 20px;
+  background-color: var(--white);
+}
+
+
+.forgotpswd-popup__icon {
+  font-size: 4rem;
+  width: 100%;
+  margin-top: 1rem;
+}
+
+.forgotpswd__label {
+  display: block;
+  margin: 10px 0px;
+  margin-top: 20px;
+  font: 20px Inter;
+}
+
+.forgotpswd-popup__message {
+  color: var(--navyblue);
+  font-size: 1.2rem;
+  font-weight: bold;
+  font-size: 32px;
+  text-align: center;
+  font-family: Montserrat;
+}
+
+.forgotpwd__submit {
+  font: normal 24px Montserrat;
+  font-weight: 700;
+}
+
+.forgotpwd__form-fields {
+  margin-top: 40px;
+}
+
+.forgotpwd__label {
+  display: block;
+  margin: 10px 0px;
+  margin-top: 20px;
+  font: normal 20px Inter;
+}
+
+.forgotpwd__input {
+  width: 100%;
+  height: 63px;
+  border-radius: 16px;
+  outline: none;
+  border: 2px solid var(--navyblue);
+  display: block;
+  text-indent: 20px;
+  font-size: 20px;
+  color: var(--muted);
+}
+
+.forgotpswd_error {
+  font: 14px Inter;
+  color: var(--black);
+  opacity: 0.5;
+  margin-top: 10px;
+}
+
+.forgotpwd__submit {
+  margin-top: 20px;
+  width: 100%;
+  height: 63px;
+  border-radius: 16px;
+  outline: none;
+  color: var(--white);
+  font: normal Montserrat;
+  border: none;
+  font-weight: 700;
+  background-color: var(--navyblue);
+  display: block;
+  text-align: center;
+  cursor: pointer;
+}
+
+
+
+@media screen and (max-width: 900px) {
+
+  .forgotpwd-popup__content {
+
+    padding: 20px;
+
+  }
+}
+
+@media screen and (max-width: 500px) {
+
+  .forgotpwd-popup__message {
+    font-size: 1rem;
+
+  }
+
+  .forgotpswd-popup__message {
+    font-size: 20px;
+
+  }
+
+  .forgotpwd__submit {
+    height: 50px;
+    /* font-family: Inter; */
+    font-size: 18px;
+
+    border-radius: 8px;
+  }
+
+  .forgotpwd__input {
+    width: 100%;
+    height: 50px;
+    border-radius: 8px;
+    outline: none;
+    border: 2px solid var(--navyblue);
+    display: block;
+    text-indent: 20px;
+
+  }
+
+  .forgotpwd__label {
+    display: block;
+    margin: 10px 0px;
+    font-size: 16px;
+  }
+
+  .forgotpwd_error {
+
+    margin: 10px 0;
+  }
+
+}

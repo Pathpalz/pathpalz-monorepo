@@ -1,0 +1,25 @@
+.product-box-row__product-boxes {
+	display: flex;
+	gap: 20px;
+	justify-content: space-between;
+	margin-top: 20px;
+	/* flex-wrap: wrap; */
+}
+@media screen and (max-width: 1300px) {
+ .product-box-row__product-boxes {
+  flex-wrap: wrap;
+	display: flex;
+	gap: 20px;
+	justify-content: space-between;
+	margin-top: 20px;
+	/* flex-wrap: wrap; */
+}
+}
+@media screen and (max-width: 500px) {
+.product-box-row__product-boxes {
+	gap: 10px;
+	margin-top: 10px;
+	/* flex-wrap: wrap; */
+}
+}
+

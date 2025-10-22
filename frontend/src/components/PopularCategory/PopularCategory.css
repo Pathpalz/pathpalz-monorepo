@@ -1,0 +1,65 @@
+.popular-categories-boxes {
+  flex: 1;
+  height: 210px;
+  gap: 20px;
+  padding: 20px;
+}
+
+.popular-categories-title {
+  font-size: 40px;
+  font-weight: 600;
+}
+
+.popular-categories-img-wrapper {
+  display: flex;
+  justify-content: end;
+}
+
+.popular-categories-img {
+  height: 118px;
+  width: 155px;
+  border-radius: 50%;
+  object-fit: cover;
+
+}
+
+@media screen and (max-width: 1300px) {
+  .popular-categories-boxes {
+    flex: 1;
+    height: 210px;
+    gap: 20px;
+    padding: 20px;
+  }
+
+  .popular-categories-title {
+    font-size: 30px;
+    font-weight: 600;
+  }
+
+  .popular-categories-img {
+    height: 100px;
+    width: 137px;
+
+
+  }
+}
+@media screen and (max-width: 500px) {
+  .popular-categories-boxes {
+    flex: 1;
+    height: 155px;
+    gap: 20px;
+    padding: 20px;
+  }
+
+  .popular-categories-title {
+    font-size: 26px;
+    font-weight: 600;
+  }
+
+  .popular-categories-img {
+    height: 70px;
+    width: 107px;
+
+
+  }
+}
